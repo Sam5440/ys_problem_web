@@ -1,0 +1,113 @@
+{
+  "code": "GYM106849C",
+  "letter": "C",
+  "title": "C. Clumsy Courier",
+  "contest": null,
+  "url": "https://codeforces.com/gym/106849/problem/C",
+  "difficulty": "*1800",
+  "timeLimit": "1 second",
+  "memoryLimit": "1024 megabytes",
+  "sections": {
+    "legend": [
+      "A courier must deliver a package across a city. The city's streets form a rectangular grid with $$$R$$$ horizontal streets and $$$C$$$ vertical streets. On the city map, the horizontal streets are numbered from $$$1$$$ to $$$R$$$ from top to bottom, and the vertical streets from $$$1$$$ to $$$C$$$ from left to right. Intersection $$$(r,c)$$$ is where horizontal street $$$r$$$ meets vertical street $$$c$$$. The courier starts at $$$(1,1)$$$ and must deliver the package at $$$(R,C)$$$.",
+      "In one move, the courier can follow a street from $$$(r,c)$$$ to an adjacent intersection:",
+      "Down, to $$$(r+1,c)$$$;",
+      "Up, to $$$(r-1,c)$$$;",
+      "Right, to $$$(r,c+1)$$$; or",
+      "Left, to $$$(r,c-1)$$$.",
+      "The courier may only travel between intersections in this grid.",
+      "The courier is in no hurry to finish the delivery. To make the trip last longer, they want to choose a route that includes exactly $$$U$$$ Up moves and exactly $$$L$$$ Left moves. The courier is willing to visit any intersection more than once, including the starting and ending intersections.",
+      "Count the number of different routes from $$$(1,1)$$$ to $$$(R,C)$$$ that stay within the grid and contain exactly $$$U$$$ Up moves and exactly $$$L$$$ Left moves. Two routes are considered different if their sequences of moves are different."
+    ],
+    "input": [
+      "The input consists of a single line that contains four integers $$$R$$$, $$$C$$$, $$$U$$$ and $$$L$$$ ($$$2 \\leq R,C \\leq 2000$$$ and $$$0 \\leq U,L \\leq 2000$$$), indicating respectively the number of horizontal streets, the number of vertical streets, the required number of Up moves, and the required number of Left moves."
+    ],
+    "output": [
+      "Output a single line with an integer indicating the number of valid routes. Since this number can be large, output the remainder of dividing it by $$$998\\,244\\,353$$$."
+    ],
+    "note": [
+      "Explanation for example 1",
+      "Each route uses two Down moves, one Up move, and one Right move. Writing directions by their first letters, the four routes are DUDR, DURD, DRUD, and RDUD. The first two routes visit the starting intersection twice, while the last two routes visit the destination twice."
+    ]
+  },
+  "examples": [
+    {
+      "input": "2 2 1 0",
+      "output": "4"
+    },
+    {
+      "input": "3 3 1 1",
+      "output": "280"
+    },
+    {
+      "input": "2 163 2 0",
+      "output": "20719340"
+    }
+  ],
+  "sectionsZh": {
+    "legend": [
+      {
+        "ai": "一名快递员必须穿过城市递送一个包裹。城市的街道构成一个矩形网格，其中有 $$$R$$$ 条水平街道和 $$$C$$$ 条垂直街道。在城市地图上，水平街道从上到下编号为 $$$1$$$ 到 $$$R$$$，垂直街道从左到右编号为 $$$1$$$ 到 $$$C$$$。交叉口 $$$(r,c)$$$ 是水平街道 $$$r$$$ 与垂直街道 $$$c$$$ 的交汇处。快递员从 $$$(1,1)$$$ 出发，必须在 $$$(R,C)$$$ 处递送包裹。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "在一次移动中，快递员可以沿一条街道从 $$$(r,c)$$$ 到达一个相邻的路口：",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "向下，直到 $$$(r+1,c)$$$；",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "向上到 $$$(r-1,c)$$$；",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "向右，前往 $$$(r,c+1)$$$；或者",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "向左，至 $$$(r,c-1)$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "快递员只能在这个网格的交叉点之间通行。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "快递员并不急于完成配送。为了让行程持续更久，快递员想选择一条恰好包含 $$$U$$$ 次向上移动和 $$$L$$$ 次向左移动的路线。快递员可以多次经过任意路口，包括起点和终点。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "统计从 $$$(1,1)$$$ 到 $$$(R,C)$$$ 的不同路线数量，要求路线始终位于网格内，并且恰好包含 $$$U$$$ 次向上移动和 $$$L$$$ 次向左移动。如果移动序列不同，则认为两条路线不同。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "input": [
+      {
+        "ai": "输入包含一行，包含四个整数 $$$R$$$、$$$C$$$、$$$U$$$ 和 $$$L$$$($$$2 \\leq R,C \\leq 2000$$$ 和 $$$0 \\leq U,L \\leq 2000$$$)，分别表示水平街道的数量、垂直街道的数量、所需向上移动的次数以及所需向左移动的次数。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "output": [
+      {
+        "ai": "输出一行，包含一个整数，表示合法路线的数量。由于这个数可能很大，请输出其对 $$$998\\,244\\,353$$$ 取模的结果。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "note": [
+      {
+        "ai": "样例 1 解释",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "每条路径都包含两次向下移动、一次向上移动和一次向右移动。用各方向的首字母表示，这四条路径分别为 DUDR、DURD、DRUD 和 RDUD。前两条路径会两次经过起始路口，而后两条路径会两次经过终点。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ]
+  },
+  "titleZh": {
+    "ai": "C. 笨拙的快递员",
+    "aiModel": "GPT 5.6 Terra"
+  }
+}

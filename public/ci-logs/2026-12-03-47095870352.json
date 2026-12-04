@@ -1,0 +1,929 @@
+{
+  "runId": 47095870352,
+  "event": "schedule",
+  "startedAt": "2026-12-03T11:26:01Z",
+  "savedAt": "2026-12-03T11:53:34.728Z",
+  "url": "https://github.com/Sam5440/ys_problem_web/actions/runs/47095870352",
+  "jobName": "update",
+  "failure": false,
+  "summary": {
+    "fetched": [
+      {
+        "code": "GYM106849D",
+        "title": "D. Divine Lights"
+      },
+      {
+        "code": "GYM106849A",
+        "title": "A. Antonia's Ants"
+      }
+    ],
+    "fetchFailed": [],
+    "aiByProblem": [
+      "GYM106849D",
+      "GYM106849A",
+      "GYM106849J",
+      "GYM106849I"
+    ],
+    "aiLines": [
+      "[3/4] ✗ GYM104922B — fetch/parse failed",
+      "[4/4] ✗ GYM106826H — fetch/parse failed",
+      "✓ title[0]: D. 神圣之光… [tokens in=229 out=10 cached=0]",
+      "✓ legend[0]: 在一座古老的神庙里，有 $$$N$$$ 盏灯，编号从 $$$1$$$ 到 $$$N$$$。每盏灯… [tokens in=4638 out=52 cached=3379]",
+      "✓ legend[1]: 一位牧师举行一场持续 $$$N$$$ 天的仪式。在仪式的第 $$$i$$$ 天，牧师会切换除 $… [tokens in=288 out=81 cached=0]",
+      "✓ legend[2]: 给定每盏灯的初始状态，求仪式期间一天结束时亮着的灯数量的最小值和最大值。初始状态不计入答案。… [tokens in=4645 out=43 cached=3379]",
+      "✓ input[0]: 输入由一行组成，包含一个长度为 $$$N$$$ 的字符串 $$$1 \\leq N \\leq 2 … [tokens in=4657 out=59 cached=3379]",
+      "✓ output[0]: 输出一行，包含两个整数，分别表示典礼期间一天结束时亮着的灯的最小数量和最大数量，按此顺序。… [tokens in=261 out=121 cached=0]",
+      "✓ note[0]: 样例 1 解释… [tokens in=234 out=51 cached=47]",
+      "✓ note[1]: 在这个样例中，$$$N=4$$$，灯的初始状态为 \"1011\"。仪式每天结束时，它们的状态依次为… [tokens in=4639 out=38 cached=3379]",
+      "✓ note[2]: 第 1 天：\"1100\"($$$2$$$ 盏灯亮着)… [tokens in=240 out=24 cached=0]",
+      "✓ note[3]: 第 2 天：“0111”($$$3$$$ 盏灯亮着)… [tokens in=244 out=112 cached=0]",
+      "✓ note[4]: 第 3 天：“1010”($$$2$$$ 盏灯亮着)… [tokens in=240 out=23 cached=0]",
+      "✓ note[5]: 第 4 天：“0100”($$$1$$$ 灯亮)… [tokens in=244 out=84 cached=47]",
+      "✓ note[6]: 因此，在考虑的 $$$N$$$ 天中，亮着的灯的最小数量为 $$$1$$$，最大数量为 $$$3… [tokens in=4637 out=37 cached=3379]",
+      "✓ note[7]: 样例 2 解释… [tokens in=234 out=66 cached=47]",
+      "✓ note[8]: 这里给出了 $$$N=2$$$，灯的初始状态为 \"11\"。第 $$$1$$$ 天结束时，灯的状态… [tokens in=4688 out=93 cached=3379]",
+      "✓ title[0]: A. 安东尼娅的蚂蚁… [tokens in=236 out=87 cached=0]",
+      "✓ legend[0]: 这是一道交互题。… [tokens in=231 out=11 cached=0]",
+      "✓ legend[1]: Antonia 正在研究附近一个蚁群中蚂蚁的行为。为了进行实验，她会将 $$$N$$$ 颗糖果排… [tokens in=285 out=135 cached=0]",
+      "✓ legend[2]: 根据之前的观察，Antonia 知道每只蚂蚁都会离开蚁巢，并从任意一颗糖果开始。随后，它沿着直线… [tokens in=304 out=181 cached=0]",
+      "✓ legend[3]: 为了研究蚂蚁走过的路线，Antonia 使用一个系统，该系统只按顺序记录它们访问过的糖果颜色。她… [tokens in=271 out=141 cached=47]",
+      "✓ legend[4]: 你的任务是编写一个程序，先为糖果选择颜色，然后根据记录的颜色序列重建访问过的糖果序列。为了实现这… [tokens in=293 out=195 cached=0]",
+      "✓ legend[5]: 总能通过使用 $$$N$$$ 种不同的颜色得到一种合法的染色，每颗糖果使用一种颜色。不过，Ant… [tokens in=4642 out=46 cached=3379]",
+      "✓ legend[6]: 交互… [tokens in=226 out=6 cached=0]",
+      "✓ legend[7]: 首先，读入一行，其中包含一个整数 $$$N$$$($$$2 \\le N \\le 10^{5}$$… [tokens in=247 out=30 cached=0]",
+      "✓ legend[8]: 然后输出一行，其中包含一个整数 $$$K$$$，后跟 $$$N$$$ 个整数 $$${C_1},… [tokens in=306 out=93 cached=0]",
+      "✓ legend[9]: 之后，读入一行，其中包含一个整数 $$$Q$$$($$$1 \\le Q \\le 100$$$)，… [tokens in=283 out=78 cached=0]",
+      "✓ legend[10]: 读入一行，其中包含一个整数 $$$M$$$($$$M \\ge N$$$)，后跟 $$$M$$$ … [tokens in=289 out=78 cached=0]",
+      "✓ legend[11]: 输出一行包含 $$$M$$$ 个整数 $$${P_1}, {P_2}, \\ldots, {P_M… [tokens in=4645 out=46 cached=3379]"
+    ],
+    "aiDone": 60,
+    "addedFiles": [],
+    "pushed": false,
+    "tokenUsage": {
+      "model": "gpt-5.6-terra",
+      "modelLabel": "GPT 5.6 Terra",
+      "ok": 60,
+      "fail": 0,
+      "in": 72837,
+      "out": 5082,
+      "cached": 44256,
+      "segments": [
+        {
+          "code": "GYM106849D",
+          "seg": "title[0]",
+          "in": 229,
+          "out": 10,
+          "cached": 0
+        },
+        {
+          "code": "GYM106849D",
+          "seg": "legend[0]",
+          "in": 4638,
+          "out": 52,
+          "cached": 3379
+        },
+        {
+          "code": "GYM106849D",
+          "seg": "legend[1]",
+          "in": 288,
+          "out": 81,
+          "cached": 0
+        },
+        {
+          "code": "GYM106849D",
+          "seg": "legend[2]",
+          "in": 4645,
+          "out": 43,
+          "cached": 3379
+        },
+        {
+          "code": "GYM106849D",
+          "seg": "input[0]",
+          "in": 4657,
+          "out": 59,
+          "cached": 3379
+        },
+        {
+          "code": "GYM106849D",
+          "seg": "output[0]",
+          "in": 261,
+          "out": 121,
+          "cached": 0
+        },
+        {
+          "code": "GYM106849D",
+          "seg": "note[0]",
+          "in": 234,
+          "out": 51,
+          "cached": 47
+        },
+        {
+          "code": "GYM106849D",
+          "seg": "note[1]",
+          "in": 4639,
+          "out": 38,
+          "cached": 3379
+        },
+        {
+          "code": "GYM106849D",
+          "seg": "note[2]",
+          "in": 240,
+          "out": 24,
+          "cached": 0
+        },
+        {
+          "code": "GYM106849D",
+          "seg": "note[3]",
+          "in": 244,
+          "out": 112,
+          "cached": 0
+        },
+        {
+          "code": "GYM106849D",
+          "seg": "note[4]",
+          "in": 240,
+          "out": 23,
+          "cached": 0
+        },
+        {
+          "code": "GYM106849D",
+          "seg": "note[5]",
+          "in": 244,
+          "out": 84,
+          "cached": 47
+        },
+        {
+          "code": "GYM106849D",
+          "seg": "note[6]",
+          "in": 4637,
+          "out": 37,
+          "cached": 3379
+        },
+        {
+          "code": "GYM106849D",
+          "seg": "note[7]",
+          "in": 234,
+          "out": 66,
+          "cached": 47
+        },
+        {
+          "code": "GYM106849D",
+          "seg": "note[8]",
+          "in": 4688,
+          "out": 93,
+          "cached": 3379
+        },
+        {
+          "code": "GYM106849A",
+          "seg": "title[0]",
+          "in": 236,
+          "out": 87,
+          "cached": 0
+        },
+        {
+          "code": "GYM106849A",
+          "seg": "legend[0]",
+          "in": 231,
+          "out": 11,
+          "cached": 0
+        },
+        {
+          "code": "GYM106849A",
+          "seg": "legend[1]",
+          "in": 285,
+          "out": 135,
+          "cached": 0
+        },
+        {
+          "code": "GYM106849A",
+          "seg": "legend[2]",
+          "in": 304,
+          "out": 181,
+          "cached": 0
+        },
+        {
+          "code": "GYM106849A",
+          "seg": "legend[3]",
+          "in": 271,
+          "out": 141,
+          "cached": 47
+        },
+        {
+          "code": "GYM106849A",
+          "seg": "legend[4]",
+          "in": 293,
+          "out": 195,
+          "cached": 0
+        },
+        {
+          "code": "GYM106849A",
+          "seg": "legend[5]",
+          "in": 4642,
+          "out": 46,
+          "cached": 3379
+        },
+        {
+          "code": "GYM106849A",
+          "seg": "legend[6]",
+          "in": 226,
+          "out": 6,
+          "cached": 0
+        },
+        {
+          "code": "GYM106849A",
+          "seg": "legend[7]",
+          "in": 247,
+          "out": 30,
+          "cached": 0
+        },
+        {
+          "code": "GYM106849A",
+          "seg": "legend[8]",
+          "in": 306,
+          "out": 93,
+          "cached": 0
+        },
+        {
+          "code": "GYM106849A",
+          "seg": "legend[9]",
+          "in": 283,
+          "out": 78,
+          "cached": 0
+        },
+        {
+          "code": "GYM106849A",
+          "seg": "legend[10]",
+          "in": 289,
+          "out": 78,
+          "cached": 0
+        },
+        {
+          "code": "GYM106849A",
+          "seg": "legend[11]",
+          "in": 4645,
+          "out": 46,
+          "cached": 3379
+        },
+        {
+          "code": "GYM106849A",
+          "seg": "legend[12]",
+          "in": 248,
+          "out": 105,
+          "cached": 0
+        },
+        {
+          "code": "GYM106849A",
+          "seg": "legend[13]",
+          "in": 249,
+          "out": 37,
+          "cached": 0
+        },
+        {
+          "code": "GYM106849A",
+          "seg": "legend[14]",
+          "in": 253,
+          "out": 77,
+          "cached": 0
+        },
+        {
+          "code": "GYM106849A",
+          "seg": "legend[15]",
+          "in": 270,
+          "out": 58,
+          "cached": 0
+        },
+        {
+          "code": "GYM106849A",
+          "seg": "note[0]",
+          "in": 234,
+          "out": 54,
+          "cached": 0
+        },
+        {
+          "code": "GYM106849A",
+          "seg": "note[1]",
+          "in": 236,
+          "out": 17,
+          "cached": 0
+        },
+        {
+          "code": "GYM106849A",
+          "seg": "note[2]",
+          "in": 290,
+          "out": 78,
+          "cached": 0
+        },
+        {
+          "code": "GYM106849A",
+          "seg": "note[3]",
+          "in": 291,
+          "out": 85,
+          "cached": 0
+        },
+        {
+          "code": "GYM106849A",
+          "seg": "note[4]",
+          "in": 234,
+          "out": 70,
+          "cached": 0
+        },
+        {
+          "code": "GYM106849A",
+          "seg": "note[5]",
+          "in": 255,
+          "out": 85,
+          "cached": 0
+        },
+        {
+          "code": "GYM106849A",
+          "seg": "note[6]",
+          "in": 300,
+          "out": 91,
+          "cached": 0
+        },
+        {
+          "code": "GYM106849J",
+          "seg": "title[0]",
+          "in": 234,
+          "out": 96,
+          "cached": 0
+        },
+        {
+          "code": "GYM106849J",
+          "seg": "legend[0]",
+          "in": 4693,
+          "out": 112,
+          "cached": 3379
+        },
+        {
+          "code": "GYM106849J",
+          "seg": "legend[1]",
+          "in": 316,
+          "out": 217,
+          "cached": 0
+        },
+        {
+          "code": "GYM106849J",
+          "seg": "legend[2]",
+          "in": 283,
+          "out": 256,
+          "cached": 0
+        },
+        {
+          "code": "GYM106849J",
+          "seg": "legend[3]",
+          "in": 228,
+          "out": 7,
+          "cached": 0
+        },
+        {
+          "code": "GYM106849J",
+          "seg": "legend[4]",
+          "in": 268,
+          "out": 50,
+          "cached": 0
+        },
+        {
+          "code": "GYM106849J",
+          "seg": "input[0]",
+          "in": 262,
+          "out": 40,
+          "cached": 0
+        },
+        {
+          "code": "GYM106849J",
+          "seg": "output[0]",
+          "in": 272,
+          "out": 52,
+          "cached": 0
+        },
+        {
+          "code": "GYM106849J",
+          "seg": "output[1]",
+          "in": 255,
+          "out": 105,
+          "cached": 0
+        },
+        {
+          "code": "GYM106849I",
+          "seg": "title[0]",
+          "in": 235,
+          "out": 59,
+          "cached": 47
+        },
+        {
+          "code": "GYM106849I",
+          "seg": "legend[0]",
+          "in": 248,
+          "out": 31,
+          "cached": 0
+        },
+        {
+          "code": "GYM106849I",
+          "seg": "legend[1]",
+          "in": 309,
+          "out": 101,
+          "cached": 0
+        },
+        {
+          "code": "GYM106849I",
+          "seg": "legend[2]",
+          "in": 331,
+          "out": 357,
+          "cached": 0
+        },
+        {
+          "code": "GYM106849I",
+          "seg": "legend[3]",
+          "in": 4636,
+          "out": 39,
+          "cached": 3379
+        },
+        {
+          "code": "GYM106849I",
+          "seg": "legend[4]",
+          "in": 4649,
+          "out": 51,
+          "cached": 3379
+        },
+        {
+          "code": "GYM106849I",
+          "seg": "input[0]",
+          "in": 268,
+          "out": 129,
+          "cached": 47
+        },
+        {
+          "code": "GYM106849I",
+          "seg": "input[1]",
+          "in": 4677,
+          "out": 86,
+          "cached": 3379
+        },
+        {
+          "code": "GYM106849I",
+          "seg": "input[2]",
+          "in": 246,
+          "out": 25,
+          "cached": 0
+        },
+        {
+          "code": "GYM106849I",
+          "seg": "input[3]",
+          "in": 304,
+          "out": 375,
+          "cached": 0
+        },
+        {
+          "code": "GYM106849I",
+          "seg": "output[0]",
+          "in": 4653,
+          "out": 59,
+          "cached": 3379
+        },
+        {
+          "code": "GYM106849I",
+          "seg": "note[0]",
+          "in": 234,
+          "out": 57,
+          "cached": 47
+        }
+      ],
+      "totalTokens": 77919,
+      "warmup": {
+        "ok": true,
+        "mode": "system-only",
+        "in": 222,
+        "out": 32,
+        "cached": 0
+      }
+    },
+    "tokenSegments": [
+      {
+        "code": "GYM106849D",
+        "seg": "title[0]",
+        "in": 229,
+        "out": 10,
+        "cached": 0
+      },
+      {
+        "code": "GYM106849D",
+        "seg": "legend[0]",
+        "in": 4638,
+        "out": 52,
+        "cached": 3379
+      },
+      {
+        "code": "GYM106849D",
+        "seg": "legend[1]",
+        "in": 288,
+        "out": 81,
+        "cached": 0
+      },
+      {
+        "code": "GYM106849D",
+        "seg": "legend[2]",
+        "in": 4645,
+        "out": 43,
+        "cached": 3379
+      },
+      {
+        "code": "GYM106849D",
+        "seg": "input[0]",
+        "in": 4657,
+        "out": 59,
+        "cached": 3379
+      },
+      {
+        "code": "GYM106849D",
+        "seg": "output[0]",
+        "in": 261,
+        "out": 121,
+        "cached": 0
+      },
+      {
+        "code": "GYM106849D",
+        "seg": "note[0]",
+        "in": 234,
+        "out": 51,
+        "cached": 47
+      },
+      {
+        "code": "GYM106849D",
+        "seg": "note[1]",
+        "in": 4639,
+        "out": 38,
+        "cached": 3379
+      },
+      {
+        "code": "GYM106849D",
+        "seg": "note[2]",
+        "in": 240,
+        "out": 24,
+        "cached": 0
+      },
+      {
+        "code": "GYM106849D",
+        "seg": "note[3]",
+        "in": 244,
+        "out": 112,
+        "cached": 0
+      },
+      {
+        "code": "GYM106849D",
+        "seg": "note[4]",
+        "in": 240,
+        "out": 23,
+        "cached": 0
+      },
+      {
+        "code": "GYM106849D",
+        "seg": "note[5]",
+        "in": 244,
+        "out": 84,
+        "cached": 47
+      },
+      {
+        "code": "GYM106849D",
+        "seg": "note[6]",
+        "in": 4637,
+        "out": 37,
+        "cached": 3379
+      },
+      {
+        "code": "GYM106849D",
+        "seg": "note[7]",
+        "in": 234,
+        "out": 66,
+        "cached": 47
+      },
+      {
+        "code": "GYM106849D",
+        "seg": "note[8]",
+        "in": 4688,
+        "out": 93,
+        "cached": 3379
+      },
+      {
+        "code": "GYM106849A",
+        "seg": "title[0]",
+        "in": 236,
+        "out": 87,
+        "cached": 0
+      },
+      {
+        "code": "GYM106849A",
+        "seg": "legend[0]",
+        "in": 231,
+        "out": 11,
+        "cached": 0
+      },
+      {
+        "code": "GYM106849A",
+        "seg": "legend[1]",
+        "in": 285,
+        "out": 135,
+        "cached": 0
+      },
+      {
+        "code": "GYM106849A",
+        "seg": "legend[2]",
+        "in": 304,
+        "out": 181,
+        "cached": 0
+      },
+      {
+        "code": "GYM106849A",
+        "seg": "legend[3]",
+        "in": 271,
+        "out": 141,
+        "cached": 47
+      },
+      {
+        "code": "GYM106849A",
+        "seg": "legend[4]",
+        "in": 293,
+        "out": 195,
+        "cached": 0
+      },
+      {
+        "code": "GYM106849A",
+        "seg": "legend[5]",
+        "in": 4642,
+        "out": 46,
+        "cached": 3379
+      },
+      {
+        "code": "GYM106849A",
+        "seg": "legend[6]",
+        "in": 226,
+        "out": 6,
+        "cached": 0
+      },
+      {
+        "code": "GYM106849A",
+        "seg": "legend[7]",
+        "in": 247,
+        "out": 30,
+        "cached": 0
+      },
+      {
+        "code": "GYM106849A",
+        "seg": "legend[8]",
+        "in": 306,
+        "out": 93,
+        "cached": 0
+      },
+      {
+        "code": "GYM106849A",
+        "seg": "legend[9]",
+        "in": 283,
+        "out": 78,
+        "cached": 0
+      },
+      {
+        "code": "GYM106849A",
+        "seg": "legend[10]",
+        "in": 289,
+        "out": 78,
+        "cached": 0
+      },
+      {
+        "code": "GYM106849A",
+        "seg": "legend[11]",
+        "in": 4645,
+        "out": 46,
+        "cached": 3379
+      },
+      {
+        "code": "GYM106849A",
+        "seg": "legend[12]",
+        "in": 248,
+        "out": 105,
+        "cached": 0
+      },
+      {
+        "code": "GYM106849A",
+        "seg": "legend[13]",
+        "in": 249,
+        "out": 37,
+        "cached": 0
+      },
+      {
+        "code": "GYM106849A",
+        "seg": "legend[14]",
+        "in": 253,
+        "out": 77,
+        "cached": 0
+      },
+      {
+        "code": "GYM106849A",
+        "seg": "legend[15]",
+        "in": 270,
+        "out": 58,
+        "cached": 0
+      },
+      {
+        "code": "GYM106849A",
+        "seg": "note[0]",
+        "in": 234,
+        "out": 54,
+        "cached": 0
+      },
+      {
+        "code": "GYM106849A",
+        "seg": "note[1]",
+        "in": 236,
+        "out": 17,
+        "cached": 0
+      },
+      {
+        "code": "GYM106849A",
+        "seg": "note[2]",
+        "in": 290,
+        "out": 78,
+        "cached": 0
+      },
+      {
+        "code": "GYM106849A",
+        "seg": "note[3]",
+        "in": 291,
+        "out": 85,
+        "cached": 0
+      },
+      {
+        "code": "GYM106849A",
+        "seg": "note[4]",
+        "in": 234,
+        "out": 70,
+        "cached": 0
+      },
+      {
+        "code": "GYM106849A",
+        "seg": "note[5]",
+        "in": 255,
+        "out": 85,
+        "cached": 0
+      },
+      {
+        "code": "GYM106849A",
+        "seg": "note[6]",
+        "in": 300,
+        "out": 91,
+        "cached": 0
+      },
+      {
+        "code": "GYM106849J",
+        "seg": "title[0]",
+        "in": 234,
+        "out": 96,
+        "cached": 0
+      },
+      {
+        "code": "GYM106849J",
+        "seg": "legend[0]",
+        "in": 4693,
+        "out": 112,
+        "cached": 3379
+      },
+      {
+        "code": "GYM106849J",
+        "seg": "legend[1]",
+        "in": 316,
+        "out": 217,
+        "cached": 0
+      },
+      {
+        "code": "GYM106849J",
+        "seg": "legend[2]",
+        "in": 283,
+        "out": 256,
+        "cached": 0
+      },
+      {
+        "code": "GYM106849J",
+        "seg": "legend[3]",
+        "in": 228,
+        "out": 7,
+        "cached": 0
+      },
+      {
+        "code": "GYM106849J",
+        "seg": "legend[4]",
+        "in": 268,
+        "out": 50,
+        "cached": 0
+      },
+      {
+        "code": "GYM106849J",
+        "seg": "input[0]",
+        "in": 262,
+        "out": 40,
+        "cached": 0
+      },
+      {
+        "code": "GYM106849J",
+        "seg": "output[0]",
+        "in": 272,
+        "out": 52,
+        "cached": 0
+      },
+      {
+        "code": "GYM106849J",
+        "seg": "output[1]",
+        "in": 255,
+        "out": 105,
+        "cached": 0
+      },
+      {
+        "code": "GYM106849I",
+        "seg": "title[0]",
+        "in": 235,
+        "out": 59,
+        "cached": 47
+      },
+      {
+        "code": "GYM106849I",
+        "seg": "legend[0]",
+        "in": 248,
+        "out": 31,
+        "cached": 0
+      },
+      {
+        "code": "GYM106849I",
+        "seg": "legend[1]",
+        "in": 309,
+        "out": 101,
+        "cached": 0
+      },
+      {
+        "code": "GYM106849I",
+        "seg": "legend[2]",
+        "in": 331,
+        "out": 357,
+        "cached": 0
+      },
+      {
+        "code": "GYM106849I",
+        "seg": "legend[3]",
+        "in": 4636,
+        "out": 39,
+        "cached": 3379
+      },
+      {
+        "code": "GYM106849I",
+        "seg": "legend[4]",
+        "in": 4649,
+        "out": 51,
+        "cached": 3379
+      },
+      {
+        "code": "GYM106849I",
+        "seg": "input[0]",
+        "in": 268,
+        "out": 129,
+        "cached": 47
+      },
+      {
+        "code": "GYM106849I",
+        "seg": "input[1]",
+        "in": 4677,
+        "out": 86,
+        "cached": 3379
+      },
+      {
+        "code": "GYM106849I",
+        "seg": "input[2]",
+        "in": 246,
+        "out": 25,
+        "cached": 0
+      },
+      {
+        "code": "GYM106849I",
+        "seg": "input[3]",
+        "in": 304,
+        "out": 375,
+        "cached": 0
+      },
+      {
+        "code": "GYM106849I",
+        "seg": "output[0]",
+        "in": 4653,
+        "out": 59,
+        "cached": 3379
+      },
+      {
+        "code": "GYM106849I",
+        "seg": "note[0]",
+        "in": 234,
+        "out": 57,
+        "cached": 47
+      }
+    ],
+    "leaderboard": {
+      "changed": false,
+      "players": 369,
+      "currentDate": "2026-12-02"
+    }
+  }
+}

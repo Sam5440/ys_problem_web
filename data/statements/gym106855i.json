@@ -1,0 +1,45 @@
+{
+  "code": "GYM106855I",
+  "letter": "I",
+  "title": "I. Triple Choice",
+  "contest": null,
+  "url": "https://codeforces.com/gym/106855/problem/I",
+  "difficulty": "*2100",
+  "timeLimit": "3 seconds",
+  "memoryLimit": "1024 megabytes",
+  "sections": {
+    "legend": [
+      "OpenAI o4-mini failed to solve this problem. Are you smarter than OpenAI o4-mini?",
+      "You have two integers $$$x$$$ and $$$y$$$, both initially $$$0$$$. You are given $$$n$$$ tuples of the form $$$(x_1,y_1,x_2,y_2,x_3,y_3)$$$. It is guaranteed that the points $$$(x_1,y_1)$$$, $$$(x_2,y_2)$$$, $$$(x_3,y_3)$$$ form a non-degenerate triangle for each tuple.",
+      "For each tuple, you must perform exactly one of the following options.",
+      "Add $$$x_1$$$ to $$$x$$$, and $$$y_1$$$ to $$$y$$$.",
+      "Add $$$x_2$$$ to $$$x$$$, and $$$y_2$$$ to $$$y$$$.",
+      "Add $$$x_3$$$ to $$$x$$$, and $$$y_3$$$ to $$$y$$$.",
+      "Please find the maximum value of $$$x^2+y^2$$$ achievable by selecting the options optimally."
+    ],
+    "input": [
+      "The first line contains a single integer $$$n$$$ denoting the number of tuples ($$$1 \\le n \\le 100\\,000$$$).",
+      "Each of the following $$$n$$$ lines contains six integers $$$x_{1i}$$$, $$$y_{1i}$$$, $$$x_{2i}$$$, $$$y_{2i}$$$, $$$x_{3i}$$$, $$$y_{3i}$$$ denoting the $$$i$$$-th tuple ($$$-10^4 \\le x_{ij}, y_{ij} \\le 10^4$$$).",
+      "It is guaranteed that the points $$$(x_{1i},y_{1i})$$$, $$$(x_{2i},y_{2i})$$$, $$$(x_{3i},y_{3i})$$$ form a non-degenerate triangle for each $$$i$$$."
+    ],
+    "output": [
+      "Output the maximum value of $$$x^2+y^2$$$ on one line."
+    ],
+    "note": [
+      "In the example, $$$(x,y)=(0,6)$$$ can be achieved by the following selection of options.",
+      "Add $$$1$$$ to $$$x$$$, and $$$4$$$ to $$$y$$$.",
+      "Add $$$1$$$ to $$$x$$$, and $$$2$$$ to $$$y$$$.",
+      "Add $$$-2$$$ to $$$x$$$, and $$$0$$$ to $$$y$$$.",
+      "It can be shown that $$$0^2 + 6^2 = 36$$$ is the maximum achievable value of $$$x^2+y^2$$$.",
+      "Note that you must select exactly one of the three options for each tuple, so selecting nothing for the third tuple is not possible.",
+      "![](https://espresso.codeforces.com/858633b4191bd34f417dce19e151d8c6f87e8802.png)",
+      "This area is not intentionally blank.  Please help Narwhy solve the problem on the previous page.   Apparently he is not much smarter than OpenAI o4-mini."
+    ]
+  },
+  "examples": [
+    {
+      "input": "3\n1 4 3 1 3 3\n2 -1 -2 1 1 2\n-4 -2 -1 -3 -2 0",
+      "output": "36"
+    }
+  ]
+}

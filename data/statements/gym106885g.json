@@ -1,0 +1,114 @@
+{
+  "code": "GYM106885G",
+  "letter": "G",
+  "title": "G. PSG",
+  "contest": null,
+  "url": "https://codeforces.com/gym/106885/problem/G",
+  "difficulty": "*2000",
+  "timeLimit": "1 second",
+  "memoryLimit": "256 megabytes",
+  "sections": {
+    "legend": [
+      "You are given an array $$$p$$$ of length $$$n$$$. Define a function $$$f(p)$$$ as: $$$$$$ f(p) = \\sum_{i=1}^n \\gcd(p_1, p_2, \\dots, p_i) $$$$$$ where $$$\\gcd$$$ denotes the greatest common divisor. In other words, $$$f(p)$$$ is the sum of the $$$\\gcd$$$ values of all prefixes of $$$p$$$.",
+      "Now, given an array $$$a$$$ of length $$$n$$$, compute the sum of $$$f(p)$$$ over all $$$n!$$$ permutations of $$$a$$$.",
+      "Note that if $$$a$$$ contains duplicate elements, some arrays will appear more than once. For example, if $$$a = [1, 1, 2]$$$, the array $$$[1, 2, 1]$$$ appears twice."
+    ],
+    "input": [
+      "The first line contains a single integer $$$n$$$ $$$(1 \\leq n \\leq 10^6)$$$, the length of the array $$$a$$$.",
+      "The second line contains $$$n$$$ space-separated integers $$$a_1, a_2, \\dots, a_n$$$ $$$(1 \\leq a_i \\leq 10^6)$$$, the elements of the array $$$a$$$."
+    ],
+    "output": [
+      "Output a single integer, the sum of $$$f(p)$$$ over all permutations of $$$a$$$. Since the result can be very large, print it modulo $$$10^9 + 7$$$."
+    ],
+    "note": [
+      "In the first example, there are $$$6$$$ permutations of elements of $$$a$$$:",
+      "$$$[2, 6, 3]$$$ — The value of $$$f$$$ for this permutation will be equal to $$$\\gcd(2) + \\gcd(2, 6) + \\gcd(2, 6, 3) = 2 + 2 + 1 = 5$$$.",
+      "$$$[2, 3, 6]$$$ — The value of $$$f$$$ for this permutation will be equal to $$$\\gcd(2) + \\gcd(2, 3) + \\gcd(2, 3, 6) = 2 + 1 + 1 = 4$$$.",
+      "$$$[3, 2, 6]$$$ — The value of $$$f$$$ for this permutation will be equal to $$$3 + 1 + 1 = 5$$$.",
+      "$$$[3, 6, 2]$$$ — The value of $$$f$$$ for this permutation will be equal to $$$3 + 3 + 1 = 7$$$.",
+      "$$$[6, 2, 3]$$$ — The value of $$$f$$$ for this permutation will be equal to $$$6 + 2 + 1 = 9$$$.",
+      "$$$[6, 3, 2]$$$ — The value of $$$f$$$ for this permutation will be equal to $$$6 + 3 + 1 = 10$$$.",
+      "So the answer will be $$$5 + 4 + 5 + 7 + 9 + 10 = 40$$$."
+    ]
+  },
+  "examples": [
+    {
+      "input": "3\n2 6 3",
+      "output": "40"
+    },
+    {
+      "input": "5\n2 15 7 7 10",
+      "output": "1596"
+    }
+  ],
+  "sectionsZh": {
+    "legend": [
+      {
+        "ai": "给定一个长度为 $$$n$$$ 的数组 $$$p$$$。定义函数 $$$f(p)$$$ 如下：$$$$$$ f(p) = \\sum_{i=1}^n \\gcd(p_1, p_2, \\dots, p_i) $$$$$$ where $$$\\gcd$$$ denotes the greatest common divisor. In other words, $$$f(p)$$$ is the sum of the $$$\\gcd$$$ values of all prefixes of $$$p$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "现在，给定一个长度为 $$$n$$$ 的数组 $$$a$$$，求 $$$a$$$ 的所有 $$$n!$$$ 个排列对应的 $$$f(p)$$$ 之和。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "注意，如果 $$$a$$$ 中包含重复元素，那么某些数组会出现多次。例如，如果 $$$a = [1, 1, 2]$$$，数组 $$$[1, 2, 1]$$$ 会出现两次。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "input": [
+      {
+        "ai": "第一行包含一个整数 $$$n$$$ $$$(1 \\leq n \\leq 10^6)$$$，表示数组 $$$a$$$ 的长度。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "第二行包含 $$$n$$$ 个以空格分隔的整数 $$$a_1, a_2, \\dots, a_n$$$ $$$(1 \\leq a_i \\leq 10^6)$$$，表示数组 $$$a$$$ 的元素。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "output": [
+      {
+        "ai": "输出一个整数，表示 $$$a$$$ 的所有排列对应的 $$$f(p)$$$ 之和。由于结果可能非常大，请输出其对 $$$10^9 + 7$$$ 取模的结果。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "note": [
+      {
+        "ai": "在第一个样例中，$$$a$$$ 中的元素共有 $$$6$$$ 种排列：",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "$$$[2, 6, 3]$$$ — 对于这个排列，$$$f$$$ 的值等于 $$$\\gcd(2) + \\gcd(2, 6) + \\gcd(2, 6, 3) = 2 + 2 + 1 = 5$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "$$$[2, 3, 6]$$$ — 对于这个排列，$$$f$$$ 的值将等于 $$$\\gcd(2) + \\gcd(2, 3) + \\gcd(2, 3, 6) = 2 + 1 + 1 = 4$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "$$$[3, 2, 6]$$$ — 对于这个排列，$$$f$$$ 的值等于 $$$3 + 1 + 1 = 5$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "$$$[3, 6, 2]$$$ — 对于这个排列，$$$f$$$ 的值将等于 $$$3 + 3 + 1 = 7$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "$$$[6, 2, 3]$$$ — 对于这个排列，$$$f$$$ 的值等于 $$$6 + 2 + 1 = 9$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "$$$[6, 3, 2]$$$ — 该排列的 $$$f$$$ 值将等于 $$$6 + 3 + 1 = 10$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "因此，答案为 $$$5 + 4 + 5 + 7 + 9 + 10 = 40$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ]
+  },
+  "titleZh": {
+    "ai": "G. PSG",
+    "aiModel": "GPT 5.6 Terra"
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "code": "GYM106881H",
+  "letter": "H",
+  "title": "H. Wrestling Japan Open",
+  "contest": null,
+  "url": "https://codeforces.com/gym/106881/problem/H",
+  "difficulty": "*2200",
+  "timeLimit": "3 seconds",
+  "memoryLimit": "1024 megabytes",
+  "sections": {
+    "legend": [
+      "In 20XX, a national wrestling competition called the Wrestling Japan Open will be held. The competition will be conducted according to the following rules.",
+      "At the start of the competition, all participating wrestlers line up in a queue.",
+      "The following procedure is repeated until only one wrestler remains in the queue: the first two wrestlers in the queue have a match, and the loser drops out of the queue, while the winner moves to the end of the queue.",
+      "The last one standing is the champion.",
+      "$$$n$$$ wrestlers have registered for the Wrestling Japan Open, and they are assigned entry IDs, $$$1$$$ through $$$n$$$. The wrestler with entry ID $$$i$$$ has a skill level $$$a_i$$$, and all the wrestlers have distinct skill levels. When two wrestlers fight each other, the one with a higher skill level always wins. In addition, spectator cheers become louder when a stronger wrestler appears in a match; when two wrestlers have skill levels $$$x$$$ and $$$y$$$, the loudness of cheers for this match is $$$\\max(x, y)$$$.",
+      "Since the competition will be held in a single day, it may be impossible to have all $$$n$$$ registered wrestlers take part in the competition. To address this limitation, the organizer considers $$$q$$$ scenarios. Scenario $$$j$$$ $$$(1 \\leq j \\leq q)$$$ is denoted as a pair of integers, $$$l_j$$$ and $$$r_j$$$ $$$(1 \\leq l_j  \\lt  r_j \\leq n)$$$. In scenario $$$j$$$, only wrestlers with entry IDs $$$l_j, l_j+1, \\dots, r_j$$$ participate in the competition, and at its start, the wrestlers line up in a queue in increasing order of their entry IDs. Your task is, for each scenario, to calculate the sum of loudnesses of cheers across all matches.",
+      "Figure H.1 illustrates scenario $$$1$$$ of Sample Input 1. The two wrestlers who fight in each match are depicted in black, and the other wrestlers in the queue are depicted in white. The number written inside each wrestler is their entry ID. The skill levels and the loudness of cheers for each match are also shown.",
+      "![](https://espresso.codeforces.com/301aa872a8d3eb1c56d45cfd83cd5b2718db6847.png)",
+      "Figure H.1: The first scenario of Sample Input 1"
+    ],
+    "input": [
+      "The input consists of a single test case of the following format.",
+      "$$$n$$$$$$a_1$$$ $$$a_2$$$ $$$\\cdots$$$ $$$a_n$$$$$$q$$$$$$l_1$$$ $$$r_1$$$$$$l_2$$$ $$$r_2$$$$$$\\vdots$$$$$$l_q$$$ $$$r_q$$$",
+      "The integer $$$n$$$ ($$$2 \\leq n \\leq 2 \\times 10^5$$$) is the number of registered wrestlers. For each $$$i$$$ $$$(1 \\leq i \\leq n)$$$, the integer $$$a_i$$$ $$$(1 \\leq a_i \\leq 10^9)$$$ is the skill level of the wrestler with entry ID $$$i$$$. The integers $$$a_1, a_2, \\dots, a_n$$$ are distinct from each other.",
+      "The integer $$$q$$$ ($$$1 \\leq q \\leq 2 \\times 10^5$$$) is the number of scenarios. For each $$$j$$$ $$$(1 \\leq j \\leq q)$$$, the two integers $$$l_j$$$ and $$$r_j$$$ $$$(1 \\leq l_j  \\lt  r_j \\leq n)$$$ indicate the range of the entry IDs in scenario $$$j$$$."
+    ],
+    "output": [
+      "Output $$$q$$$ lines. In the $$$j$$$-th line $$$(1 \\leq j \\leq q)$$$, output the sum of loudnesses of cheers in scenario $$$j$$$."
+    ]
+  },
+  "examples": [
+    {
+      "input": "4\n1 4 2 3\n2\n1 4\n2 4",
+      "output": "11\n8"
+    },
+    {
+      "input": "10\n25 68 13 77 47 19 69 23 82 84\n10\n1 10\n3 8\n2 7\n5 9\n1 9\n4 8\n3 5\n8 10\n2 8\n1 9",
+      "output": "659\n347\n368\n280\n584\n300\n154\n166\n436\n584"
+    }
+  ],
+  "sectionsZh": {
+    "legend": [
+      {
+        "ai": "20XX 年，一场名为 Wrestling Japan Open 的全国摔跤比赛将举行。比赛将按照以下规则进行。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "比赛开始时，所有参赛摔跤手排成一列。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "重复执行以下过程，直到队列中只剩下一名摔跤手：队列中的前两名摔跤手进行比赛，失败者离开队列，而获胜者移动到队列末尾。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "最后站着的人就是冠军。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "$$$n$$$ 名摔跤选手报名参加了 Wrestling Japan Open，他们被分配了从 $$$1$$$ 到 $$$n$$$ 的入场编号。入场编号为 $$$i$$$ 的选手的实力等级为 $$$a_i$$$，且所有选手的实力等级互不相同。两名选手交手时，实力等级较高的一方总是获胜。此外，实力更强的选手出现在比赛中时，观众的欢呼声会更响亮；当两名选手的实力等级分别为 $$$x$$$ 和 $$$y$$$ 时，这场比赛的欢呼声大小为 $$$\\max(x, y)$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "由于比赛将在一天内举行，可能无法让所有 $$$n$$$ 名已报名的摔跤手都参加比赛。为了解决这一限制，主办方考虑了 $$$q$$$ 种情景。情景 $$$j$$$ $$$(1 \\leq j \\leq q)$$$ 表示为一对整数 $$$l_j$$$ 和 $$$r_j$$$ $$$(1 \\leq l_j  \\lt  r_j \\leq n)$$$。在情景 $$$j$$$ 中，只有参赛编号为 $$$l_j, l_j+1, \\dots, r_j$$$ 的摔跤手参加比赛；比赛开始时，摔跤手按照参赛编号递增的顺序排成队列。你的任务是对每种情景，计算所有比赛中欢呼声响度的总和。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "图 H.1 展示了样例输入 1 中的场景 $$$1$$$。每场比赛中对决的两名摔跤手用黑色表示，队列中的其他摔跤手用白色表示。每名摔跤手内部标注的数字是其入场 ID。图中还展示了每场比赛的技能等级和欢呼声大小。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "![](https://espresso.codeforces.com/301aa872a8d3eb1c56d45cfd83cd5b2718db6847.png)",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "图 H.1：样例输入 1 的第一个场景",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "input": [
+      {
+        "ai": "输入由以下格式的一个测试用例组成。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "$$$n$$$$$$a_1$$$ $$$a_2$$$ $$$\\cdots$$$ $$$a_n$$$$$$q$$$$$$l_1$$$ $$$r_1$$$$$$l_2$$$ $$$r_2$$$$$$\\vdots$$$$$$l_q$$$ $$$r_q$$$",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "整数 $$$n$$$($$$2 \\leq n \\leq 2 \\times 10^5$$$)表示已注册的摔跤手数量。对于每个 $$$i$$$ $$$(1 \\leq i \\leq n)$$$，整数 $$$a_i$$$ $$$(1 \\leq a_i \\leq 10^9)$$$ 表示编号为 $$$i$$$ 的摔跤手的技能等级。整数 $$$a_1, a_2, \\dots, a_n$$$ 两两不同。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "整数 $$$q$$$($$$1 \\leq q \\leq 2 \\times 10^5$$$)表示场景的数量。对于每个 $$$j$$$ $$$(1 \\leq j \\leq q)$$$，两个整数 $$$l_j$$$ 和 $$$r_j$$$ $$$(1 \\leq l_j  \\lt  r_j \\leq n)$$$ 表示场景 $$$j$$$ 中条目 ID 的范围。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "output": [
+      {
+        "ai": "输出 $$$q$$$ 行。在第 $$$j$$$ 行 $$$(1 \\leq j \\leq q)$$$ 中，输出场景 $$$j$$$ 中所有欢呼声的响度之和。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ]
+  },
+  "titleZh": {
+    "ai": "H. 摔跤日本公开赛",
+    "aiModel": "GPT 5.6 Terra"
+  }
+}

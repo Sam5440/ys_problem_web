@@ -1,0 +1,128 @@
+{
+  "code": "GYM106849I",
+  "letter": "I",
+  "title": "I. Imprecise Location",
+  "contest": null,
+  "url": "https://codeforces.com/gym/106849/problem/I",
+  "difficulty": "*2200",
+  "timeLimit": "4.5 seconds",
+  "memoryLimit": "1024 megabytes",
+  "sections": {
+    "legend": [
+      "A reverse geocoding service maps coordinates to geographic regions. In this problem, you must implement such a service.",
+      "You are given $$$N$$$ geographic regions. Each region is an axis-aligned rectangle in the plane: its sides are parallel to the coordinate axes. It is described by two opposite corners $$$(X_1,Y_1)$$$ and $$$(X_2,Y_2)$$$, with $$$X_1  \\lt  X_2$$$ and $$$Y_1  \\lt  Y_2$$$. For any two regions, either one is strictly contained in the other or they are disjoint. Their boundaries do not touch or cross.",
+      "The service must answer $$$Q$$$ location queries. Each query is given by three integers $$$X$$$, $$$Y$$$ and $$$R$$$. The point $$$(X,Y)$$$ is the measured location, and $$$R$$$ describes the uncertainty of the measurement: the actual location can be any point inside or on the boundary of the axis-aligned query square with opposite corners $$$(X-R,Y-R)$$$ and $$$(X+R,Y+R)$$$. When $$$R=0$$$, the query square consists of the single point $$$(X,Y)$$$.",
+      "It is guaranteed that no corner of a query square lies on the boundary of any region. However, the boundary of a query square may intersect region boundaries.",
+      "For each query, determine the region of smallest area that is guaranteed to contain the actual location. In other words, find the region of smallest area that contains the entire query square, or report that no such region exists."
+    ],
+    "input": [
+      "The first line contains an integer $$$N$$$ ($$$1 \\leq N \\leq 2 \\times 10^{5}$$$) indicating the number of geographic regions. Each region is identified by a distinct integer from $$$1$$$ to $$$N$$$.",
+      "The $$$i$$$-th of the next $$$N$$$ lines describes region $$$i$$$ with four integers $$$X_1$$$, $$$Y_1$$$, $$$X_2$$$ and $$$Y_2$$$ ($$$-10^{9} \\leq X_1,Y_1,X_2,Y_2 \\leq 10^{9}$$$, $$$X_1  \\lt  X_2$$$ and $$$Y_1  \\lt  Y_2$$$), where $$$(X_1,Y_1)$$$ and $$$(X_2,Y_2)$$$ are two opposite corners of the corresponding rectangle.",
+      "The next line contains an integer $$$Q$$$ ($$$1 \\leq Q \\leq 2 \\times 10^{5}$$$) indicating the number of location queries.",
+      "Each of the next $$$Q$$$ lines describes a query with three integers $$$X$$$, $$$Y$$$ and $$$R$$$ ($$$-10^{9} \\leq X,Y \\leq 10^{9}$$$ and $$$0 \\leq R \\leq 10^{9}$$$), representing the query square with opposite corners $$$(X-R,Y-R)$$$ and $$$(X+R,Y+R)$$$. The corners of this square may lie outside the coordinate range given for $$$X$$$ and $$$Y$$$."
+    ],
+    "output": [
+      "For each query in the input, output a line with an integer identifying the region of smallest area that contains the entire query square. If no region contains the entire query square, output a line with the character \"*\" (asterisk) instead."
+    ],
+    "note": [
+      "Explanation for example 1",
+      "![](https://espresso.codeforces.com/a2706b552200844b7a4ca9ac086cd77913e25abc.png)",
+      "Explanation for example 2",
+      "![](https://espresso.codeforces.com/9536f9f2871317329fd03371eec5a79b9636c08b.png)",
+      "Explanation for example 3",
+      "![](https://espresso.codeforces.com/973d34be837699f8e64cfe88a878edf1265a2d2d.png)"
+    ]
+  },
+  "examples": [
+    {
+      "input": "2\n0 0 10 10\n2 2 6 6\n3\n4 4 1\n4 4 3\n9 5 2",
+      "output": "2\n1\n*"
+    },
+    {
+      "input": "3\n2 2 4 4\n8 0 14 6\n0 0 6 6\n4\n3 3 0\n1 1 0\n11 3 1\n7 3 2",
+      "output": "1\n3\n2\n*"
+    },
+    {
+      "input": "1\n-1 -1 1 1\n3\n0 0 0\n1 3 0\n0 0 2",
+      "output": "1\n*\n*"
+    }
+  ],
+  "sectionsZh": {
+    "legend": [
+      {
+        "ai": "反向地理编码服务可以将坐标映射到地理区域。在本题中，你需要实现这样一个服务。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "给定 $$$N$$$ 个地理区域。每个区域都是平面上一个边与坐标轴平行的矩形，由两个相对的顶点 $$$(X_1,Y_1)$$$ 和 $$$(X_2,Y_2)$$$ 描述，满足 $$$X_1  \\lt  X_2$$$ 和 $$$Y_1  \\lt  Y_2$$$。对于任意两个区域，要么其中一个严格包含于另一个内部，要么它们互不相交。它们的边界既不接触，也不交叉。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "服务需要回答 $$$Q$$$ 个位置查询。每个查询由三个整数 $$$X$$$、$$$Y$$$ 和 $$$R$$$ 给出。点 $$$(X,Y)$$$ 是测得的位置，而 $$$R$$$ 描述了测量的不确定性：实际位置可以是由对角顶点 $$$(X-R,Y-R)$$$ 和 $$$(X+R,Y+R)$$$ 确定的轴对齐查询正方形内或边界上的任意一点。当 $$$R=0$$$ 时，查询正方形仅由点 $$$(X,Y)$$$ 构成。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "保证查询正方形的任何顶点都不在任何区域的边界上。不过，查询正方形的边界可能与区域边界相交。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "对于每个查询，确定一个能够保证包含实际位置且面积最小的区域。换句话说，找出包含整个查询正方形且面积最小的区域；如果不存在这样的区域，则报告无解。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "input": [
+      {
+        "ai": "第一行包含一个整数 $$$N$$$($$$1 \\leq N \\leq 2 \\times 10^{5}$$$)，表示地理区域的数量。每个区域由 $$$1$$$ 到 $$$N$$$ 之间的一个互不相同的整数标识。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "接下来的 $$$N$$$ 行中，第 $$$i$$$ 行用四个整数 $$$X_1$$$、$$$Y_1$$$、$$$X_2$$$ 和 $$$Y_2$$$($$$-10^{9} \\leq X_1,Y_1,X_2,Y_2 \\leq 10^{9}$$$ 和 $$$X_1  \\lt  X_2$$$、$$$Y_1  \\lt  Y_2$$$)描述区域 $$$i$$$，其中 $$$(X_1,Y_1)$$$ 和 $$$(X_2,Y_2)$$$ 是对应矩形的两个对角顶点。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "下一行包含一个整数 $$$Q$$$($$$1 \\leq Q \\leq 2 \\times 10^{5}$$$)，表示位置查询的次数。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "接下来的 $$$Q$$$ 行中，每行描述一个查询，包含三个整数 $$$X$$$、$$$Y$$$ 和 $$$R$$$($$$-10^{9} \\leq X,Y \\leq 10^{9}$$$ 和 $$$0 \\leq R \\leq 10^{9}$$$)，表示对角顶点为 $$$(X-R,Y-R)$$$ 和 $$$(X+R,Y+R)$$$ 的查询正方形。这个正方形的顶点可能位于为 $$$X$$$ 和 $$$Y$$$ 给定的坐标范围之外。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "output": [
+      {
+        "ai": "对于输入中的每个询问，输出一行一个整数，表示能够完整包含该询问正方形的最小面积区域的编号。如果没有任何区域能够完整包含该询问正方形，则输出一行字符“*”（星号）。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "note": [
+      {
+        "ai": "样例 1 解释",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "![](https://espresso.codeforces.com/a2706b552200844b7a4ca9ac086cd77913e25abc.png)",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "样例 2 解释",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "![](https://espresso.codeforces.com/9536f9f2871317329fd03371eec5a79b9636c08b.png)",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "样例 3 的解释",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "![](https://espresso.codeforces.com/973d34be837699f8e64cfe88a878edf1265a2d2d.png)",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ]
+  },
+  "titleZh": {
+    "ai": "I. 不精确的位置",
+    "aiModel": "GPT 5.6 Terra"
+  }
+}

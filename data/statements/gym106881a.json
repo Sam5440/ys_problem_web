@@ -1,0 +1,175 @@
+{
+  "code": "GYM106881A",
+  "letter": "A",
+  "title": "A. Climbing Logistics",
+  "contest": null,
+  "url": "https://codeforces.com/gym/106881/problem/A",
+  "difficulty": "*1800",
+  "timeLimit": "2 seconds",
+  "memoryLimit": "1024 megabytes",
+  "sections": {
+    "legend": [
+      "An alpinist wants to climb up to the summit of the most sacred mountain of the Icpca Kingdom and return to the starting location. A single bidirectional route leads to the summit, with one hut at the summit and zero or more huts along the route.",
+      "As the trip would make her hungry, she has to carry some amount of food with her. Whether going up or down, walking from one location to another consumes an amount of food proportional to the distance she walks, that is, one unit of food per unit of distance. She cannot continue walking without food.",
+      "At each of the huts, she can leave there some amount of food she has, or, alternatively, take some amount already stored there. Huts can hold an unlimited amount of food. No food can be stored elsewhere.",
+      "Initially, she is at the starting location with no food, and all the huts are empty. She can buy an arbitrary amount of food at the starting location. However, at any time, the amount she can carry is limited. Thus, she may not be able to accomplish a round trip to the summit. Even if she can, she may have to move back and forth to store food in huts for later use to accomplish the trip.",
+      "Given the positions of the huts and the amount of food she can carry at one time, determine whether she can make a round trip to the summit. If it is possible, calculate the minimum amount of food she needs to buy."
+    ],
+    "input": [
+      "The input consists of a single test case of the following format.",
+      "$$$n$$$ $$$m$$$$$$d_{1}$$$ $$$d_{2}$$$ $$$\\cdots$$$ $$$d_{n}$$$",
+      "The first line contains two integers $$$n$$$ and $$$m$$$ ($$$1 \\le n \\le 3 \\times 10^5$$$, $$$1 \\le m \\le 10^9$$$), the number of huts and the maximum amount of food she can carry at one time, respectively.",
+      "The second line contains $$$n$$$ integers $$$d_1, d_2, \\ldots, d_n$$$ ($$$1 \\le d_1  \\lt  d_2  \\lt  \\cdots  \\lt  d_n \\le 10^9$$$), where $$$d_i$$$ is the distance from the starting location to the $$$i$$$-th hut. The $$$n$$$-th hut stands at the summit of the mountain."
+    ],
+    "output": [
+      "Output exactly one line as follows.",
+      "If the trip is impossible, output impossible.",
+      "If the trip is possible and the minimum amount of food to buy is at most $$$10^{9}$$$, output that amount.",
+      "If the trip is possible and the minimum amount of food to buy exceeds $$$10^{9}$$$, output many."
+    ],
+    "note": [
+      "For Sample Input 1, the following sequence of actions achieves the objective with $$$28$$$ units of food.",
+      "Buy $$$10$$$ units of food at the starting location.",
+      "Walk up to hut $$$1$$$ and store $$$4$$$ units of food there.",
+      "Walk down to the starting location and buy $$$10$$$ units.",
+      "Walk up again to hut $$$1$$$ and store $$$4$$$ more units.",
+      "Walk down once more to the starting location and buy $$$8$$$ units.",
+      "Walk up to hut $$$1$$$ and take $$$5$$$ units.",
+      "Continue walking up to hut $$$2$$$, which is at the summit.",
+      "Walk down to hut $$$1$$$ and take the remaining $$$3$$$ units.",
+      "Continue walking down to the starting location."
+    ]
+  },
+  "examples": [
+    {
+      "input": "2 10\n3 8",
+      "output": "28"
+    },
+    {
+      "input": "3 50000\n25000 49999 74999",
+      "output": "impossible"
+    },
+    {
+      "input": "2 1000000\n499999 501000",
+      "output": "many"
+    },
+    {
+      "input": "4 2026\n2 71 828 1828",
+      "output": "8766"
+    },
+    {
+      "input": "9 9\n4 8 10 12 15 17 18 21 23",
+      "output": "33534"
+    },
+    {
+      "input": "2 1000000000\n499999999 500000000",
+      "output": "1000000000"
+    }
+  ],
+  "sectionsZh": {
+    "legend": [
+      {
+        "ai": "一名登山者想要登上 Icpca 王国最神圣的山峰，并返回出发地点。只有一条双向路线通往山顶，山顶有一间小屋，路线沿途还有零间或多间小屋。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "由于这趟旅程会让她感到饥饿，她必须随身携带一些食物。无论是上山还是下山，从一个地点走到另一个地点都会消耗与行走距离成正比的食物，即每走一个单位的距离消耗一单位食物。没有食物时，她无法继续行走。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "在每个小屋，她都可以存放一些自己携带的食物，或者取走那里已经储存的一些食物。小屋可以存放无限量的食物。食物不能存放在其他地方。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "起初，她位于起点，身上没有食物，所有小屋也都是空的。她可以在起点购买任意数量的食物，但她随身携带的食物量始终有限。因此，她可能无法完成一次往返山顶的行程。即便能够完成，她也可能需要来回移动，把食物存放在小屋中，以便之后完成这次行程。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "给定小屋的位置以及她一次能携带的食物量，判断她是否能往返山顶。如果可以，计算她需要购买的最少食物量。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "input": [
+      {
+        "ai": "输入由一个测试用例组成，格式如下。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "$$$n$$$ $$$m$$$$$$d_{1}$$$ $$$d_{2}$$$ $$$\\cdots$$$ $$$d_{n}$$$",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "第一行包含两个整数 $$$n$$$ 和 $$$m$$$($$$1 \\le n \\le 3 \\times 10^5$$$、$$$1 \\le m \\le 10^9$$$)，分别表示小屋的数量和她一次最多能携带的食物量。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "第二行包含 $$$n$$$ 个整数 $$$d_1, d_2, \\ldots, d_n$$$ ($$$1 \\le d_1  \\lt  d_2  \\lt  \\cdots  \\lt  d_n \\le 10^9$$$)，其中 $$$d_i$$$ 表示起点到第 $$$i$$$ 个小屋的距离。第 $$$n$$$ 个小屋位于山顶。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "output": [
+      {
+        "ai": "按以下格式输出恰好一行。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "如果行程不可能，请输出 impossible。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "如果这趟旅程可行且需要购买的最少食物量不超过 $$$10^{9}$$$，输出该数量。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "如果这趟行程可行，且需要购买的最少食物量超过 $$$10^{9}$$$，则输出 many。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "note": [
+      {
+        "ai": "对于样例输入 1，以下操作序列可以用 $$$28$$$ 单位的食物达成目标。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "在起始地点购买 $$$10$$$ 单位的食物。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "走到小屋 $$$1$$$，并在那儿存放 $$$4$$$ 单位的食物。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "走到起始位置并购买 $$$10$$$ 单位。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "再次走到小屋 $$$1$$$，并再存入 $$$4$$$ 个单位。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "再往下走一次回到起点，并购买 $$$8$$$ 单位。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "走到小屋 $$$1$$$ 并取走 $$$5$$$ 个单位。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "继续向上行走，直到到达位于山顶的小屋 $$$2$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "走到小屋 $$$1$$$，拿走剩下的 $$$3$$$ 个单位。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "继续沿路步行回到起点。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ]
+  },
+  "titleZh": {
+    "ai": "A. 攀登后勤",
+    "aiModel": "GPT 5.6 Terra"
+  }
+}

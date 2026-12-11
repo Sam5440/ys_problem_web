@@ -1,0 +1,149 @@
+{
+  "code": "GYM106865C",
+  "letter": "C",
+  "title": "C. Graph Subsets",
+  "contest": null,
+  "url": "https://codeforces.com/gym/106865/problem/C",
+  "difficulty": "*1900",
+  "timeLimit": "2 seconds",
+  "memoryLimit": "256 megabytes",
+  "sections": {
+    "legend": [
+      "Consider an undirected tree. A subset of nodes of this tree is called good if there exists a node $$$r$$$ such that if the tree is rooted at $$$r$$$, no node in the subset is an ancestor of another node in the subset.",
+      "You are given a connected undirected graph of $$$N$$$ nodes numbered from $$$1$$$ to $$$N$$$ and $$$M$$$ edges numbered from $$$1$$$ to $$$M$$$. Each edge $$$j$$$ connects the nodes $$$U_j$$$ and $$$V_j$$$. The graph has no self-loops or duplicate edges. A subset of nodes of this graph is called ideal if there is some spanning tree of the graph for which this subset of nodes is good.",
+      "You are given a subset of nodes of this graph which has size at least 2. Find whether or not it is ideal. If it is ideal, find a valid spanning tree and root as specified above."
+    ],
+    "input": [
+      "The first line contains two integers, $$$N$$$ and $$$M$$$, respectively the number of nodes and number of edges.",
+      "The next $$$M$$$ lines describe the edges. The $$$j$$$-th line contains two numbers $$$U_j$$$ and $$$V_j$$$, the endpoints of the $$$j$$$-th edge.",
+      "The next line contains a single integer $$$S$$$, the size of the given subset of nodes.",
+      "The next line contains $$$S$$$ integers, $$$T_1, ... T_S$$$, the given subset of nodes.",
+      "Constraints",
+      "$$$2 \\leq N \\leq 3 \\times 10^5$$$",
+      "$$$N-1 \\leq M \\leq 3 \\times 10^5$$$",
+      "$$$1 \\leq U_j \\leq N$$$, $$$1 \\leq V_j \\leq N$$$, $$$U_j \\neq V_j$$$ for all $$$1 \\leq j \\leq M$$$.",
+      "$$$2 \\leq S \\leq N$$$",
+      "$$$1 \\leq T_k \\leq N$$$ for all $$$1 \\leq k \\leq S$$$.",
+      "All $$$T_k$$$ are distinct."
+    ],
+    "output": [
+      "If the given subset is not ideal, you should print a single line which is NO.",
+      "If the given subset is ideal, on the first line, you should print YES.",
+      "On the second line, you should print your chosen root.",
+      "Then, on the next $$$N-1$$$ lines you should describe your chosen spanning tree. Each line should contain the two endpoints of a single chosen edge. The two endpoints may be in any order. The edges themselves may be in any order."
+    ],
+    "note": [
+      "Samples",
+      "In Sample 1, the given subset is ideal. If the spanning tree in the sample output is chosen and rooted at 1, no node in the subset is an ancestor of another node in the subset.",
+      "In Sample 2, the given subset is not ideal. It is impossible to choose a valid spanning tree and root."
+    ]
+  },
+  "examples": [
+    {
+      "input": "6 7\n1 2\n2 3\n1 4\n5 6\n5 1\n6 3\n4 3\n3\n4 2 5",
+      "output": "YES\n1\n1 2\n1 4\n1 5\n2 3\n5 6"
+    },
+    {
+      "input": "6 7\n1 2\n2 3\n1 4\n5 6\n5 1\n6 3\n4 3\n3\n3 6 5",
+      "output": "NO"
+    }
+  ],
+  "sectionsZh": {
+    "legend": [
+      {
+        "ai": "考虑一棵无向树。若存在一个节点 $$$r$$$，使得将树以 $$$r$$$ 为根时，子集中没有任何一个节点是另一个节点的祖先，则称该树的一个节点子集是好的。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "给定一个连通无向图，包含 $$$N$$$ 个节点，编号从 $$$1$$$ 到 $$$N$$$，以及 $$$M$$$ 条边，编号从 $$$1$$$ 到 $$$M$$$。每条边 $$$j$$$ 连接节点 $$$U_j$$$ 和 $$$V_j$$$。图中没有自环或重边。如果存在该图的一棵生成树，使得某个节点子集在这棵生成树中是好的，则称该节点子集是理想的。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "给定该图中一个大小至少为 2 的节点子集。判断它是否为理想子集。若是，求出一棵符合上述要求的生成树和根。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "input": [
+      {
+        "ai": "第一行包含两个整数 $$$N$$$ 和 $$$M$$$，分别表示节点数和边数。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "接下来的 $$$M$$$ 行描述这些边。第 $$$j$$$ 行包含两个数 $$$U_j$$$ 和 $$$V_j$$$，它们是第 $$$j$$$ 条边的端点。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "下一行包含一个整数 $$$S$$$，表示给定节点子集的大小。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "下一行包含 $$$S$$$ 个整数 $$$T_1, ... T_S$$$，表示给定的节点子集。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "约束条件",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "$$$2 \\leq N \\leq 3 \\times 10^5$$$",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "$$$N-1 \\leq M \\leq 3 \\times 10^5$$$",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "$$$1 \\leq U_j \\leq N$$$、$$$1 \\leq V_j \\leq N$$$、$$$U_j \\neq V_j$$$ 对所有 $$$1 \\leq j \\leq M$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "$$$2 \\leq S \\leq N$$$",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "对于所有 $$$1 \\leq k \\leq S$$$，都有 $$$1 \\leq T_k \\leq N$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "所有 $$$T_k$$$ 都各不相同。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "output": [
+      {
+        "ai": "如果给定的子集不是理想的，你应输出一行 NO。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "若给定的子集是理想的，请在第一行输出 YES。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "在第二行，你应输出你选择的根。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "然后，在接下来的 $$$N-1$$$ 行中，你应描述你选择的生成树。每行应包含一条被选择边的两个端点。两个端点的顺序可以任意。边本身的顺序也可以任意。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "note": [
+      {
+        "ai": "样例",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "在样例 1 中，给定的子集是理想的。如果选择样例输出中的生成树，并以 1 为根，则子集中不存在一个节点是另一个节点的祖先。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "在样例 2 中，给定的子集并不理想。无法选择一棵满足条件的生成树及其根节点。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ]
+  },
+  "titleZh": {
+    "ai": "C. 图的子集",
+    "aiModel": "GPT 5.6 Terra"
+  }
+}

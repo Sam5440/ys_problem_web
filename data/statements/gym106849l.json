@@ -1,0 +1,94 @@
+{
+  "code": "GYM106849L",
+  "letter": "L",
+  "title": "L. Lookout Towers",
+  "contest": null,
+  "url": "https://codeforces.com/gym/106849/problem/L",
+  "difficulty": "*1600",
+  "timeLimit": "2 seconds",
+  "memoryLimit": "1024 megabytes",
+  "sections": {
+    "legend": [
+      "A kingdom has $$$N$$$ villages connected by $$$N-1$$$ two-way roads, so that it is possible to travel between any two villages using the roads. The distance between two villages is the minimum number of roads needed to travel from one village to the other.",
+      "Some villages have a watchtower, and there are at least two watchtowers in the kingdom. The king wants to know how close the two nearest watchtowers are, and how many pairs of watchtowers are that close."
+    ],
+    "input": [
+      "The first line contains an integer $$$N$$$ ($$$2 \\leq N \\leq 2 \\times 10^{5}$$$) indicating the number of villages. Each village is identified by a distinct integer from $$$1$$$ to $$$N$$$.",
+      "The second line contains $$$N$$$ integers $$${W_1}, {W_2}, \\ldots, {W_N}$$$, where $$$W_i=1$$$ if village $$$i$$$ has a watchtower, and $$$W_i=0$$$ otherwise. At least two of these values are $$$1$$$.",
+      "Each of the next $$$N-1$$$ lines contains two integers $$$U$$$ and $$$V$$$ ($$$1 \\leq U,V \\leq N$$$ and $$$U \\neq V$$$), indicating that there is a two-way road between villages $$$U$$$ and $$$V$$$. It is guaranteed that it is possible to travel between any two villages using the roads."
+    ],
+    "output": [
+      "Output a single line with two integers: the minimum distance between two different watchtowers, followed by the number of unordered pairs of watchtowers at that distance."
+    ],
+    "note": [
+      "Explanation for example 1",
+      "In this sample we have $$$N=5$$$ villages connected in a line, with watchtowers at both ends and in the middle (1–2–3–4–5). The minimum distance is $$$2$$$, with pairs $$$\\{1,3\\}$$$ and $$$\\{3,5\\}$$$ at that distance.",
+      "Explanation for example 2",
+      "Now we have $$$N=6$$$ villages, with watchtowers at villages $$$1$$$, $$$4$$$, $$$5$$$ and $$$6$$$. The pairs $$$\\{1,4\\}$$$, $$$\\{1,5\\}$$$, $$$\\{1,6\\}$$$ and $$$\\{4,5\\}$$$ are all at distance $$$2$$$. No other pair is at that distance or closer."
+    ]
+  },
+  "examples": [
+    {
+      "input": "5\n1 0 1 0 1\n5 4\n4 3\n3 2\n2 1",
+      "output": "2 2"
+    },
+    {
+      "input": "6\n1 0 0 1 1 1\n2 1\n4 2\n1 3\n6 3\n2 5",
+      "output": "2 4"
+    }
+  ],
+  "sectionsZh": {
+    "legend": [
+      {
+        "ai": "一个王国有 $$$N$$$ 个村庄，由 $$$N-1$$$ 条双向道路连接，因此可以通过这些道路在任意两个村庄之间通行。两个村庄之间的距离是从一个村庄到另一个村庄所需经过的最少道路数。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "一些村庄建有瞭望塔，且王国中至少有两座瞭望塔。国王想知道距离最近的两座瞭望塔相距多远，以及有多少对瞭望塔之间的距离等于这个最小距离。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "input": [
+      {
+        "ai": "第一行包含一个整数 $$$N$$$($$$2 \\leq N \\leq 2 \\times 10^{5}$$$)，表示村庄的数量。每个村庄由一个从 $$$1$$$ 到 $$$N$$$ 的不同整数标识。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "第二行包含 $$$N$$$ 个整数 $$${W_1}, {W_2}, \\ldots, {W_N}$$$，其中若村庄 $$$i$$$ 有瞭望塔，则 $$$W_i=1$$$；否则为 $$$W_i=0$$$。这些值中至少有两个是 $$$1$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "接下来的 $$$N-1$$$ 行中，每行包含两个整数 $$$U$$$ 和 $$$V$$$($$$1 \\leq U,V \\leq N$$$ 和 $$$U \\neq V$$$)，表示村庄 $$$U$$$ 和 $$$V$$$ 之间有一条双向道路。保证可以通过这些道路在任意两个村庄之间通行。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "output": [
+      {
+        "ai": "输出一行，包含两个整数：不同瞭望塔之间的最小距离，以及距离为该最小值的无序瞭望塔对数。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "note": [
+      {
+        "ai": "样例 1 解释",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "在这个样例中，有 $$$N=5$$$ 个村庄连成一条直线，两端和中间各有一座瞭望塔(1–2–3–4–5)。最小距离为 $$$2$$$，距离为该值的村庄对为 $$$\\{1,3\\}$$$ 和 $$$\\{3,5\\}$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "样例 2 解释",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "现在有 $$$N=6$$$ 个村庄，村庄 $$$1$$$、$$$4$$$、$$$5$$$ 和 $$$6$$$ 建有瞭望塔。 $$$\\{1,4\\}$$$、$$$\\{1,5\\}$$$、$$$\\{1,6\\}$$$ 和 $$$\\{4,5\\}$$$ 这些村庄对的距离都为 $$$2$$$。没有其他村庄对的距离小于或等于该距离。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ]
+  },
+  "titleZh": {
+    "ai": "L. 瞭望塔",
+    "aiModel": "GPT 5.6 Terra"
+  }
+}

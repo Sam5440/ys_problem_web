@@ -1,0 +1,113 @@
+{
+  "code": "GYM106849F",
+  "letter": "F",
+  "title": "F. Father's Footsteps",
+  "contest": null,
+  "url": "https://codeforces.com/gym/106849/problem/F",
+  "difficulty": "*1300",
+  "timeLimit": "1 second",
+  "memoryLimit": "1024 megabytes",
+  "sections": {
+    "legend": [
+      "Claudio works hard and enjoys helping others. Over the years, he has learned many skills: he can work as a farmhand, carpenter, engineer, mechanic, gravedigger, businessman, or neighborhood bar owner. Whatever the job, he does it exceptionally well, even without formal training.",
+      "Today he has $$$N$$$ jobs to do, in a fixed order, and each job requires a specific skill. Claudio needs to change tools whenever two consecutive jobs in his schedule require different skills. Notice that preparing the tools for his first job does not count as a tool change.",
+      "Claudio's son is following in his footsteps and wants to practice one of the skills. The son can choose any skill and perform all jobs requiring that skill. These jobs are removed from Claudio's schedule, while the order of all remaining jobs stays the same.",
+      "When choosing a skill to practice for the day, Claudio's son wants to help his father as much as possible, minimizing the number of tool changes that Claudio will need for the remaining jobs. What is this minimum number?"
+    ],
+    "input": [
+      "The first line contains an integer $$$N$$$ ($$$1 \\leq N \\leq 2 \\times 10^{5}$$$) indicating the number of jobs.",
+      "The second line contains $$$N$$$ integers $$${A_1}, {A_2}, \\ldots, {A_N}$$$ ($$$1 \\leq A_i \\leq N$$$), where $$$A_i$$$ is the skill required for the $$$i$$$-th job."
+    ],
+    "output": [
+      "Output a single line with an integer representing the minimum possible number of tool changes."
+    ],
+    "note": [
+      "Explanation for example 1",
+      "If Claudio's son performs all jobs requiring skill $$$1$$$, the remaining jobs require the skills $$$2\\ 2\\ 2\\ 3\\ 2$$$, and then Claudio needs to change tools twice. Choosing another skill does not reduce the number of tool changes.",
+      "Explanation for example 2",
+      "Choosing either skill $$$1$$$ or skill $$$2$$$ leaves a single job, so Claudio makes no tool changes.",
+      "Explanation for example 3",
+      "Claudio's son can choose skill $$$3$$$ and perform all five jobs, leaving Claudio with no jobs and hence no tool changes."
+    ]
+  },
+  "examples": [
+    {
+      "input": "8\n1 2 1 2 2 3 2 1",
+      "output": "2"
+    },
+    {
+      "input": "2\n1 2",
+      "output": "0"
+    },
+    {
+      "input": "5\n3 3 3 3 3",
+      "output": "0"
+    }
+  ],
+  "sectionsZh": {
+    "legend": [
+      {
+        "ai": "Claudio 工作勤奋，乐于助人。多年来，他掌握了许多技能：他可以当农场雇工、木匠、工程师、机械师、掘墓人、商人，也可以经营一家社区酒吧。无论从事什么工作，即使没有接受过正规培训，他也能干得格外出色。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "今天他有 $$$N$$$ 项工作要按固定顺序完成，每项工作都需要特定的技能。如果日程中相邻的两项工作需要不同的技能，Claudio 就需要更换工具。请注意，为第一项工作准备工具不算更换工具。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "Claudio 的儿子想要子承父业，练习其中一项技能。儿子可以选择任意一项技能，并完成所有需要该技能的工作。这些工作会从 Claudio 的日程中移除，而其余工作的顺序保持不变。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "在为当天选择要练习的技能时，Claudio 的儿子想尽可能帮助父亲，减少 Claudio 完成剩余工作所需的工具更换次数。最少需要更换多少次工具？",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "input": [
+      {
+        "ai": "第一行包含一个整数 $$$N$$$($$$1 \\leq N \\leq 2 \\times 10^{5}$$$)，表示任务的数量。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "第二行包含 $$$N$$$ 个整数 $$${A_1}, {A_2}, \\ldots, {A_N}$$$ ($$$1 \\leq A_i \\leq N$$$)，其中 $$$A_i$$$ 表示第 $$$i$$$ 项工作所需的技能。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "output": [
+      {
+        "ai": "输出一行，其中包含一个整数，表示工具更换次数的最小可能值。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "note": [
+      {
+        "ai": "样例 1 解释",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "如果 Claudio 的儿子完成所有需要技能 $$$1$$$ 的工作，则剩余工作需要技能 $$$2\\ 2\\ 2\\ 3\\ 2$$$，此时 Claudio 需要更换两次工具。选择其他技能并不能减少更换工具的次数。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "样例 2 的解释",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "无论选择技能 $$$1$$$ 还是技能 $$$2$$$，都只剩下一项工作，因此 Claudio 无需更换工具。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "样例 3 的解释",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "Claudio 的儿子可以选择技能 $$$3$$$ 并完成全部五项工作，使 Claudio 没有工作可做，因此工具也不会发生变化。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ]
+  },
+  "titleZh": {
+    "ai": "F. 父亲的足迹",
+    "aiModel": "GPT 5.6 Terra"
+  }
+}

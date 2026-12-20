@@ -1,0 +1,135 @@
+{
+  "code": "GYM106895A",
+  "letter": "A",
+  "title": "A. I Hate Multiples of Six",
+  "contest": null,
+  "url": "https://codeforces.com/gym/106895/problem/A",
+  "difficulty": "*1200",
+  "timeLimit": "1 second",
+  "memoryLimit": "1024 megabytes",
+  "sections": {
+    "legend": [
+      "Terrific Triceratops is allergic to 6 and wants to remove them from his lunch!",
+      "His meal consists of a string $$$s$$$ consisting of digits from $$$\\texttt{0}$$$ to $$$\\texttt{9}$$$.",
+      "In one move, he may choose a nonempty contiguous substring of the current string that represents an integer divisible by $$$6$$$, then delete it. The parts of the string on either side of the deleted substring are concatenated. Leading zeros are allowed in the chosen substring. For example, if the current string is $$$\\texttt{20305}$$$, he may delete the substring $$$\\texttt{030}$$$, which represents $$$30$$$, leaving $$$\\texttt{25}$$$.",
+      "Determine whether Terrific Triceratops can delete every digit of $$$s$$$ in one or more moves.",
+      "Solve $$$t$$$ cases for each input.",
+      "$$$1 \\le t \\le 5 \\cdot 10^5$$$.",
+      "$$$1 \\le |s| \\le 5 \\cdot 10^5$$$ for each test case.",
+      "Each string $$$s$$$ consists only of digits from $$$\\texttt{0}$$$ to $$$\\texttt{9}$$$.",
+      "The sum of $$$|s|$$$ over all test cases does not exceed $$$5 \\cdot 10^5$$$."
+    ],
+    "input": [
+      "The first line contains an integer $$$t$$$, the number of test cases.",
+      "Each of the next $$$t$$$ lines contains a string $$$s$$$ describing one test case."
+    ],
+    "output": [
+      "For each test case, output YES if it is possible to delete every digit of $$$s$$$, and NO otherwise.",
+      "You may output the answer in any case. For example, yes, Yes, and YES are all accepted.",
+      "There are $$$2$$$ subtasks for this problem.",
+      "Subtask 1 ($$$20$$$ points): The sum of $$$|s|$$$ over all test cases does not exceed $$$1000$$$.",
+      "Subtask 2 ($$$80$$$ points): No additional constraints."
+    ],
+    "note": [
+      "In the first test case, Terrific Triceratops may delete $$$030$$$ in one move, which leaves $$$240$$$. Since $$$240$$$ is divisible by $$$6$$$, it can be deleted, and so every digit of $$$s$$$ has been deleted using the provided moves.",
+      "In the second test case, it can be shown that it is impossible to delete all the digits.",
+      "In the third test case, Terrific Triceratops may delete $$$\\texttt{0}$$$ in one move."
+    ]
+  },
+  "examples": [
+    {
+      "input": "6\n203040\n20305\n0\n0301410592\n0006\n67",
+      "output": "YES\nNO\nYES\nNO\nYES\nNO"
+    }
+  ],
+  "sectionsZh": {
+    "legend": [
+      {
+        "ai": "Terrific Triceratops 对 6 过敏，想把午餐里的 6 都去掉！",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "他的餐食由一个字符串 $$$s$$$ 组成，该字符串由 $$$\\texttt{0}$$$ 到 $$$\\texttt{9}$$$ 的数字构成。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "在一次操作中，他可以选择当前字符串的一个非空连续子串，且该子串表示的整数能被 $$$6$$$ 整除，然后将其删除。被删除子串两侧的部分会拼接在一起。所选子串允许包含前导零。例如，如果当前字符串为 $$$\\texttt{20305}$$$，他可以删除子串 $$$\\texttt{030}$$$，它表示整数 $$$30$$$，删除后剩下 $$$\\texttt{25}$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "判断 Terrific Triceratops 能否通过一次或多次操作删除 $$$s$$$ 的所有数位。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "对于每个输入，求解 $$$t$$$ 个测试用例。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "$$$1 \\le t \\le 5 \\cdot 10^5$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "对于每个测试用例，$$$1 \\le |s| \\le 5 \\cdot 10^5$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "每个字符串 $$$s$$$ 仅由 $$$\\texttt{0}$$$ 到 $$$\\texttt{9}$$$ 的数字组成。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "所有测试用例中 $$$|s|$$$ 的总和不超过 $$$5 \\cdot 10^5$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "input": [
+      {
+        "ai": "第一行包含一个整数 $$$t$$$，表示测试用例的数量。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "接下来的 $$$t$$$ 行中，每行包含一个字符串 $$$s$$$，描述一个测试用例。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "output": [
+      {
+        "ai": "对于每个测试用例，如果可以删除 $$$s$$$ 的所有数位，输出 YES，否则输出 NO。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "你可以使用任意大小写输出答案。例如，yes、Yes 和 YES 都会被接受。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "本题共有 $$$2$$$ 个子任务。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "子任务 1($$$20$$$ 分)：所有测试用例的 $$$|s|$$$ 之和不超过 $$$1000$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "子任务 2($$$80$$$ 分)：无额外限制。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "note": [
+      {
+        "ai": "在第一个测试用例中，Terrific Triceratops 可以通过一次操作删除 $$$030$$$，剩下 $$$240$$$。由于 $$$240$$$ 能被 $$$6$$$ 整除，因此可以将其删除，这样就通过给定的操作删除了 $$$s$$$ 的所有数位。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "在第二个测试用例中，可以证明无法删除所有数字。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "在第三个测试用例中，Terrific Triceratops 可以在一次操作中删除 $$$\\texttt{0}$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ]
+  },
+  "titleZh": {
+    "ai": "A. 我讨厌六的倍数",
+    "aiModel": "GPT 5.6 Terra"
+  }
+}

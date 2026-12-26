@@ -1,0 +1,164 @@
+{
+  "code": "GYM106881D",
+  "letter": "D",
+  "title": "D. Order by Exclusive OR",
+  "contest": null,
+  "url": "https://codeforces.com/gym/106881/problem/D",
+  "difficulty": "*2200",
+  "timeLimit": "2 seconds",
+  "memoryLimit": "1024 megabytes",
+  "sections": {
+    "legend": [
+      "The judge program has a hidden sequence $$$(a_1, \\ldots, a_n)$$$ of pairwise distinct non-negative integers less than $$$2^{32}$$$. Your task is to determine the order of the elements of the sequence when sorted in ascending order by making queries.",
+      "In a single query, you specify an integer $$$x$$$ ($$$0 \\le x  \\lt  2^{32}$$$). The judge program then responds with the index $$$i$$$ that minimizes $$$(a_i \\oplus x)$$$ over $$$1 \\le i \\le n$$$. Here, $$$\\oplus$$$ denotes the bitwise exclusive OR operation. The bitwise exclusive OR of two non-negative integers is the integer whose binary representation has a $$$1$$$ in each bit position where exactly one of the two integers has a $$$1$$$, and a $$$0$$$ elsewhere. For example, $$$6 \\oplus 10 = (0110)_2 \\oplus (1010)_2 = (1100)_2 = 12$$$.",
+      "Note that, since the elements of the hidden sequence are distinct, the index $$$i$$$ returned in response to the query is uniquely determined.",
+      "Determine a permutation $$$(p_1, \\ldots, p_n)$$$ of $$$(1, \\ldots, n)$$$ such that $$$a_{p_1}  \\lt  \\cdots  \\lt  a_{p_n}$$$, by making a limited number of queries.",
+      "Interaction",
+      "The first line of input contains an integer $$$n$$$ ($$$3 \\le n \\le 1000$$$), the length of the hidden sequence. After reading this line, you may start making queries. To make a query, write a line of the form \"query $$$x$$$\", where $$$x$$$ is an integer between $$$0$$$ and $$$2^{32}-1$$$, inclusive. In response, an input line containing the value of $$$i$$$ ($$$1 \\le i \\le n$$$) that minimizes $$$(a_i \\oplus x)$$$ becomes available.",
+      "You can make up to $$$6000$$$ queries. Once you have determined the order of the elements of the hidden sequence when sorted in ascending order, write a line of the form \"answer $$$p_1$$$ $$$\\cdots$$$ $$$p_n$$$\", where $$$(p_1, \\ldots, p_n)$$$ is a permutation of $$$(1, \\ldots, n)$$$ satisfying $$$a_{p_1}  \\lt  \\cdots  \\lt  a_{p_n}$$$. After writing this line, the interaction stops, and your program must terminate without any extra output.",
+      "If your output does not conform to the specifications above, or if the number of queries exceeds $$$6000$$$, your submission will be judged as a wrong answer.",
+      "The hidden sequence $$$(a_1, \\ldots, a_n)$$$ is fixed before the interaction starts; it does not change during the interaction.",
+      "You are provided with a command-line tool for local testing. For more details, refer to the clarifications in the contest system.",
+      "Note",
+      "![](https://espresso.codeforces.com/a4af9e415b262782f22977560fca7220dd4b471e.png)",
+      "In Sample Interaction 1, a query with $$$x=0$$$ identifies the smallest element, and a query with $$$x=2^{32}-1$$$ identifies the largest element. Since $$$n=3$$$, these responses uniquely determine the order of all the elements.",
+      "In Sample Interaction 2, the hidden sequence is assumed to be $$$(a_1,a_2,a_3,a_4)=(14,2,59,33)$$$. For $$$x=6$$$,",
+      "$$$14 \\oplus 6 = 8$$$,",
+      "$$$2 \\oplus 6 = 4$$$,",
+      "$$$59 \\oplus 6 = 61$$$, and",
+      "$$$33 \\oplus 6 = 39$$$.",
+      "Thus, the judge program returns $$$2$$$, the index of the element that gives the minimum value."
+    ],
+    "input": [],
+    "output": [],
+    "note": [
+      "![](https://espresso.codeforces.com/a4af9e415b262782f22977560fca7220dd4b471e.png)",
+      "In Sample Interaction 1, a query with $$$x=0$$$ identifies the smallest element, and a query with $$$x=2^{32}-1$$$ identifies the largest element. Since $$$n=3$$$, these responses uniquely determine the order of all the elements.",
+      "In Sample Interaction 2, the hidden sequence is assumed to be $$$(a_1,a_2,a_3,a_4)=(14,2,59,33)$$$. For $$$x=6$$$,",
+      "$$$14 \\oplus 6 = 8$$$,",
+      "$$$2 \\oplus 6 = 4$$$,",
+      "$$$59 \\oplus 6 = 61$$$, and",
+      "$$$33 \\oplus 6 = 39$$$.",
+      "Thus, the judge program returns $$$2$$$, the index of the element that gives the minimum value."
+    ]
+  },
+  "examples": [],
+  "sectionsZh": {
+    "legend": [
+      {
+        "ai": "评测程序中有一个隐藏序列 $$$(a_1, \\ldots, a_n)$$$，其中的元素两两不同，且均为小于 $$$2^{32}$$$ 的非负整数。你的任务是通过询问，确定该序列按升序排列后的元素顺序。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "在一次查询中，你需要指定一个整数 $$$x$$$($$$0 \\le x  \\lt  2^{32}$$$)。随后，评测程序会返回使 $$$(a_i \\oplus x)$$$ 在 $$$1 \\le i \\le n$$$ 上取最小值的下标 $$$i$$$。这里，$$$\\oplus$$$ 表示按位异或运算。两个非负整数的按位异或结果，其二进制表示中，在这两个整数恰有一个对应位为 $$$1$$$ 的位置上为 $$$1$$$，其他位置上为 $$$0$$$。例如，$$$6 \\oplus 10 = (0110)_2 \\oplus (1010)_2 = (1100)_2 = 12$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "注意，由于隐藏序列中的元素各不相同，作为查询响应返回的索引 $$$i$$$ 是唯一确定的。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "通过有限次询问，确定一个 $$$(1, \\ldots, n)$$$ 的排列 $$$(p_1, \\ldots, p_n)$$$，使得 $$$a_{p_1}  \\lt  \\cdots  \\lt  a_{p_n}$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "交互",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "输入的第一行包含一个整数 $$$n$$$($$$3 \\le n \\le 1000$$$)，表示隐藏序列的长度。读入这一行后，你可以开始进行查询。查询时，输出一行，格式为 \"query $$$x$$$\"，其中 $$$x$$$ 是一个介于 $$$0$$$ 和 $$$2^{32}-1$$$(含)之间的整数。随后，你可以读入一个输入行，其中包含使 $$$(a_i \\oplus x)$$$ 最小化的 $$$i$$$ 的值($$$1 \\le i \\le n$$$)。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "你最多可以进行 $$$6000$$$ 次询问。一旦确定了隐藏序列中各元素按升序排列后的顺序，就输出一行，格式为 \"answer $$$p_1$$$ $$$\\cdots$$$ $$$p_n$$$\"，其中 $$$(p_1, \\ldots, p_n)$$$ 是满足 $$$a_{p_1}  \\lt  \\cdots  \\lt  a_{p_n}$$$ 的 $$$(1, \\ldots, n)$$$ 的一个排列。输出这一行后，交互即结束，你的程序必须立即终止，不得输出任何其他内容。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "如果你的输出不符合上述规范，或者查询次数超过 $$$6000$$$，你的提交将被判为错误答案。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "隐藏序列 $$$(a_1, \\ldots, a_n)$$$ 在交互开始前就已固定；在交互过程中不会发生变化。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "你可以使用命令行工具进行本地测试。有关更多详细信息，请参阅比赛系统中的说明。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "注意",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "![](https://espresso.codeforces.com/a4af9e415b262782f22977560fca7220dd4b471e.png)",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "在样例交互 1 中，参数为 $$$x=0$$$ 的询问会确定最小元素，参数为 $$$x=2^{32}-1$$$ 的询问会确定最大元素。由于 $$$n=3$$$，这些回答可以唯一确定所有元素的顺序。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "在样例交互 2 中，假定隐藏序列为 $$$(a_1,a_2,a_3,a_4)=(14,2,59,33)$$$。对于 $$$x=6$$$，",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "$$$14 \\oplus 6 = 8$$$,",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "$$$2 \\oplus 6 = 4$$$,",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "$$$59 \\oplus 6 = 61$$$，并且",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "$$$33 \\oplus 6 = 39$$$.",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "因此，评测程序返回 $$$2$$$，即使该值最小的元素的下标。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "note": [
+      {
+        "ai": "![](https://espresso.codeforces.com/a4af9e415b262782f22977560fca7220dd4b471e.png)",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "在样例交互 1 中，使用 $$$x=0$$$ 的查询可以确定最小元素，使用 $$$x=2^{32}-1$$$ 的查询可以确定最大元素。由于 $$$n=3$$$，这些响应可以唯一确定所有元素的顺序。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "在样例交互 2 中，假设隐藏序列为 $$$(a_1,a_2,a_3,a_4)=(14,2,59,33)$$$。对于 $$$x=6$$$，",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "$$$14 \\oplus 6 = 8$$$,",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "$$$2 \\oplus 6 = 4$$$,",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "$$$59 \\oplus 6 = 61$$$，并且",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "$$$33 \\oplus 6 = 39$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "因此，评测程序会返回 $$$2$$$，即使该元素取得最小值的下标。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ]
+  },
+  "titleZh": {
+    "ai": "D. 按异或排序",
+    "aiModel": "GPT 5.6 Terra"
+  }
+}

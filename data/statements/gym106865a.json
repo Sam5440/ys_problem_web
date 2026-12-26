@@ -1,0 +1,160 @@
+{
+  "code": "GYM106865A",
+  "letter": "A",
+  "title": "A. String conversion",
+  "contest": null,
+  "url": "https://codeforces.com/gym/106865/problem/A",
+  "difficulty": "*2200",
+  "timeLimit": "1.5 s",
+  "memoryLimit": "256 megabytes",
+  "sections": {
+    "legend": [
+      "You are given two strings $$$X$$$ and $$$Y$$$ of length $$$n$$$ each, consisting of characters A and B. The following two kinds of operations can be applied on the string $$$X$$$ any (including $$$0$$$) number of times:",
+      "You can replace an occurrence of AA by BA.",
+      "You can replace an occurrence of BB by AB.",
+      "For example, you can convert ABAA to ABBA, and then ABBA to AABA.",
+      "First, find whether it is possible to convert $$$X$$$ into $$$Y$$$ using any (including 0) number of allowed operations. If it is so possible, find the minimum number of operations required for the conversion.",
+      "Then, you need to process updates of the following types:",
+      "X p: Flip the $$$p-$$$th character in $$$X$$$. Make it $$$\\texttt{A}$$$ if it was $$$\\texttt{B}$$$ before, and make it $$$\\texttt{B}$$$ otherwise.",
+      "Y p: Flip the $$$p-$$$th character in $$$Y$$$. Make it $$$\\texttt{A}$$$ if it was $$$\\texttt{B}$$$ before, and make it $$$\\texttt{B}$$$ otherwise.",
+      "After each update, find if it is possible to convert $$$X$$$ into $$$Y$$$. Note that, you only have to check if it is possible to convert $$$X$$$ into $$$Y$$$; you don't have to actually convert it. Also, you don't have to print the minimum number of operations required after updating, in case the conversion is possible."
+    ],
+    "input": [
+      "The first line contains $$$t (1 \\le t \\le 100)$$$, the number of test cases. Then, the testcases follow:",
+      "The first line of each testcase contains two space separated integers $$$n (1 \\le n \\le 3 \\cdot 10^5)$$$ and $$$q (0 \\le q \\le 3 \\cdot 10^5)$$$, the length of both the strings, and the number of updates respectively.",
+      "The second line contains the string $$$X$$$.",
+      "The third line contains the string $$$Y$$$.",
+      "Each of the next $$$q$$$ lines contains two values, the first of which is a character, either X or Y, and the second is an integer $$$p$$$, representing the position at which the character has to be flipped.",
+      "It is guaranteed that the sum of $$$n$$$ over all test cases does not exceed $$$3 \\cdot 10^5$$$. The sum of $$$q$$$ over all testcases also does not exceed $$$3 \\cdot 10^5$$$."
+    ],
+    "output": [
+      "For each testcase:",
+      "On the first line, print \"YES\" if $$$X$$$ can be converted into $$$Y$$$ using the allowed operations, before any updates have been done. Otherwise, print \"NO\". Then, if the conversion is possible, print a single line containing the minimum number of operations required to do so.",
+      "Then, in the $$$i-$$$th of the next $$$q$$$ lines, print \"YES\" if it is possible to convert $$$X$$$ into $$$Y$$$, after the first $$$i$$$ updates and \"NO\" otherwise."
+    ],
+    "note": [
+      "In the first testcase, $$$X=\\texttt{A}$$$ and $$$Y=\\texttt{B}$$$. Since the conversion is not possible, we print \"NO\" on the first line. Then, there are no updates to process ($$$Q = 0$$$), so we move to the next testcase",
+      "In the second testcase:",
+      "Number of updates$$$X$$$$$$Y$$$Possible to convert?Minimum Number of moves required0ABAAAABAYES21ABAAAAAANO-2AAAAAAAAYES0 (not to be printed)",
+      "Before any updates are done, $$$X$$$ is $$$\\texttt{ABAA} $$$ and $$$Y$$$ is $$$\\texttt{AABA}$$$, and as explained earlier, we can do the conversion as: ABAA $$$\\rightarrow$$$ ABBA $$$\\rightarrow$$$ AABA",
+      "After the first update, $$$X$$$ is $$$\\texttt{ABAA} $$$ and $$$Y$$$ is $$$\\texttt{AAAA}$$$, and the conversion is not possible.",
+      "After the second update, $$$X = Y = \\texttt{AAAA} $$$, and the conversion is possible in $$$0$$$ operations."
+    ]
+  },
+  "examples": [
+    {
+      "input": "2\n1 0\nA\nB\n4 2\nABAA\nAABA\nY 3\nX 2",
+      "output": "NO\nYES\n2\nNO\nYES"
+    }
+  ],
+  "sectionsZh": {
+    "legend": [
+      {
+        "ai": "给定两个长度均为 $$$n$$$ 的字符串 $$$X$$$ 和 $$$Y$$$，它们仅由字符 A 和 B 组成。可以对字符串 $$$X$$$ 执行以下两种操作任意次(包括 $$$0$$$ 次)：",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "你可以将一处出现的 AA 替换为 BA。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "你可以将一处 BB 替换为 AB。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "例如，你可以将 ABAA 转换为 ABBA，然后将 ABBA 转换为 AABA。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "首先，判断是否可以通过任意次(包括 0 次)允许的操作将 $$$X$$$ 转换为 $$$Y$$$。如果可以，求出完成转换所需的最少操作次数。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "接下来，你需要处理以下类型的更新：",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "X p：翻转 $$$X$$$ 中的第 $$$p-$$$ 个字符。若该字符原先为 $$$\\texttt{B}$$$，则将其变为 $$$\\texttt{A}$$$；否则将其变为 $$$\\texttt{B}$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "Y p：翻转 $$$Y$$$ 中第 $$$p-$$$ 个字符。如果它原来是 $$$\\texttt{B}$$$，就将其改为 $$$\\texttt{A}$$$；否则将其改为 $$$\\texttt{B}$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "每次更新后，判断是否可以将 $$$X$$$ 转换为 $$$Y$$$。注意，你只需判断是否可以将 $$$X$$$ 转换为 $$$Y$$$，不必实际进行转换。此外，如果可以转换，也不必输出更新后所需的最少操作次数。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "input": [
+      {
+        "ai": "第一行包含 $$$t (1 \\le t \\le 100)$$$，表示测试用例的数量。接下来是各个测试用例：",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "每个测试用例的第一行包含两个由空格分隔的整数 $$$n (1 \\le n \\le 3 \\cdot 10^5)$$$ 和 $$$q (0 \\le q \\le 3 \\cdot 10^5)$$$，分别表示两个字符串的长度和更新次数。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "第二行包含字符串 $$$X$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "第三行包含字符串 $$$Y$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "接下来的 $$$q$$$ 行，每行包含两个值，第一个是字符 X 或 Y，第二个是整数 $$$p$$$，表示需要翻转该字符的位置。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "保证所有测试用例中 $$$n$$$ 的总和不超过 $$$3 \\cdot 10^5$$$。所有测试用例中 $$$q$$$ 的总和也不超过 $$$3 \\cdot 10^5$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "output": [
+      {
+        "ai": "对于每个测试用例：",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "在第一行，如果在进行任何更新之前，可以使用允许的操作将 $$$X$$$ 转换为 $$$Y$$$，则输出 \"YES\"。否则，输出 \"NO\"。然后，如果可以完成转换，则另起一行，输出所需的最少操作次数。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "然后，在接下来的 $$$q$$$ 行中的第 $$$i-$$$ 行，若在前 $$$i$$$ 次更新后可以将 $$$X$$$ 转换为 $$$Y$$$，则输出 \"YES\"，否则输出 \"NO\"。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "note": [
+      {
+        "ai": "在第一个测试用例中，$$$X=\\texttt{A}$$$ 和 $$$Y=\\texttt{B}$$$。由于无法进行转换，我们在第一行输出“NO”。然后，没有需要处理的更新($$$Q = 0$$$)，因此我们进入下一个测试用例。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "在第二个测试用例中：",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "更新次数$$$X$$$$$$Y$$$是否可以转换？所需的最少移动次数  \n0ABAAAABAYES2  \n1ABAAAAAANO-2  \nAAAAAAAAYES0(无需输出)",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "在进行任何更新之前，$$$X$$$ 是 $$$\\texttt{ABAA} $$$，$$$Y$$$ 是 $$$\\texttt{AABA}$$$，正如前面所述，我们可以按如下方式进行转换：ABAA $$$\\rightarrow$$$ ABBA $$$\\rightarrow$$$ AABA",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "第一次更新后，$$$X$$$ 为 $$$\\texttt{ABAA} $$$，$$$Y$$$ 为 $$$\\texttt{AAAA}$$$，此时无法进行转换。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "第二次更新后，$$$X = Y = \\texttt{AAAA} $$$，可以通过 $$$0$$$ 次操作完成转换。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ]
+  },
+  "titleZh": {
+    "ai": "A. 字符串转换",
+    "aiModel": "GPT 5.6 Terra"
+  }
+}

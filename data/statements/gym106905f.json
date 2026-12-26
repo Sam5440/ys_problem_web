@@ -1,0 +1,114 @@
+{
+  "code": "GYM106905F",
+  "letter": "F",
+  "title": "F. Parking Lot Robot",
+  "contest": null,
+  "url": "https://codeforces.com/gym/106905/problem/F",
+  "difficulty": "*1600",
+  "timeLimit": "1 second",
+  "memoryLimit": "512 megabytes",
+  "sections": {
+    "legend": [
+      "A well-known company has built a low-cost robot without cameras to monitor the parking lot outside its office and report which spaces are occupied.",
+      "The parking lot consists of a row of spaces along a straight driveway. Some spaces are occupied by cars, and others are empty. When the robot is in front of an occupied space, it sends a $$$1$$$ to the parking lot operator. When it is in front of an empty space, it sends a $$$0$$$. The parking state does not change while the robot is operating.",
+      "At each step, the robot moves exactly one space to the left or to the right. It reports whether its new space is occupied after every move. The robot cannot leave the parking lot.",
+      "The operator receives a string $$$s = s_1s_2\\ldots s_n$$$ of length $$$n$$$, containing the signals in the order they were sent. The operator knows the length of the parking lot, measured by the number of consecutive spaces along which the robot traveled, is the smallest possible for these signals. The actual length is unknown.",
+      "Reconstruct a parking lot of minimum possible length and determine where the robot was when it sent each signal."
+    ],
+    "input": [
+      "The first line contains an integer $$$n$$$, the number of signals sent by the robot ($$$1 \\le n \\le 2\\cdot 10^5$$$).",
+      "The second line contains a binary string $$$s$$$ of length $$$n$$$."
+    ],
+    "output": [
+      "On the first line, print an integer $$$m$$$, the minimum possible length of the parking lot.",
+      "On the second line, print a binary string $$$t$$$ of length $$$m$$$. The character at position $$$i$$$ must be $$$0$$$ if space $$$i$$$ is empty and $$$1$$$ if it is occupied by a car. The spaces are numbered from left to right.",
+      "On the third line, print $$$n$$$ integers $$$p_1,p_2,\\ldots,p_n$$$, the spaces where the robot was when it sent the respective signals.",
+      "The positions must satisfy $$$1\\le p_i\\le m$$$ for every $$$i$$$, $$$|p_{i+1}-p_i|=1$$$ for $$$1\\le i \\lt n$$$, and $$$t_{p_i}=s_i$$$ for $$$1\\le i\\le n$$$.",
+      "If there are several valid answers, print any of them."
+    ],
+    "note": [
+      "In the first example, a parking lot of length $$$2$$$ is enough. Its state is $$$10$$$, so the first space is occupied and the second is empty. The robot starts at space 2 and observes spaces $$$2, 1, 2, 1, 2$$$ in that order.",
+      "In the second example, the robot moves through parking lot $$$00110$$$ from the first space to the fifth. No shorter parking lot can produce the given sequence."
+    ]
+  },
+  "examples": [
+    {
+      "input": "5\n01010",
+      "output": "2\n10\n2 1 2 1 2"
+    },
+    {
+      "input": "5\n00110",
+      "output": "5\n00110\n1 2 3 4 5"
+    }
+  ],
+  "sectionsZh": {
+    "legend": [
+      {
+        "ai": "一家知名公司制造了一台不带摄像头的低成本机器人，用于监控其办公室外的停车场，并报告哪些车位已被占用。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "停车场由沿一条笔直车道排列的一排停车位组成。有些停车位停有汽车，其余停车位则为空。当机器人位于一个已被占用的停车位前时，它会向停车场管理员发送一个 $$$1$$$；当它位于一个空停车位前时，则会发送一个 $$$0$$$。机器人工作期间，停车位的占用状态不会改变。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "每一步，机器人恰好向左或向右移动一个车位。每次移动后，它都会报告新到达的车位是否被占用。机器人不能离开停车场。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "操作员收到一个长度为 $$$n$$$ 的字符串 $$$s = s_1s_2\\ldots s_n$$$，其中按发送顺序记录了这些信号。操作员知道，停车场的长度(以机器人行经的连续车位数量衡量)是在符合这些信号的所有情况中最小的。实际长度未知。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "重建一个长度尽可能短的停车场，并确定机器人发送每个信号时所在的位置。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "input": [
+      {
+        "ai": "第一行包含一个整数 $$$n$$$，表示机器人发送的信号数量($$$1 \\le n \\le 2\\cdot 10^5$$$)。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "第二行包含一个长度为 $$$n$$$ 的二进制字符串 $$$s$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "output": [
+      {
+        "ai": "第一行输出一个整数 $$$m$$$，表示停车场的最小可能长度。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "在第二行，输出一个长度为 $$$m$$$ 的二进制字符串 $$$t$$$。如果停车位 $$$i$$$ 为空，则位置 $$$i$$$ 上的字符必须为 $$$0$$$；如果该停车位被一辆车占用，则该字符必须为 $$$1$$$。停车位从左到右编号。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "在第三行，输出 $$$n$$$ 个整数 $$$p_1,p_2,\\ldots,p_n$$$，表示机器人发送各个信号时所在的格子。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "对于每个 $$$i$$$，位置必须满足 $$$1\\le p_i\\le m$$$；对于 $$$1\\le i \\lt n$$$，满足 $$$|p_{i+1}-p_i|=1$$$；对于 $$$1\\le i\\le n$$$，满足 $$$t_{p_i}=s_i$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "如果有多个合法答案，输出其中任意一个即可。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "note": [
+      {
+        "ai": "在第一个样例中，长度为 $$$2$$$ 的停车场就足够了。其状态为 $$$10$$$，因此第一个车位被占用，第二个车位为空。机器人从第 2 个车位出发，按顺序观察车位 $$$2, 1, 2, 1, 2$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "在第二个示例中，机器人穿过停车场 $$$00110$$$，从第一个车位移动到第五个车位。没有更短的停车场能够产生给定的序列。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ]
+  },
+  "titleZh": {
+    "ai": "F. 停车场机器人",
+    "aiModel": "GPT 5.6 Terra"
+  }
+}

@@ -1,0 +1,648 @@
+{
+  "runId": 47292558169,
+  "event": "schedule",
+  "startedAt": "2026-12-04T07:51:13Z",
+  "savedAt": "2026-12-04T08:15:10.988Z",
+  "url": "https://github.com/Sam5440/ys_problem_web/actions/runs/47292558169",
+  "jobName": "update",
+  "failure": false,
+  "summary": {
+    "fetched": [
+      {
+        "code": "GYM106416A",
+        "title": "A. Ants on a Ring"
+      },
+      {
+        "code": "GYM106416B",
+        "title": "B. Booksort"
+      }
+    ],
+    "fetchFailed": [],
+    "aiByProblem": [
+      "GYM106416A",
+      "GYM106416B",
+      "GYM106849I"
+    ],
+    "aiLines": [
+      "[3/4] ✗ GYM104922B — fetch/parse failed",
+      "[4/4] ✗ GYM106826H — fetch/parse failed",
+      "✓ title[0]: A. 圆环上的蚂蚁… [tokens in=236 out=57 cached=0]",
+      "✓ legend[0]: 圆上有 $$$N$$$ 只蚂蚁。圆上有 $$$L$$$ 个位置，顺时针编号从 $$$1$$$ 到… [tokens in=3772 out=109 cached=2662]",
+      "✓ legend[1]: 在圆上，即使是在两个位置之间，任意时刻也不能有两只蚂蚁处于同一位置。例如，假设某只蚂蚁在一秒内沿… [tokens in=284 out=143 cached=0]",
+      "✓ legend[2]: 停留在位置 $$$2$$$(蚂蚁会在位置 $$$2$$$ 相遇)。… [tokens in=247 out=84 cached=0]",
+      "✓ legend[3]: 沿逆时针方向从位置 $$$3$$$ 移动到位置 $$$2$$$(蚂蚁会在位置 $$$2$$$ 相… [tokens in=255 out=99 cached=0]",
+      "✓ legend[4]: 逆时针从位置 $$$2$$$ 移动到位置 $$$1$$$(蚂蚁会在位置 s $$$1$$$ 和 … [tokens in=261 out=159 cached=0]",
+      "✓ legend[5]: 判断是否能让所有蚂蚁都到达各自的目标位置；如果可以，求出所需的最少秒数。也就是说，求最小的 $$… [tokens in=277 out=70 cached=0]",
+      "✓ input[0]: 第一行包含两个整数 $$$N$$$($$$1 \\leq N \\leq 1000$$$)和 $$$… [tokens in=265 out=232 cached=0]",
+      "✓ input[1]: 第二行包含 $$$N$$$ 个互不相同的整数 $$${A_1}, {A_2}, \\ldots, … [tokens in=266 out=56 cached=0]",
+      "✓ input[2]: 第三行包含 $$$N$$$ 个互不相同的整数 $$${B_1}, {B_2}, \\ldots, … [tokens in=267 out=57 cached=0]",
+      "✓ output[0]: 输出一行整数，表示所有蚂蚁到达目标所需的最短时间；如果不可能，则输出字符“*”。… [tokens in=3714 out=34 cached=2662]",
+      "✓ note[0]: 样例 1 解释… [tokens in=234 out=66 cached=47]",
+      "✓ note[1]: 两只蚂蚁从它们的目标位置 s 出发，因此答案是 $$$0$$$。… [tokens in=247 out=83 cached=0]",
+      "✓ note[2]: 样例 2 解释… [tokens in=234 out=48 cached=0]",
+      "✓ note[3]: 两只蚂蚁可以同时顺时针或逆时针移动，只需 $$$1$$$ 秒即可到达目标。… [tokens in=3705 out=32 cached=2662]",
+      "✓ note[4]: 样例 5 的解释… [tokens in=230 out=10 cached=0]",
+      "✓ note[5]: 三只蚂蚁都可以逆时针移动，其中第二只蚂蚁会停留一秒。… [tokens in=3700 out=29 cached=2662]",
+      "✓ title[0]: B. 书籍排序… [tokens in=233 out=72 cached=0]",
+      "✓ legend[0]: Beatriz 一直很喜欢阅读，因此她决定开一家书店，这样就能整天与书为伴。她希望确保书籍摆放得… [tokens in=270 out=75 cached=0]",
+      "✓ legend[1]: 书店的一个大书架上有 $$$N$$$ 堆书排成一行，从左到右编号为 $$$1$$$ 到 $$$N… [tokens in=313 out=95 cached=0]",
+      "✓ legend[2]: 然而，Beatriz 很懒，她实在不想亲自整理这些书。于是，她向最好的朋友 Bernardo 寻… [tokens in=335 out=133 cached=0]",
+      "✓ legend[3]: Beatriz 不想花太多时间让 Bernardo 帮她搬动书籍。她想要一串不超过 $$$10^… [tokens in=3750 out=76 cached=2662]",
+      "✓ input[0]: 第一行包含一个整数 $$$N$$$($$$2 \\le N \\le 5000$$$)，表示书架上的… [tokens in=271 out=135 cached=0]",
+      "✓ input[1]: 第二行包含 $$$N$$$ 个整数 $$${A_1}, {A_2}, \\ldots, {A_N}… [tokens in=259 out=46 cached=0]",
+      "✓ output[0]: 第一行必须包含一个整数 $$$k$$$($$$0 \\le k \\le 10^{5}$$$)，表示… [tokens in=252 out=73 cached=47]",
+      "✓ output[1]: 接下来的 $$$k$$$ 行中，每行必须用两个整数 $$$i$$$ 和 $$$j$$$($$$1… [tokens in=307 out=96 cached=0]",
+      "✓ output[2]: 可以证明，在给定约束下，一定存在合法答案。如果有多种解，输出任意一种即可；无需最小化 $$$k$… [tokens in=260 out=38 cached=0]",
+      "✓ note[0]: 示例 1 的解释… [tokens in=234 out=46 cached=0]"
+    ],
+    "aiDone": 40,
+    "addedFiles": [],
+    "pushed": false,
+    "tokenUsage": {
+      "model": "gpt-5.6-terra",
+      "modelLabel": "GPT 5.6 Terra",
+      "ok": 40,
+      "fail": 0,
+      "in": 27578,
+      "out": 2889,
+      "cached": 13451,
+      "segments": [
+        {
+          "code": "GYM106416A",
+          "seg": "title[0]",
+          "in": 236,
+          "out": 57,
+          "cached": 0
+        },
+        {
+          "code": "GYM106416A",
+          "seg": "legend[0]",
+          "in": 3772,
+          "out": 109,
+          "cached": 2662
+        },
+        {
+          "code": "GYM106416A",
+          "seg": "legend[1]",
+          "in": 284,
+          "out": 143,
+          "cached": 0
+        },
+        {
+          "code": "GYM106416A",
+          "seg": "legend[2]",
+          "in": 247,
+          "out": 84,
+          "cached": 0
+        },
+        {
+          "code": "GYM106416A",
+          "seg": "legend[3]",
+          "in": 255,
+          "out": 99,
+          "cached": 0
+        },
+        {
+          "code": "GYM106416A",
+          "seg": "legend[4]",
+          "in": 261,
+          "out": 159,
+          "cached": 0
+        },
+        {
+          "code": "GYM106416A",
+          "seg": "legend[5]",
+          "in": 277,
+          "out": 70,
+          "cached": 0
+        },
+        {
+          "code": "GYM106416A",
+          "seg": "input[0]",
+          "in": 265,
+          "out": 232,
+          "cached": 0
+        },
+        {
+          "code": "GYM106416A",
+          "seg": "input[1]",
+          "in": 266,
+          "out": 56,
+          "cached": 0
+        },
+        {
+          "code": "GYM106416A",
+          "seg": "input[2]",
+          "in": 267,
+          "out": 57,
+          "cached": 0
+        },
+        {
+          "code": "GYM106416A",
+          "seg": "output[0]",
+          "in": 3714,
+          "out": 34,
+          "cached": 2662
+        },
+        {
+          "code": "GYM106416A",
+          "seg": "note[0]",
+          "in": 234,
+          "out": 66,
+          "cached": 47
+        },
+        {
+          "code": "GYM106416A",
+          "seg": "note[1]",
+          "in": 247,
+          "out": 83,
+          "cached": 0
+        },
+        {
+          "code": "GYM106416A",
+          "seg": "note[2]",
+          "in": 234,
+          "out": 48,
+          "cached": 0
+        },
+        {
+          "code": "GYM106416A",
+          "seg": "note[3]",
+          "in": 3705,
+          "out": 32,
+          "cached": 2662
+        },
+        {
+          "code": "GYM106416A",
+          "seg": "note[4]",
+          "in": 230,
+          "out": 10,
+          "cached": 0
+        },
+        {
+          "code": "GYM106416A",
+          "seg": "note[5]",
+          "in": 3700,
+          "out": 29,
+          "cached": 2662
+        },
+        {
+          "code": "GYM106416B",
+          "seg": "title[0]",
+          "in": 233,
+          "out": 72,
+          "cached": 0
+        },
+        {
+          "code": "GYM106416B",
+          "seg": "legend[0]",
+          "in": 270,
+          "out": 75,
+          "cached": 0
+        },
+        {
+          "code": "GYM106416B",
+          "seg": "legend[1]",
+          "in": 313,
+          "out": 95,
+          "cached": 0
+        },
+        {
+          "code": "GYM106416B",
+          "seg": "legend[2]",
+          "in": 335,
+          "out": 133,
+          "cached": 0
+        },
+        {
+          "code": "GYM106416B",
+          "seg": "legend[3]",
+          "in": 3750,
+          "out": 76,
+          "cached": 2662
+        },
+        {
+          "code": "GYM106416B",
+          "seg": "input[0]",
+          "in": 271,
+          "out": 135,
+          "cached": 0
+        },
+        {
+          "code": "GYM106416B",
+          "seg": "input[1]",
+          "in": 259,
+          "out": 46,
+          "cached": 0
+        },
+        {
+          "code": "GYM106416B",
+          "seg": "output[0]",
+          "in": 252,
+          "out": 73,
+          "cached": 47
+        },
+        {
+          "code": "GYM106416B",
+          "seg": "output[1]",
+          "in": 307,
+          "out": 96,
+          "cached": 0
+        },
+        {
+          "code": "GYM106416B",
+          "seg": "output[2]",
+          "in": 260,
+          "out": 38,
+          "cached": 0
+        },
+        {
+          "code": "GYM106416B",
+          "seg": "note[0]",
+          "in": 234,
+          "out": 46,
+          "cached": 0
+        },
+        {
+          "code": "GYM106416B",
+          "seg": "note[1]",
+          "in": 247,
+          "out": 29,
+          "cached": 0
+        },
+        {
+          "code": "GYM106416B",
+          "seg": "note[2]",
+          "in": 234,
+          "out": 52,
+          "cached": 47
+        },
+        {
+          "code": "GYM106416B",
+          "seg": "note[3]",
+          "in": 261,
+          "out": 48,
+          "cached": 0
+        },
+        {
+          "code": "GYM106416B",
+          "seg": "note[4]",
+          "in": 230,
+          "out": 10,
+          "cached": 0
+        },
+        {
+          "code": "GYM106416B",
+          "seg": "note[5]",
+          "in": 253,
+          "out": 85,
+          "cached": 0
+        },
+        {
+          "code": "GYM106416B",
+          "seg": "note[6]",
+          "in": 253,
+          "out": 89,
+          "cached": 0
+        },
+        {
+          "code": "GYM106416B",
+          "seg": "note[7]",
+          "in": 262,
+          "out": 121,
+          "cached": 0
+        },
+        {
+          "code": "GYM106849I",
+          "seg": "note[1]",
+          "in": 232,
+          "out": 42,
+          "cached": 0
+        },
+        {
+          "code": "GYM106849I",
+          "seg": "note[2]",
+          "in": 234,
+          "out": 58,
+          "cached": 0
+        },
+        {
+          "code": "GYM106849I",
+          "seg": "note[3]",
+          "in": 232,
+          "out": 36,
+          "cached": 0
+        },
+        {
+          "code": "GYM106849I",
+          "seg": "note[4]",
+          "in": 230,
+          "out": 10,
+          "cached": 0
+        },
+        {
+          "code": "GYM106849I",
+          "seg": "note[5]",
+          "in": 232,
+          "out": 56,
+          "cached": 0
+        }
+      ],
+      "totalTokens": 30467,
+      "warmup": {
+        "ok": true,
+        "mode": "system-only",
+        "in": 222,
+        "out": 75,
+        "cached": 0
+      }
+    },
+    "tokenSegments": [
+      {
+        "code": "GYM106416A",
+        "seg": "title[0]",
+        "in": 236,
+        "out": 57,
+        "cached": 0
+      },
+      {
+        "code": "GYM106416A",
+        "seg": "legend[0]",
+        "in": 3772,
+        "out": 109,
+        "cached": 2662
+      },
+      {
+        "code": "GYM106416A",
+        "seg": "legend[1]",
+        "in": 284,
+        "out": 143,
+        "cached": 0
+      },
+      {
+        "code": "GYM106416A",
+        "seg": "legend[2]",
+        "in": 247,
+        "out": 84,
+        "cached": 0
+      },
+      {
+        "code": "GYM106416A",
+        "seg": "legend[3]",
+        "in": 255,
+        "out": 99,
+        "cached": 0
+      },
+      {
+        "code": "GYM106416A",
+        "seg": "legend[4]",
+        "in": 261,
+        "out": 159,
+        "cached": 0
+      },
+      {
+        "code": "GYM106416A",
+        "seg": "legend[5]",
+        "in": 277,
+        "out": 70,
+        "cached": 0
+      },
+      {
+        "code": "GYM106416A",
+        "seg": "input[0]",
+        "in": 265,
+        "out": 232,
+        "cached": 0
+      },
+      {
+        "code": "GYM106416A",
+        "seg": "input[1]",
+        "in": 266,
+        "out": 56,
+        "cached": 0
+      },
+      {
+        "code": "GYM106416A",
+        "seg": "input[2]",
+        "in": 267,
+        "out": 57,
+        "cached": 0
+      },
+      {
+        "code": "GYM106416A",
+        "seg": "output[0]",
+        "in": 3714,
+        "out": 34,
+        "cached": 2662
+      },
+      {
+        "code": "GYM106416A",
+        "seg": "note[0]",
+        "in": 234,
+        "out": 66,
+        "cached": 47
+      },
+      {
+        "code": "GYM106416A",
+        "seg": "note[1]",
+        "in": 247,
+        "out": 83,
+        "cached": 0
+      },
+      {
+        "code": "GYM106416A",
+        "seg": "note[2]",
+        "in": 234,
+        "out": 48,
+        "cached": 0
+      },
+      {
+        "code": "GYM106416A",
+        "seg": "note[3]",
+        "in": 3705,
+        "out": 32,
+        "cached": 2662
+      },
+      {
+        "code": "GYM106416A",
+        "seg": "note[4]",
+        "in": 230,
+        "out": 10,
+        "cached": 0
+      },
+      {
+        "code": "GYM106416A",
+        "seg": "note[5]",
+        "in": 3700,
+        "out": 29,
+        "cached": 2662
+      },
+      {
+        "code": "GYM106416B",
+        "seg": "title[0]",
+        "in": 233,
+        "out": 72,
+        "cached": 0
+      },
+      {
+        "code": "GYM106416B",
+        "seg": "legend[0]",
+        "in": 270,
+        "out": 75,
+        "cached": 0
+      },
+      {
+        "code": "GYM106416B",
+        "seg": "legend[1]",
+        "in": 313,
+        "out": 95,
+        "cached": 0
+      },
+      {
+        "code": "GYM106416B",
+        "seg": "legend[2]",
+        "in": 335,
+        "out": 133,
+        "cached": 0
+      },
+      {
+        "code": "GYM106416B",
+        "seg": "legend[3]",
+        "in": 3750,
+        "out": 76,
+        "cached": 2662
+      },
+      {
+        "code": "GYM106416B",
+        "seg": "input[0]",
+        "in": 271,
+        "out": 135,
+        "cached": 0
+      },
+      {
+        "code": "GYM106416B",
+        "seg": "input[1]",
+        "in": 259,
+        "out": 46,
+        "cached": 0
+      },
+      {
+        "code": "GYM106416B",
+        "seg": "output[0]",
+        "in": 252,
+        "out": 73,
+        "cached": 47
+      },
+      {
+        "code": "GYM106416B",
+        "seg": "output[1]",
+        "in": 307,
+        "out": 96,
+        "cached": 0
+      },
+      {
+        "code": "GYM106416B",
+        "seg": "output[2]",
+        "in": 260,
+        "out": 38,
+        "cached": 0
+      },
+      {
+        "code": "GYM106416B",
+        "seg": "note[0]",
+        "in": 234,
+        "out": 46,
+        "cached": 0
+      },
+      {
+        "code": "GYM106416B",
+        "seg": "note[1]",
+        "in": 247,
+        "out": 29,
+        "cached": 0
+      },
+      {
+        "code": "GYM106416B",
+        "seg": "note[2]",
+        "in": 234,
+        "out": 52,
+        "cached": 47
+      },
+      {
+        "code": "GYM106416B",
+        "seg": "note[3]",
+        "in": 261,
+        "out": 48,
+        "cached": 0
+      },
+      {
+        "code": "GYM106416B",
+        "seg": "note[4]",
+        "in": 230,
+        "out": 10,
+        "cached": 0
+      },
+      {
+        "code": "GYM106416B",
+        "seg": "note[5]",
+        "in": 253,
+        "out": 85,
+        "cached": 0
+      },
+      {
+        "code": "GYM106416B",
+        "seg": "note[6]",
+        "in": 253,
+        "out": 89,
+        "cached": 0
+      },
+      {
+        "code": "GYM106416B",
+        "seg": "note[7]",
+        "in": 262,
+        "out": 121,
+        "cached": 0
+      },
+      {
+        "code": "GYM106849I",
+        "seg": "note[1]",
+        "in": 232,
+        "out": 42,
+        "cached": 0
+      },
+      {
+        "code": "GYM106849I",
+        "seg": "note[2]",
+        "in": 234,
+        "out": 58,
+        "cached": 0
+      },
+      {
+        "code": "GYM106849I",
+        "seg": "note[3]",
+        "in": 232,
+        "out": 36,
+        "cached": 0
+      },
+      {
+        "code": "GYM106849I",
+        "seg": "note[4]",
+        "in": 230,
+        "out": 10,
+        "cached": 0
+      },
+      {
+        "code": "GYM106849I",
+        "seg": "note[5]",
+        "in": 232,
+        "out": 56,
+        "cached": 0
+      }
+    ],
+    "leaderboard": {
+      "changed": false,
+      "players": 369,
+      "currentDate": "2026-12-03"
+    }
+  }
+}

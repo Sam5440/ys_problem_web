@@ -1,0 +1,114 @@
+{
+  "code": "GYM106849D",
+  "letter": "D",
+  "title": "D. Divine Lights",
+  "contest": null,
+  "url": "https://codeforces.com/gym/106849/problem/D",
+  "difficulty": "*1100",
+  "timeLimit": "1 second",
+  "memoryLimit": "1024 megabytes",
+  "sections": {
+    "legend": [
+      "In an old temple, there are $$$N$$$ lamps, numbered from $$$1$$$ to $$$N$$$. Each lamp is initially either on or off.",
+      "A priest performs a ceremony lasting $$$N$$$ days. On day $$$i$$$ of the ceremony, the priest toggles every lamp except lamp $$$i$$$: lamps that are on are turned off, and lamps that are off are turned on. The lamps remain in their resulting states until the next day.",
+      "Given the initial state of each lamp, determine the minimum and maximum numbers of lamps that are on at the end of a day during the ceremony. The initial states of the lamps must not be considered."
+    ],
+    "input": [
+      "The input consists of a single line that contains a string of $$$N$$$ characters ($$$1 \\leq N \\leq 2 \\times 10^{5}$$$). The $$$i$$$-th character is \"1\" if lamp $$$i$$$ is initially on, and \"0\" if it is initially off."
+    ],
+    "output": [
+      "Output a single line with two integers representing the minimum and maximum numbers of lamps that are on at the end of a day during the ceremony, in that order."
+    ],
+    "note": [
+      "Explanation for example 1",
+      "In this sample $$$N=4$$$ and the initial states of the lamps are given by \"1011\". At the end of each day of the ceremony their states are:",
+      "Day 1: \"1100\" ($$$2$$$ lamps on)",
+      "Day 2: \"0111\" ($$$3$$$ lamps on)",
+      "Day 3: \"1010\" ($$$2$$$ lamps on)",
+      "Day 4: \"0100\" ($$$1$$$ lamp on)",
+      "Thus, among the $$$N$$$ days considered, the minimum number of lamps that are on is $$$1$$$, and the maximum is $$$3$$$.",
+      "Explanation for example 2",
+      "Here $$$N=2$$$ and the initial states of the lamps are given by \"11\". At the end of day $$$1$$$ the states of the lamps are \"10\", and at the end of day $$$2$$$ they are \"00\". The minimum is $$$0$$$ and the maximum is $$$1$$$. Note that initially two lamps are on, but the initial states must not be considered."
+    ]
+  },
+  "examples": [
+    {
+      "input": "1011",
+      "output": "1 3"
+    },
+    {
+      "input": "11",
+      "output": "0 1"
+    }
+  ],
+  "sectionsZh": {
+    "legend": [
+      {
+        "ai": "在一座古老的神庙里，有 $$$N$$$ 盏灯，编号从 $$$1$$$ 到 $$$N$$$。每盏灯最初要么亮着，要么熄灭。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "一位牧师举行一场持续 $$$N$$$ 天的仪式。在仪式的第 $$$i$$$ 天，牧师会切换除 $$$i$$$ 号灯以外的所有灯：亮着的灯会熄灭，熄灭的灯会点亮。所有灯都保持切换后的状态，直到第二天。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "给定每盏灯的初始状态，求仪式期间一天结束时亮着的灯数量的最小值和最大值。初始状态不计入答案。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "input": [
+      {
+        "ai": "输入由一行组成，包含一个长度为 $$$N$$$ 的字符串 $$$1 \\leq N \\leq 2 \\times 10^{5}$$$。如果灯 $$$i$$$ 初始时亮着，则第 $$$i$$$ 个字符为“1”；如果初始时灭着，则为“0”。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "output": [
+      {
+        "ai": "输出一行，包含两个整数，分别表示典礼期间一天结束时亮着的灯的最小数量和最大数量，按此顺序。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "note": [
+      {
+        "ai": "样例 1 解释",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "在这个样例中，$$$N=4$$$，灯的初始状态为 \"1011\"。仪式每天结束时，它们的状态依次为：",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "第 1 天：\"1100\"($$$2$$$ 盏灯亮着)",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "第 2 天：“0111”($$$3$$$ 盏灯亮着)",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "第 3 天：“1010”($$$2$$$ 盏灯亮着)",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "第 4 天：“0100”($$$1$$$ 灯亮)",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "因此，在考虑的 $$$N$$$ 天中，亮着的灯的最小数量为 $$$1$$$，最大数量为 $$$3$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "样例 2 解释",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "这里给出了 $$$N=2$$$，灯的初始状态为 \"11\"。第 $$$1$$$ 天结束时，灯的状态为 \"10\"；第 $$$2$$$ 天结束时，灯的状态为 \"00\"。最小值为 $$$0$$$，最大值为 $$$1$$$。注意，初始时有两盏灯亮着，但不应考虑初始状态。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ]
+  },
+  "titleZh": {
+    "ai": "D. 神圣之光",
+    "aiModel": "GPT 5.6 Terra"
+  }
+}

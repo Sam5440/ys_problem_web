@@ -1,0 +1,115 @@
+{
+  "code": "GYM106881I",
+  "letter": "I",
+  "title": "I. Round-Robin Tournament with Handicaps",
+  "contest": null,
+  "url": "https://codeforces.com/gym/106881/problem/I",
+  "difficulty": "*2400",
+  "timeLimit": "2 seconds",
+  "memoryLimit": "1024 megabytes",
+  "sections": {
+    "legend": [
+      "A round-robin tournament is held among $$$n$$$ teams numbered $$$1$$$ through $$$n$$$. Every pair of teams plays one match. Each match has a winner and a loser, with no draws. The winner gains one point, and the loser's points remain unchanged.",
+      "As handicaps, teams are given initial points: team $$$i$$$ ($$$1 \\leq i \\leq n$$$) starts with $$$a_i$$$ points.",
+      "After all the matches, the rank of a team is defined as one plus the number of teams with strictly more points than that team. Thus, teams with the same number of points have the same rank.",
+      "For each team, find the best (i.e., smallest) rank it can achieve over all possible outcomes of the matches. Here, each team's best achievable rank is determined independently: the match outcomes assumed for one team need not be the same as those assumed for another."
+    ],
+    "input": [
+      "The input contains one or more test cases. The first line of the input contains an integer $$$t$$$ ($$$1 \\leq t \\leq 10^5$$$), which is the number of test cases. The descriptions of the $$$t$$$ test cases follow, each in the following format.",
+      "$$$n$$$$$$a_{1}$$$ $$$a_{2}$$$ $$$\\cdots$$$ $$$a_{n}$$$",
+      "The integer $$$n$$$ ($$$2 \\leq n \\leq 2 \\times 10^5$$$) in the first line is the number of teams. The second line contains $$$n$$$ integers $$$a_1, a_2, \\ldots, a_n$$$, representing the teams' points before any matches are played. Team $$$i$$$ ($$$1 \\leq i \\leq n$$$) starts with $$$a_i$$$ points, and $$$0 \\leq a_1 \\leq a_2 \\leq \\cdots \\leq a_n \\leq 10^6$$$ holds.",
+      "The sum of $$$n$$$ over all the test cases does not exceed $$$2 \\times 10^5$$$."
+    ],
+    "output": [
+      "For each test case, output in a line the best ranks that teams $$$1, 2, \\ldots, n$$$ can achieve, in this order, separated by spaces."
+    ],
+    "note": [
+      "In the first test case of Sample Input 1, even if team $$$1$$$ wins all its matches, it will finish with only $$$3$$$ points. In the matches among the other three teams, at least two teams will win one or more matches, finishing with more than $$$3$$$ points. Thus, team $$$1$$$ cannot achieve a rank better than $$$3$$$. Team $$$1$$$ can indeed achieve rank $$$3$$$. For example, suppose the matches end as follows.",
+      "Team $$$1$$$ wins all its matches, finishing with $$$3$$$ points.",
+      "Team $$$2$$$ beats teams $$$3$$$ and $$$4$$$, gaining $$$2$$$ points. With its $$$3$$$ handicap points, it finishes with $$$5$$$ points.",
+      "Team $$$3$$$ beats team $$$4$$$, gaining $$$1$$$ point. With its $$$3$$$ handicap points, it finishes with $$$4$$$ points.",
+      "Team $$$4$$$ does not gain any points, finishing with only its $$$3$$$ handicap points.",
+      "In this case, the final points of teams $$$1$$$ through $$$4$$$ are $$$3$$$, $$$5$$$, $$$4$$$, and $$$3$$$ in this order, and team $$$1$$$ achieves rank $$$3$$$. Each of teams $$$2$$$, $$$3$$$, and $$$4$$$ can achieve rank $$$1$$$ by winning all its matches, for example."
+    ]
+  },
+  "examples": [
+    {
+      "input": "3\n4\n0 3 3 3\n2\n0 1\n7\n0 2 5 6 6 9 13",
+      "output": "3 1 1 1\n1 1\n4 3 2 2 2 1 1"
+    }
+  ],
+  "sectionsZh": {
+    "legend": [
+      {
+        "ai": "有 $$$n$$$ 支队伍参加一场单循环赛，队伍编号为 $$$1$$$ 到 $$$n$$$。每两支队伍之间进行一场比赛。每场比赛都有胜者和败者，没有平局。胜者获得一分，败者的积分保持不变。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "作为让分，各队会获得初始积分：队伍 $$$i$$$($$$1 \\leq i \\leq n$$$)的初始积分为 $$$a_i$$$ 分。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "所有比赛结束后，一支队伍的排名定义为积分严格高于该队的队伍数量加一。因此，积分相同的队伍排名相同。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "对于每支队伍，求出它在所有可能的比赛结果中能够取得的最好（即数值最小的）名次。每支队伍能够取得的最好名次均独立计算：为一支队伍假定的比赛结果不必与为另一支队伍假定的比赛结果相同。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "input": [
+      {
+        "ai": "输入包含一个或多个测试用例。输入的第一行包含一个整数 $$$t$$$($$$1 \\leq t \\leq 10^5$$$)，表示测试用例的数量。接下来是 $$$t$$$ 个测试用例的描述，每个测试用例的格式如下。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "$$$n$$$$$$a_{1}$$$ $$$a_{2}$$$ $$$\\cdots$$$ $$$a_{n}$$$",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "第一行的整数 $$$n$$$($$$2 \\leq n \\leq 2 \\times 10^5$$$)表示队伍数量。第二行包含 $$$n$$$ 个整数 $$$a_1, a_2, \\ldots, a_n$$$，表示各队在进行任何比赛之前的积分。队伍 $$$i$$$($$$1 \\leq i \\leq n$$$)的初始积分为 $$$a_i$$$，且满足 $$$0 \\leq a_1 \\leq a_2 \\leq \\cdots \\leq a_n \\leq 10^6$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "所有测试用例的 $$$n$$$ 之和不超过 $$$2 \\times 10^5$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "output": [
+      {
+        "ai": "对于每个测试用例，在一行中按顺序输出队伍 $$$1, 2, \\ldots, n$$$ 能取得的最好名次，以空格分隔。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "note": [
+      {
+        "ai": "在样例输入 1 的第一个测试用例中，即使队伍 $$$1$$$ 赢下所有比赛，最终也只能获得 $$$3$$$ 分。在其余三支队伍之间的比赛中，至少有两支队伍会赢下一场或多场比赛，最终得分超过 $$$3$$$ 分。因此，队伍 $$$1$$$ 无法取得优于第 $$$3$$$ 名的排名。队伍 $$$1$$$ 确实可以取得第 $$$3$$$ 名。例如，假设各场比赛的结果如下。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "队伍 $$$1$$$ 赢得了所有比赛，最终获得 $$$3$$$ 分。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "队伍 $$$2$$$ 击败了队伍 $$$3$$$ 和 $$$4$$$，获得 $$$2$$$ 分。加上其 $$$3$$$ 分的让分，最终得到 $$$5$$$ 分。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "队伍 $$$3$$$ 击败队伍 $$$4$$$，获得 $$$1$$$ 分。加上其 $$$3$$$ 分的让分，最终得到 $$$4$$$ 分。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "队伍 $$$4$$$ 未获得任何积分，最终仅有其 $$$3$$$ 分让分。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "在这种情况下，队伍 $$$1$$$ 到 $$$4$$$ 的最终积分依次为 $$$3$$$、$$$5$$$、$$$4$$$ 和 $$$3$$$，队伍 $$$1$$$ 获得第 $$$3$$$ 名。例如，队伍 $$$2$$$、$$$3$$$ 和 $$$4$$$ 都可以通过赢得各自的所有比赛来获得第 $$$1$$$ 名。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ]
+  },
+  "titleZh": {
+    "ai": "I. 带让分的循环赛",
+    "aiModel": "GPT 5.6 Terra"
+  }
+}

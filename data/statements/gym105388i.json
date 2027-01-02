@@ -1,0 +1,120 @@
+{
+  "code": "GYM105388I",
+  "letter": "I",
+  "title": "I. Geometry Hacking",
+  "contest": null,
+  "url": "https://codeforces.com/gym/105388/problem/I",
+  "difficulty": "*2300",
+  "timeLimit": "1 second",
+  "memoryLimit": "256 megabytes",
+  "sections": {
+    "legend": [
+      "Jeroen made a new algorithm for checking if a point is inside a polygon:",
+      "Given a simple polygon $$$\\bf{p}_0, \\bf{p}_1 \\dots \\bf{p}_{n-1} $$$ and a query point $$$\\bf{q}$$$, his algorithm does the following:",
+      "Initialize $$$\\text{ans}:=0$$$",
+      "Draw a ray from $$$\\bf{q}$$$ in the positive $$$x$$$-direction.",
+      "For all $$$0 \\leq i  \\lt n$$$: Check if the closed segment $$$\\bf{p}_i \\bf{p}_{(i+1) \\mod n}$$$ intersects the ray, if so, increment $$$\\text{ans}$$$.",
+      "For all $$$0 \\leq i  \\lt n$$$ if $$$\\bf{p}_i$$$ lies on the ray, add $$$1$$$ to $$$\\text{ans}$$$.",
+      "If $$$\\text{ans}$$$ is odd, the algorithm says inside, otherwise outside.",
+      "He is convinced his algorithm is correct, but you have to convince him otherwise. To humiliate him, you are looking for polygons where the point $$$(0,0)$$$ is strictly inside the polygon (so not on the boundary), but his algorithm will say that the point is outside. Consider all simple polygons with vertices on integer coordinates for which this is true, and sort this infinite list by area, breaking ties arbitrarily. Given an integer $$$k \\leq 10^3$$$ in the input, output the $$$k$$$ first polygons in this list. If multiple possible answers exist, you can print any of them.",
+      "Note that two polygons $$$\\bf{a}$$$ and $$$\\bf{b}$$$ are considered the same polygon if the point list of $$$\\bf{a}$$$ is a cyclic rotation of the points of $$$\\bf{b}$$$. Two polygons are also considered the same, if the reversed point list of $$$\\bf{a}$$$ is a cyclic rotation of $$$\\bf{b}$$$. So in these cases, only one of $$$\\bf{a}$$$ and $$$\\bf{b}$$$ is included in the infinite list. Note that although placing an extra integer point on one of the edges of a polygon produces the same shape, this will be counted as a different polygon."
+    ],
+    "input": [
+      "The only line of input contains the integer $$$k$$$ ($$$1 \\leq k \\leq 1000$$$)  — the number of polygons you should output."
+    ],
+    "output": [
+      "For the first $$$k$$$ polygons for which Jeroen's algorithm fails, in sorted order of area, output a description:",
+      "On the first line of the description, output $$$n$$$, the number of vertices of the polygon.",
+      "On each of the next $$$n$$$ lines, output $$$2$$$ integers, $$$x$$$ and $$$y$$$ ( $$$|x|,|y| \\leq 10^9$$$), the coordinates of the vertices of the polygon.",
+      "Under the constraints of the problem, it can be proven that if the smallest areas of the first $$$k$$$ valid polygons are $$$A_1 \\leq A_2 \\leq \\dots \\leq A_k$$$, then ensuring the additional constraint that the coordinates do not exceed $$$10^9$$$ in absolute value, does not change this list of areas.",
+      "Note that polygons in the output have to be simple polygons."
+    ],
+    "note": [
+      "The output for the sample input is actually wrong. It is only to show the output format. These two polygons both have the point $$$(0,0)$$$ inside, but Jeroen's algorithm does not fail, and their areas are not guaranteed to be the smallest possible $$$2$$$ areas."
+    ]
+  },
+  "examples": [
+    {
+      "input": "2",
+      "output": "4\n-1 0\n0 1\n1 0\n0 -1\n3\n0 -4\n3 5\n-3 5"
+    }
+  ],
+  "sectionsZh": {
+    "legend": [
+      {
+        "ai": "Jeroen 提出了一种用于判断点是否位于多边形内部的新算法：",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "给定一个简单多边形 $$$\\bf{p}_0, \\bf{p}_1 \\dots \\bf{p}_{n-1} $$$ 和一个查询点 $$$\\bf{q}$$$，他的算法执行以下操作：",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "初始化 $$$\\text{ans}:=0$$$",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "从 $$$\\bf{q}$$$ 沿 $$$x$$$ 正方向画一条射线。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "对于所有 $$$0 \\leq i  \\lt n$$$：检查闭线段 $$$\\bf{p}_i \\bf{p}_{(i+1) \\mod n}$$$ 是否与射线相交，如果相交，则将 $$$\\text{ans}$$$ 加 1。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "对于所有 $$$0 \\leq i  \\lt n$$$，如果 $$$\\bf{p}_i$$$ 位于这条射线上，就将 $$$1$$$ 加到 $$$\\text{ans}$$$ 上。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "如果 $$$\\text{ans}$$$ 是奇数，算法判定为内部；否则判定为外部。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "他坚信自己的算法是正确的，但你必须让他相信事实并非如此。为了羞辱他，你要寻找一些多边形，使点 $$$(0,0)$$$ 严格位于多边形内部(不在边界上)，但他的算法会判定该点位于多边形外部。考虑所有满足这一条件且顶点坐标均为整数的简单多边形，并按面积对它们排序；面积相同的多边形顺序任意。输入一个整数 $$$k \\leq 10^3$$$，输出列表中前 $$$k$$$ 个多边形。若有多种可能的答案，输出任意一种即可。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "注意，如果 $$$\\bf{a}$$$ 的点列表是 $$$\\bf{b}$$$ 的点列表循环移位后得到的，那么两个多边形 $$$\\bf{a}$$$ 和 $$$\\bf{b}$$$ 被视为相同。如果 $$$\\bf{a}$$$ 的反向点列表是 $$$\\bf{b}$$$ 的点列表循环移位后得到的，这两个多边形也被视为相同。因此，在这些情况下，无穷列表中只会包含 $$$\\bf{a}$$$ 和 $$$\\bf{b}$$$ 中的一个。注意，虽然在多边形的一条边上额外添加一个整点会得到相同的形状，但这会被视为不同的多边形。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "input": [
+      {
+        "ai": "输入仅一行，包含整数 $$$k$$$($$$1 \\leq k \\leq 1000$$$)——表示你需要输出的多边形数量。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "output": [
+      {
+        "ai": "对于 Jeroen 的算法会失败的前 $$$k$$$ 个多边形，按面积从小到大的顺序输出它们的描述：",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "在描述的第一行输出 $$$n$$$，即多边形的顶点数。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "接下来的 $$$n$$$ 行中，每行输出 $$$2$$$ 个整数 $$$x$$$ 和 $$$y$$$($$$|x|,|y| \\leq 10^9$$$)，表示多边形顶点的坐标。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "在题目给定的约束下，可以证明，前 $$$k$$$ 个合法多边形的最小面积为 $$$A_1 \\leq A_2 \\leq \\dots \\leq A_k$$$。因此，额外要求坐标的绝对值不超过 $$$10^9$$$，不会改变这些面积的列表。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "请注意，输出中的多边形必须是简单多边形。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "note": [
+      {
+        "ai": "样例输入的输出实际上是错误的。这只是为了展示输出格式。这两个多边形都包含点 $$$(0,0)$$$，但 Jeroen 的算法并不会失败，而且它们的面积也不一定是可能的最小 $$$2$$$ 面积。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ]
+  },
+  "titleZh": {
+    "ai": "I. 几何黑客技巧",
+    "aiModel": "GPT 5.6 Terra"
+  }
+}

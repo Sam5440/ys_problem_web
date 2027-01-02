@@ -1,0 +1,40 @@
+{
+  "code": "GYM106925A",
+  "letter": "A",
+  "title": "A. Odd XOR Tree",
+  "contest": null,
+  "url": "https://codeforces.com/gym/106925/problem/A",
+  "difficulty": "*1500",
+  "timeLimit": "1 second",
+  "memoryLimit": "256 megabytes",
+  "sections": {
+    "legend": [
+      "You are given an unweighted tree with $$$N$$$ vertices, numbered from $$$1$$$ to $$$N$$$.",
+      "Find a permutation $$$P_1, P_2, \\dots, P_N$$$ of integers from $$$0$$$ to $$$N - 1$$$ such that for every edge $$$(u, v)$$$ in the tree, $$$P_u \\oplus P_v$$$ has an odd number of set bits ($$$1$$$-bits) in its binary representation, where $$$\\oplus$$$ denotes the bitwise XOR operation.",
+      "Determine if such a permutation exists. If it does, output any valid permutation; otherwise, output $$$-1$$$."
+    ],
+    "input": [
+      "The first line contains a single integer $$$T$$$ ($$$1 \\le T \\le 10^4$$$) — the number of test cases. The description of the test cases follows.",
+      "The first line of each test case contains a single integer $$$N$$$ ($$$2 \\le N \\le 2 \\cdot 10^5$$$) — the number of vertices in the tree.",
+      "Each of the next $$$N - 1$$$ lines contains two space-separated integers $$$u$$$ and $$$v$$$ ($$$1 \\le u, v \\le N$$$, $$$u \\neq v$$$) — denoting an edge between vertices $$$u$$$ and $$$v$$$.",
+      "It is guaranteed that the given edges form a valid tree for each test case, and the sum of $$$N$$$ over all test cases does not exceed $$$2 \\cdot 10^5$$$."
+    ],
+    "output": [
+      "For each test case, if no valid permutation exists, output $$$-1$$$ in a line. Otherwise, output $$$N$$$ space-separated integers $$$P_1, P_2, \\dots, P_N$$$ ($$$0 \\le P_i \\le N - 1$$$) in a line — a valid permutation of integers from $$$0$$$ to $$$N - 1$$$ satisfying the condition.",
+      "If there are multiple valid permutations, you may output any of them."
+    ],
+    "note": [
+      "In the first test case, we can assign $$$P = [1, 0, 2]$$$:",
+      "For edge $$$(1, 2)$$$, $$$P_1 \\oplus P_2 = 1 \\oplus 0 = 1 = (1)_2$$$, which has $$$1$$$ set bit (odd).",
+      "For edge $$$(2, 3)$$$, $$$P_2 \\oplus P_3 = 0 \\oplus 2 = 2 = (10)_2$$$, which has $$$1$$$ set bit (odd).",
+      "Other valid permutations, such as $$$[2, 0, 1]$$$, are also accepted."
+    ]
+  },
+  "examples": [
+    {
+      "input": "3\n3\n1 2\n2 3\n4\n1 2\n1 3\n1 4\n4\n1 2\n2 3\n3 4",
+      "output": "1 0 2\n-1\n1 0 2 3"
+    }
+  ],
+  "sectionsZh": {}
+}

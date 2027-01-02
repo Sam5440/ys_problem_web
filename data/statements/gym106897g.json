@@ -1,0 +1,110 @@
+{
+  "code": "GYM106897G",
+  "letter": "G",
+  "title": "G. Palindromic Substrings",
+  "contest": null,
+  "url": "https://codeforces.com/gym/106897/problem/G",
+  "difficulty": "*1600",
+  "timeLimit": "1 second",
+  "memoryLimit": "1024 megabytes",
+  "sections": {
+    "legend": [
+      "For a string $$$s$$$ of length $$$n$$$, let $$$f(s)$$$ be the number of pairs $$$(l, r)$$$ ($$$1 \\le l \\le r \\le n$$$) such that the substring $$$s_l s_{l+1} \\ldots s_r$$$ is a palindrome$$$^{\\dagger}$$$.",
+      "You are given two integers $$$a$$$ and $$$b$$$. Consider all binary strings that contain exactly $$$a$$$ characters $$$\\texttt{0}$$$ and exactly $$$b$$$ characters $$$\\texttt{1}$$$.",
+      "Find the maximum value of $$$f(s)$$$ over all these strings, and the number of these strings $$$s$$$ for which $$$f(s)$$$ is equal to this maximum. Since the number of strings can be large, output it modulo $$$998\\,244\\,353$$$.",
+      "$$$^{\\dagger}$$$A palindrome is a string that reads the same from left to right and from right to left."
+    ],
+    "input": [
+      "The first line of input will contain a single integer $$$t$$$, denoting the number of test cases.",
+      "The only line of each test case contains two integers $$$a$$$ and $$$b$$$.",
+      "Constraints",
+      "$$$1 \\le t \\le 10^4$$$",
+      "$$$1 \\le a, b \\le 10^9$$$"
+    ],
+    "output": [
+      "For each test case, output two integers: the maximum value of $$$f(s)$$$, and the number of strings with this value modulo $$$998\\,244\\,353$$$.",
+      "Note that only the number of strings is printed modulo $$$998\\,244\\,353$$$, NOT the maximum value of $$$f(s)$$$."
+    ],
+    "note": [
+      "Test case $$$1$$$: Both strings $$$\\texttt{01}$$$ and $$$\\texttt{10}$$$ have $$$f = 2$$$: only the two substrings of length $$$1$$$ are palindromes.",
+      "Test case $$$3$$$: The maximum is $$$6$$$, and it is reached by all six strings: $$$\\texttt{0011}$$$, $$$\\texttt{0101}$$$, $$$\\texttt{0110}$$$, $$$\\texttt{1001}$$$, $$$\\texttt{1010}$$$ and $$$\\texttt{1100}$$$. For example, the palindromic substrings of $$$\\texttt{0110}$$$ are the four substrings of length $$$1$$$, the substring $$$\\texttt{11}$$$ and the whole string.",
+      "Test case $$$4$$$: The maximum $$$9$$$ is reached by the strings $$$\\texttt{00111}$$$, $$$\\texttt{01110}$$$, $$$\\texttt{10101}$$$ and $$$\\texttt{11100}$$$."
+    ]
+  },
+  "examples": [
+    {
+      "input": "5\n1 1\n1 2\n2 2\n2 3\n69 42",
+      "output": "2 2\n4 3\n6 6\n9 4\n3318 2"
+    }
+  ],
+  "sectionsZh": {
+    "legend": [
+      {
+        "ai": "对于一个长度为 $$$n$$$ 的字符串 $$$s$$$，令 $$$f(s)$$$ 表示满足子串 $$$s_l s_{l+1} \\ldots s_r$$$ 是回文串$$$^{\\dagger}$$$ 的数对 $$$(l, r)$$$($$$1 \\le l \\le r \\le n$$$)的数量。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "给定两个整数 $$$a$$$ 和 $$$b$$$。考虑所有恰好包含 $$$a$$$ 个字符 $$$\\texttt{0}$$$ 和 $$$b$$$ 个字符 $$$\\texttt{1}$$$ 的二进制字符串。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "求所有这些字符串中 $$$f(s)$$$ 的最大值，并求出满足 $$$f(s)$$$ 等于该最大值的字符串 $$$s$$$ 的数量。由于字符串数量可能很大，请将结果对 $$$998\\,244\\,353$$$ 取模后输出。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "$$$^{\\dagger}$$$回文串是指从左往右读和从右往左读都相同的字符串。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "input": [
+      {
+        "ai": "输入的第一行将包含一个整数 $$$t$$$，表示测试用例的数量。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "每个测试用例仅一行，包含两个整数 $$$a$$$ 和 $$$b$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "约束条件",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "$$$1 \\le t \\le 10^4$$$",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "$$$1 \\le a, b \\le 10^9$$$",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "output": [
+      {
+        "ai": "对于每个测试用例，输出两个整数：$$$f(s)$$$ 的最大值，以及取得该最大值的字符串数量对 $$$998\\,244\\,353$$$ 取模后的结果。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "注意，取模 $$$998\\,244\\,353$$$ 的只有字符串的数量，而不是 $$$f(s)$$$ 的最大值。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "note": [
+      {
+        "ai": "测试用例 $$$1$$$：$$$\\texttt{01}$$$ 和 $$$\\texttt{10}$$$ 这两个字符串都有 $$$f = 2$$$：只有两个长度为 $$$1$$$ 的子串是回文串。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "测试用例 $$$3$$$：最大值为 $$$6$$$，以下六个字符串都能达到该值：$$$\\texttt{0011}$$$、$$$\\texttt{0101}$$$、$$$\\texttt{0110}$$$、$$$\\texttt{1001}$$$、$$$\\texttt{1010}$$$ 和 $$$\\texttt{1100}$$$。例如，$$$\\texttt{0110}$$$ 的回文子串包括四个长度为 $$$1$$$ 的子串、子串 $$$\\texttt{11}$$$ 和整个字符串。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "测试用例 $$$4$$$：字符串 $$$\\texttt{00111}$$$、$$$\\texttt{01110}$$$、$$$\\texttt{10101}$$$ 和 $$$\\texttt{11100}$$$ 可达到最大值 $$$9$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ]
+  },
+  "titleZh": {
+    "ai": "G. 回文子串",
+    "aiModel": "GPT 5.6 Terra"
+  }
+}

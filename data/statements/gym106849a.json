@@ -1,0 +1,149 @@
+{
+  "code": "GYM106849A",
+  "letter": "A",
+  "title": "A. Antonia's Ants",
+  "contest": null,
+  "url": "https://codeforces.com/gym/106849/problem/A",
+  "difficulty": "*2100",
+  "timeLimit": "2 seconds",
+  "memoryLimit": "1024 megabytes",
+  "sections": {
+    "legend": [
+      "This is an interactive problem.",
+      "Antonia is studying the behavior of ants from a nearby colony. For her experiment, she will place $$$N$$$ candies in a straight line on the ground, numbered from $$$1$$$ to $$$N$$$ in order. She can choose the color of each candy.",
+      "From previous observations, Antonia knows that each ant leaves the colony and starts at any one of the candies. It then walks along the line, repeatedly moving from its current candy to the candy immediately to its left or right. Before returning to the colony, the ant visits every candy at least once. It may visit a candy more than once and may continue walking after it has visited every candy.",
+      "To study the routes the ants take, Antonia uses a system that records only the colors of the candies they visit, in order. She needs your help to reconstruct the sequences of visited candies from these records.",
+      "Your task is to develop a program that first chooses the colors of the candies and then reconstructs the sequences of visited candies from the recorded color sequences. For this to be possible, the coloring that you choose must ensure that no two different sequences of visited candies produce the same color sequence. We call such a coloring valid.",
+      "A valid coloring can always be obtained by using $$$N$$$ different colors, one for each candy. However, Antonia wants to use candies with as few different colors as possible.",
+      "Interaction",
+      "First, read a line with an integer $$$N$$$ ($$$2 \\le N \\le 10^{5}$$$) indicating the number of candies.",
+      "Then output a line with an integer $$$K$$$ followed by $$$N$$$ integers $$${C_1}, {C_2}, \\ldots, {C_N}$$$ ($$$1 \\le C_i \\le K$$$), where $$$K$$$ is the number of different colors used and $$$C_i$$$ is the color of candy $$$i$$$. You must provide a valid coloring that uses the minimum number of different colors. If several such colorings exist, you may output any of them.",
+      "After that, read a line with an integer $$$Q$$$ ($$$1 \\le Q \\le 100$$$) indicating the number of recorded color sequences. Each sequence corresponds to a different ant, and all sequences use the coloring you provided. Then, repeat the following $$$Q$$$ times, once per color sequence:",
+      "Read a line with an integer $$$M$$$ ($$$M \\ge N$$$) followed by $$$M$$$ integers $$${S_1}, {S_2}, \\ldots, {S_M}$$$ ($$$1 \\le S_i \\le K$$$), where $$$M$$$ is the length of the sequence of visited candies, and $$$S_i$$$ is the color of the $$$i$$$-th candy in this sequence.",
+      "Output a line with $$$M$$$ integers $$${P_1}, {P_2}, \\ldots, {P_M}$$$ ($$$1 \\le P_i \\le N$$$), where $$$P_i$$$ is the number of the $$$i$$$-th candy in the sequence of visited candies.",
+      "The sum of $$$M$$$ over all recorded color sequences does not exceed $$$4 \\times 10^{5}$$$.",
+      "Each color sequence is guaranteed to correspond to an ant that visits every candy at least once, moving only between neighboring candies.",
+      "The judge program is adaptive, which means that $$$Q$$$ and the recorded color sequences may depend on your outputs.",
+      "Your solution will be rejected if the coloring is not valid, $$$K$$$ is not minimum, or any reconstruction is wrong. In that case the interaction may end at any time, not necessarily immediately after the incorrect output."
+    ],
+    "input": [],
+    "output": [],
+    "note": [
+      "Explanation for example 1",
+      "In this case there are $$$N=2$$$ candies.",
+      "The number of different colors ($$$K=2$$$) is minimum: with a single color, the sequences of visited candies $$$1\\ 2$$$ and $$$2\\ 1$$$ would produce the same color sequence. In the sample, candy $$$1$$$ has color $$$1$$$ and candy $$$2$$$ has color $$$2$$$.",
+      "Then there are $$$Q=2$$$ recorded color sequences, each corresponding to a different ant. Taking into account the chosen colors, the color sequence $$$1\\ 2$$$ can only come from the sequence of visited candies $$$1\\ 2$$$, and the color sequence $$$2\\ 1\\ 2\\ 1\\ 2$$$ can only come from the sequence of visited candies $$$2\\ 1\\ 2\\ 1\\ 2$$$.",
+      "Explanation for example 2",
+      "Notice that this interaction would be rejected, because it uses more colors than necessary. It is included only to illustrate the interaction format.",
+      "In this case $$$N=4$$$, $$$K=4$$$, $$$Q=1$$$ and $$$M=6$$$. The color sequence $$$2\\ 3\\ 4\\ 3\\ 2\\ 1$$$ can only come from the sequence of visited candies $$$2\\ 3\\ 4\\ 3\\ 2\\ 1$$$. The coloring is valid and the reconstruction is correct. However, a valid coloring with fewer than four colors exists for $$$N=4$$$, so $$$K$$$ is not minimum."
+    ]
+  },
+  "examples": [
+    {
+      "input": "< 2\n> 2\n> 1 2 \n< 2\n< 2 1 2\n> 1 2 \n< 5 2 1 2 1 2\n> 2 1 2 1 2",
+      "output": "< 4\n> 2\n> 1 1 2 2 \n< 1\n< 6 2 2 1 1 1 2\n> 4 3 2 1 2 3"
+    }
+  ],
+  "sectionsZh": {
+    "legend": [
+      {
+        "ai": "这是一道交互题。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "Antonia 正在研究附近一个蚁群中蚂蚁的行为。为了进行实验，她会将 $$$N$$$ 颗糖果排成一条直线放在地上，并按顺序从 $$$1$$$ 到 $$$N$$$ 编号。她可以选择每颗糖果的颜色。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "根据之前的观察，Antonia 知道每只蚂蚁都会离开蚁巢，并从任意一颗糖果开始。随后，它沿着直线行走，每次从当前糖果移动到紧邻其左侧或右侧的糖果。在返回蚁巢之前，蚂蚁会至少访问每颗糖果一次。它可以多次访问同一颗糖果，也可以在访问完所有糖果后继续行走。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "为了研究蚂蚁走过的路线，Antonia 使用一个系统，该系统只按顺序记录它们访问过的糖果颜色。她需要你帮忙根据这些记录重建蚂蚁访问过的糖果序列。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "你的任务是编写一个程序，先为糖果选择颜色，然后根据记录的颜色序列重建访问过的糖果序列。为了实现这一点，你选择的染色方案必须确保任意两个不同的糖果访问序列都不会产生相同的颜色序列。我们称这样的染色方案是有效的。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "总能通过使用 $$$N$$$ 种不同的颜色得到一种合法的染色，每颗糖果使用一种颜色。不过，Antonia 希望尽可能少用不同颜色的糖果。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "交互",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "首先，读入一行，其中包含一个整数 $$$N$$$($$$2 \\le N \\le 10^{5}$$$)，表示糖果的数量。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "然后输出一行，其中包含一个整数 $$$K$$$，后跟 $$$N$$$ 个整数 $$${C_1}, {C_2}, \\ldots, {C_N}$$$($$$1 \\le C_i \\le K$$$)，其中 $$$K$$$ 表示使用的不同颜色数量，$$$C_i$$$ 表示糖果 $$$i$$$ 的颜色。你必须给出一种使用最少不同颜色数量的有效染色方案。如果存在多个这样的染色方案，输出其中任意一种即可。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "之后，读入一行，其中包含一个整数 $$$Q$$$($$$1 \\le Q \\le 100$$$)，表示记录的颜色序列的数量。每个序列对应一只不同的蚂蚁，且所有序列均使用你提供的染色方案。然后，重复以下操作 $$$Q$$$ 次，每次处理一个颜色序列：",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "读入一行，其中包含一个整数 $$$M$$$($$$M \\ge N$$$)，后跟 $$$M$$$ 个整数 $$${S_1}, {S_2}, \\ldots, {S_M}$$$($$$1 \\le S_i \\le K$$$)，其中 $$$M$$$ 表示访问过的糖果序列的长度，$$$S_i$$$ 表示该序列中第 $$$i$$$ 颗糖果的颜色。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "输出一行包含 $$$M$$$ 个整数 $$${P_1}, {P_2}, \\ldots, {P_M}$$$ ($$$1 \\le P_i \\le N$$$)，其中 $$$P_i$$$ 表示访问序列中第 $$$i$$$ 颗糖果的编号。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "所有记录的颜色序列中 $$$M$$$ 的总和不超过 $$$4 \\times 10^{5}$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "每个颜色序列都保证对应一只至少访问每颗糖果一次、且只在相邻糖果之间移动的蚂蚁。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "判题程序是自适应的，这意味着 $$$Q$$$ 和记录的颜色序列可能取决于你的输出。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "如果染色不合法、$$$K$$$ 不是最小值，或任意一次重构有误，你的解答都将被判为错误。在这种情况下，交互可能随时结束，不一定会在错误输出后立即结束。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "note": [
+      {
+        "ai": "样例 1 解释",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "在这种情况下，有 $$$N=2$$$ 颗糖果。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "不同颜色的数量($$$K=2$$$)最少：如果只有一种颜色，那么访问糖果的序列 $$$1\\ 2$$$ 和 $$$2\\ 1$$$ 会产生相同的颜色序列。在样例中，糖果 $$$1$$$ 的颜色为 $$$1$$$，糖果 $$$2$$$ 的颜色为 $$$2$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "于是得到了 $$$Q=2$$$ 个记录下来的颜色序列，每个序列对应一只不同的蚂蚁。考虑到所选的颜色，颜色序列 $$$1\\ 2$$$ 只能由访问糖果的序列 $$$1\\ 2$$$ 产生，而颜色序列 $$$2\\ 1\\ 2\\ 1\\ 2$$$ 只能由访问糖果的序列 $$$2\\ 1\\ 2\\ 1\\ 2$$$ 产生。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "样例 2 说明",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "注意，这种交互会被拒绝，因为它使用的颜色数量超过必要数量。这里只是为了说明交互格式。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "在这种情况下，$$$N=4$$$、$$$K=4$$$、$$$Q=1$$$ 和 $$$M=6$$$。颜色序列 $$$2\\ 3\\ 4\\ 3\\ 2\\ 1$$$ 只能来自访问过的糖果序列 $$$2\\ 3\\ 4\\ 3\\ 2\\ 1$$$。这种染色是合法的，且重建结果正确。然而，对于 $$$N=4$$$，存在一种使用少于四种颜色的合法染色，因此 $$$K$$$ 不是最小的。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ]
+  },
+  "titleZh": {
+    "ai": "A. 安东尼娅的蚂蚁",
+    "aiModel": "GPT 5.6 Terra"
+  }
+}

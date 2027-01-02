@@ -1,0 +1,49 @@
+{
+  "code": "GYM106923N",
+  "letter": "N",
+  "title": "N. XOR Triplets",
+  "contest": null,
+  "url": "https://codeforces.com/gym/106923/problem/N",
+  "difficulty": "*1700",
+  "timeLimit": "2 seconds",
+  "memoryLimit": "1024 megabytes",
+  "sections": {
+    "legend": [
+      "You are given an array $$$a_1, a_2, \\ldots, a_n$$$ of non-negative integers.",
+      "In one operation, you choose three indices $$$1 \\le i  \\lt  j  \\lt  k \\le n$$$ and replace, all at the same time,",
+      "$$$a_i$$$ with $$$a_j \\oplus a_k$$$,",
+      "$$$a_j$$$ with $$$a_i \\oplus a_k$$$,",
+      "$$$a_k$$$ with $$$a_i \\oplus a_j$$$,",
+      "where $$$\\oplus$$$ denotes the bitwise XOR operation. In other words, each of the three chosen elements becomes the XOR of the other two.",
+      "Determine whether it is possible to make all elements of the array equal to $$$0$$$. If it is possible, find any sequence of at most $$$n + 10$$$ operations that does it."
+    ],
+    "input": [
+      "The first line of input will contain a single integer $$$t$$$, denoting the number of test cases.",
+      "Each test case consists of two lines of input.   The first line of each test case contains a single integer $$$n$$$ — the length of the array.",
+      "The second line contains $$$n$$$ integers $$$a_1, a_2, \\ldots, a_n$$$ — the elements of the array.",
+      "Constraints",
+      "$$$1 \\le t \\le 10^4$$$",
+      "$$$3 \\le n \\le 2 \\cdot 10^5$$$",
+      "$$$0 \\le a_i  \\lt  2^{30}$$$",
+      "The sum of $$$n$$$ over all test cases does not exceed $$$2 \\cdot 10^5$$$"
+    ],
+    "output": [
+      "For each test case, if it is impossible to make all elements equal to $$$0$$$, output a single integer $$$-1$$$.",
+      "Otherwise, output a single integer $$$m$$$ ($$$0 \\le m \\le n + 10$$$) — the number of operations. Then output $$$m$$$ lines, the $$$p$$$-th of which contains three integers $$$i$$$, $$$j$$$, $$$k$$$ ($$$1 \\le i  \\lt  j  \\lt  k \\le n$$$) — the indices chosen in the $$$p$$$-th operation.",
+      "You do not have to minimize the number of operations. If there are multiple answers, output any of them."
+    ],
+    "note": [
+      "Test case $$$2$$$: The only possible operation uses $$$i = 1$$$, $$$j = 2$$$, $$$k = 3$$$, and it turns $$$[1, 2, 3]$$$ into $$$[2 \\oplus 3, 1 \\oplus 3, 1 \\oplus 2] = [1, 2, 3]$$$. So the array never changes.",
+      "Test case $$$3$$$: The array changes as follows:",
+      "the operation $$$(1, 2, 4)$$$ turns $$$[1, 2, 3, 4]$$$ into $$$[6, 5, 3, 3]$$$;",
+      "the operation $$$(1, 3, 4)$$$ turns $$$[6, 5, 3, 3]$$$ into $$$[0, 5, 5, 5]$$$;",
+      "the operation $$$(2, 3, 4)$$$ turns $$$[0, 5, 5, 5]$$$ into $$$[0, 0, 0, 0]$$$."
+    ]
+  },
+  "examples": [
+    {
+      "input": "3\n3\n5 5 5\n3\n1 2 3\n4\n1 2 3 4",
+      "output": "1\n1 2 3\n-1\n3\n1 2 4\n1 3 4\n2 3 4"
+    }
+  ]
+}

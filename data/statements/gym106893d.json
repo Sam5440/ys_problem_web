@@ -1,0 +1,145 @@
+{
+  "code": "GYM106893D",
+  "letter": "D",
+  "title": "D. Leaf Sweetness",
+  "contest": null,
+  "url": "https://codeforces.com/gym/106893/problem/D",
+  "difficulty": "*1700",
+  "timeLimit": "1 second",
+  "memoryLimit": "1024 megabytes",
+  "sections": {
+    "legend": [
+      "Busy Brachiosaurus loves to eat leaves, but needs to ensure a balanced diet. In front of him are $$$n$$$ leaves, each with an integer sweetness value between $$$-n$$$ and $$$n$$$, inclusive. All leaves have distinct sweetness values. Determine if you can select some (at least one) of these leaves with the sum of sweetness equal to zero. Each array element can be selected at most once.",
+      "Solve $$$t$$$ cases for each input.",
+      "$$$1 \\le t \\le 2 \\cdot 10^5$$$.",
+      "$$$1 \\le n \\le 2 \\cdot 10^5$$$ for each test case.",
+      "$$$-n \\le a_i \\le n$$$ ($$$1 \\le i \\le n$$$).",
+      "$$$a_i \\ne a_j$$$ ($$$1 \\le i  \\lt  j \\le n$$$).",
+      "The sum of $$$n$$$ over all test cases does not exceed $$$2 \\cdot 10^5$$$."
+    ],
+    "input": [
+      "The first line contains a single integer $$$t$$$ — the number of test cases. The description of the test cases follows.",
+      "The first line of each test case contains a single integer $$$n$$$.",
+      "The second line contains $$$n$$$ integers $$$a_1, a_2, \\dots, a_n$$$."
+    ],
+    "output": [
+      "For each test case, if no nonempty zero-sum subset exists, output $$$-1$$$.",
+      "Otherwise, output an integer $$$k$$$ ($$$1 \\le k \\le n$$$), followed by $$$k$$$ pairwise distinct indices $$$i_1, i_2, \\dots, i_k$$$ ($$$1 \\le i_j \\le n$$$), such that $$$a_{i_1}+a_{i_2}+\\dots+a_{i_k}=0$$$.",
+      "If there are multiple valid solutions, output any of them.",
+      "There are three subtasks for this problem.",
+      "Subtask 1 ($$$20$$$ points): $$$n \\le 18$$$ and the sum of $$$n$$$ over all test cases does not exceed $$$180$$$.",
+      "Subtask 2 ($$$30$$$ points): $$$n \\le 200$$$ and the sum of $$$n$$$ over all test cases does not exceed $$$2 \\cdot 10^3$$$.",
+      "Subtask 3 ($$$50$$$ points): No additional constraints."
+    ],
+    "note": [
+      "In the first test case, the only element is zero.",
+      "In the second test case, the three nonempty subsets have sums $$$-2$$$, $$$1$$$, and $$$-1$$$, so no answer exists.",
+      "In the third test case, indices $$$1$$$ and $$$4$$$ select $$$4$$$ and $$$-4$$$, which sum to $$$0$$$.",
+      "In the fourth test case, all three values sum to zero: $$$-3+1+2=0$$$. Note that we can output the indices in any order."
+    ]
+  },
+  "examples": [
+    {
+      "input": "7\n1\n0\n2\n-2 1\n4\n4 1 2 -4\n3\n-3 1 2\n4\n1 -2 -3 4\n3\n1 -2 3\n1\n-1",
+      "output": "1 1\n-1\n2 1 4\n3 1 3 2\n4 4 3 2 1\n-1\n-1"
+    }
+  ],
+  "sectionsZh": {
+    "legend": [
+      {
+        "ai": "忙碌的腕龙喜欢吃树叶，但需要确保饮食均衡。在他面前有 $$$n$$$ 片树叶，每片树叶的甜度都是 $$$-n$$$ 到 $$$n$$$ 之间的整数(包含两端)。所有树叶的甜度互不相同。请判断能否从中选出若干片(至少一片)树叶，使它们的甜度之和等于零。每个数组元素最多只能选择一次。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "对于每组输入，求解 $$$t$$$ 个测试用例。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "$$$1 \\le t \\le 2 \\cdot 10^5$$$.",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "对于每个测试用例，$$$1 \\le n \\le 2 \\cdot 10^5$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "$$$-n \\le a_i \\le n$$$($$$1 \\le i \\le n$$$)。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "$$$a_i \\ne a_j$$$($$$1 \\le i  \\lt  j \\le n$$$)。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "所有测试用例中 $$$n$$$ 的总和不超过 $$$2 \\cdot 10^5$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "input": [
+      {
+        "ai": "第一行包含一个整数 $$$t$$$，表示测试用例的数量。接下来是各测试用例的描述。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "每个测试用例的第一行包含一个整数 $$$n$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "第二行包含 $$$n$$$ 个整数 $$$a_1, a_2, \\dots, a_n$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "output": [
+      {
+        "ai": "对于每个测试用例，如果不存在元素和为零的非空子集，输出 $$$-1$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "否则，输出一个整数 $$$k$$$($$$1 \\le k \\le n$$$)，随后输出 $$$k$$$ 个两两不同的下标 $$$i_1, i_2, \\dots, i_k$$$($$$1 \\le i_j \\le n$$$)，使得 $$$a_{i_1}+a_{i_2}+\\dots+a_{i_k}=0$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "如果存在多个合法解，输出其中任意一个。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "本题有三个子任务。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "子任务 1($$$20$$$ 分)：$$$n \\le 18$$$，且所有测试用例的 $$$n$$$ 之和不超过 $$$180$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "子任务 2($$$30$$$ 分)：$$$n \\le 200$$$，且所有测试用例的 $$$n$$$ 之和不超过 $$$2 \\cdot 10^3$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "子任务 3($$$50$$$ 分)：无额外限制。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "note": [
+      {
+        "ai": "在第一个测试用例中，唯一的元素是零。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "在第二个测试用例中，三个非空子集的和分别为 $$$-2$$$、$$$1$$$ 和 $$$-1$$$，因此不存在答案。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "在第三个测试用例中，下标 $$$1$$$ 和 $$$4$$$ 分别选出 $$$4$$$ 和 $$$-4$$$，它们的和为 $$$0$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "在第四个测试用例中，三个数的和为零：$$$-3+1+2=0$$$。注意，输出这些下标的顺序任意。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ]
+  },
+  "titleZh": {
+    "ai": "D. 叶子的甜度",
+    "aiModel": "GPT 5.6 Terra"
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "code": "GYM105705C",
+  "letter": "C",
+  "title": "C. Farthest Apart",
+  "contest": null,
+  "url": "https://codeforces.com/gym/105705/problem/C",
+  "difficulty": "*1800",
+  "timeLimit": "1 second",
+  "memoryLimit": "256 megabytes",
+  "sections": {
+    "legend": [
+      "Sanjay is focusing on proposing questions. He wants to ensure that he and his soulmate are as far apart as possible on a 1D line. He needs your help to solve this problem optimally.",
+      "On a 1D line, two people are at Sanjay $$$(x_1)$$$ and his soulmate $$$(x_2)$$$ with $$$x_1  \\lt  x_2$$$.",
+      "Initially you have $$$n$$$ pairs $$$(l, r)$$$ such that $$$l \\leq r$$$, $$$l \\leq x_2$$$, and $$$x_1 \\leq r$$$.",
+      "For each pair, you can perform:",
+      "$$$x_1 = \\max(x_1, l)$$$,",
+      "$$$x_2 = \\min(x_2, r)$$$.",
+      "Additionally, exactly once, you must perform both operations (1) and (2) on the same pair. For the remaining pairs, you must choose to perform either operation (1) or (2).",
+      "Your task is to find the maximum possible value of $$$x_2 - x_1$$$ after performing the operations optimally, ensuring that Sanjay and his soulmate are as far apart as possible."
+    ],
+    "input": [
+      "The first line contains an integer $$$t$$$ $$$(1 \\leq t \\leq 10^5)$$$ — the number of test cases.",
+      "For each test case:   The first line contains an integer $$$n$$$ $$$(1 \\leq n \\leq 10^5)$$$ — the number of pairs.",
+      "The second line contains two integers $$$x_1$$$ and $$$x_2$$$ $$$(0 \\leq x_1  \\lt  x_2 \\leq 10^9)$$$ — the initial positions of Sanjay and his soulmate.",
+      "The next $$$n$$$ lines each contain two integers $$$l$$$ and $$$r$$$ $$$(0 \\leq l \\leq r \\leq 10^9, l \\leq x_2, x_1 \\leq r)$$$ — the ranges of the pairs.",
+      "The sum of $$$n$$$ across all test cases does not exceed $$$10^5$$$."
+    ],
+    "output": [
+      "For each test case, print a single integer — the maximum possible value of $$$x_2 - x_1$$$."
+    ],
+    "note": [
+      "For Test Case $$$1$$$: The maximum possible value of $$$x_2$$$ - $$$x_1$$$ is achieved by applying both operations $$$1$$$ and $$$2$$$ on $$$(1, 8)$$$ , choosing operation $$$1$$$ for the remaining all pairs, resulting in maximum value $$$x_2$$$ - $$$x_1$$$ = $$$5$$$."
+    ]
+  },
+  "examples": [
+    {
+      "input": "2\n2\n2 9\n1 8\n3 7\n3\n10 60\n11 58\n12 59\n13 59",
+      "output": "5\n47"
+    }
+  ],
+  "sectionsZh": {
+    "legend": [
+      {
+        "ai": "Sanjay 正专注于出题。他希望确保自己和灵魂伴侣在一条一维直线上的距离尽可能远。他需要你的帮助来最优地解决这个问题。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "在一条一维直线上，Sanjay 位于 $$$(x_1)$$$，他的灵魂伴侣位于 $$$(x_2)$$$，且满足 $$$x_1  \\lt  x_2$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "最初，你有 $$$n$$$ 个数对 $$$(l, r)$$$，满足 $$$l \\leq r$$$、$$$l \\leq x_2$$$ 和 $$$x_1 \\leq r$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "对于每一对，你可以执行以下操作：",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "$$$x_1 = \\max(x_1, l)$$$，",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "$$$x_2 = \\min(x_2, r)$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "此外，你必须恰好一次对同一对同时执行操作 (1) 和 (2)。对于其余各对，你必须选择执行操作 (1) 或操作 (2) 中的一种。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "你的任务是通过最优地执行操作，求出 $$$x_2 - x_1$$$ 的最大可能值，使 Sanjay 和他的灵魂伴侣之间的距离尽可能远。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "input": [
+      {
+        "ai": "第一行包含一个整数 $$$t$$$ $$$(1 \\leq t \\leq 10^5)$$$，表示测试用例的数量。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "对于每个测试用例：\n\n第一行包含一个整数 $$$n$$$ $$$(1 \\leq n \\leq 10^5)$$$ —— 数对的数量。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "第二行包含两个整数 $$$x_1$$$ 和 $$$x_2$$$ $$$(0 \\leq x_1  \\lt  x_2 \\leq 10^9)$$$，分别表示 Sanjay 和他的灵魂伴侣的初始位置。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "接下来的 $$$n$$$ 行，每行包含两个整数 $$$l$$$ 和 $$$r$$$ $$$(0 \\leq l \\leq r \\leq 10^9, l \\leq x_2, x_1 \\leq r)$$$，表示各对的范围。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "所有测试用例的 $$$n$$$ 之和不超过 $$$10^5$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "output": [
+      {
+        "ai": "对于每个测试用例，输出一个整数——$$$x_2 - x_1$$$ 的最大可能值。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "note": [
+      {
+        "ai": "对于测试用例 $$$1$$$：对 $$$(1, 8)$$$ 同时执行操作 $$$1$$$ 和 $$$2$$$，并对其余所有数对选择操作 $$$1$$$，即可使 $$$x_2$$$ - $$$x_1$$$ 达到最大值，结果为 $$$x_2$$$ - $$$x_1$$$ = $$$5$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ]
+  },
+  "titleZh": {
+    "ai": "C. 相距最远",
+    "aiModel": "GPT 5.6 Terra"
+  }
+}

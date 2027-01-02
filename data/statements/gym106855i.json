@@ -1,0 +1,135 @@
+{
+  "code": "GYM106855I",
+  "letter": "I",
+  "title": "I. Triple Choice",
+  "contest": null,
+  "url": "https://codeforces.com/gym/106855/problem/I",
+  "difficulty": "*2100",
+  "timeLimit": "3 seconds",
+  "memoryLimit": "1024 megabytes",
+  "sections": {
+    "legend": [
+      "OpenAI o4-mini failed to solve this problem. Are you smarter than OpenAI o4-mini?",
+      "You have two integers $$$x$$$ and $$$y$$$, both initially $$$0$$$. You are given $$$n$$$ tuples of the form $$$(x_1,y_1,x_2,y_2,x_3,y_3)$$$. It is guaranteed that the points $$$(x_1,y_1)$$$, $$$(x_2,y_2)$$$, $$$(x_3,y_3)$$$ form a non-degenerate triangle for each tuple.",
+      "For each tuple, you must perform exactly one of the following options.",
+      "Add $$$x_1$$$ to $$$x$$$, and $$$y_1$$$ to $$$y$$$.",
+      "Add $$$x_2$$$ to $$$x$$$, and $$$y_2$$$ to $$$y$$$.",
+      "Add $$$x_3$$$ to $$$x$$$, and $$$y_3$$$ to $$$y$$$.",
+      "Please find the maximum value of $$$x^2+y^2$$$ achievable by selecting the options optimally."
+    ],
+    "input": [
+      "The first line contains a single integer $$$n$$$ denoting the number of tuples ($$$1 \\le n \\le 100\\,000$$$).",
+      "Each of the following $$$n$$$ lines contains six integers $$$x_{1i}$$$, $$$y_{1i}$$$, $$$x_{2i}$$$, $$$y_{2i}$$$, $$$x_{3i}$$$, $$$y_{3i}$$$ denoting the $$$i$$$-th tuple ($$$-10^4 \\le x_{ij}, y_{ij} \\le 10^4$$$).",
+      "It is guaranteed that the points $$$(x_{1i},y_{1i})$$$, $$$(x_{2i},y_{2i})$$$, $$$(x_{3i},y_{3i})$$$ form a non-degenerate triangle for each $$$i$$$."
+    ],
+    "output": [
+      "Output the maximum value of $$$x^2+y^2$$$ on one line."
+    ],
+    "note": [
+      "In the example, $$$(x,y)=(0,6)$$$ can be achieved by the following selection of options.",
+      "Add $$$1$$$ to $$$x$$$, and $$$4$$$ to $$$y$$$.",
+      "Add $$$1$$$ to $$$x$$$, and $$$2$$$ to $$$y$$$.",
+      "Add $$$-2$$$ to $$$x$$$, and $$$0$$$ to $$$y$$$.",
+      "It can be shown that $$$0^2 + 6^2 = 36$$$ is the maximum achievable value of $$$x^2+y^2$$$.",
+      "Note that you must select exactly one of the three options for each tuple, so selecting nothing for the third tuple is not possible.",
+      "![](https://espresso.codeforces.com/858633b4191bd34f417dce19e151d8c6f87e8802.png)",
+      "This area is not intentionally blank.  Please help Narwhy solve the problem on the previous page.   Apparently he is not much smarter than OpenAI o4-mini."
+    ]
+  },
+  "examples": [
+    {
+      "input": "3\n1 4 3 1 3 3\n2 -1 -2 1 1 2\n-4 -2 -1 -3 -2 0",
+      "output": "36"
+    }
+  ],
+  "sectionsZh": {
+    "legend": [
+      {
+        "ai": "OpenAI o4-mini 没能解决这道题。你比 OpenAI o4-mini 更聪明吗？",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "给定两个整数 $$$x$$$ 和 $$$y$$$，初始值均为 $$$0$$$。另给定 $$$n$$$ 个形如 $$$(x_1,y_1,x_2,y_2,x_3,y_3)$$$ 的元组。保证每个元组中的点 $$$(x_1,y_1)$$$、$$$(x_2,y_2)$$$、$$$(x_3,y_3)$$$ 构成一个非退化三角形。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "对于每个元组，你必须恰好执行以下选项之一。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "将 $$$x_1$$$ 加到 $$$x$$$ 上，并将 $$$y_1$$$ 加到 $$$y$$$ 上。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "将 $$$x_2$$$ 加到 $$$x$$$ 上，并将 $$$y_2$$$ 加到 $$$y$$$ 上。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "将 $$$x_3$$$ 加到 $$$x$$$ 上，并将 $$$y_3$$$ 加到 $$$y$$$ 上。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "请通过最优选择选项，求 $$$x^2+y^2$$$ 的最大值。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "input": [
+      {
+        "ai": "第一行包含一个整数 $$$n$$$，表示元组 ($$$1 \\le n \\le 100\\,000$$$) 的数量。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "以下每一行 $$$n$$$ 均包含六个整数 $$$x_{1i}$$$、$$$y_{1i}$$$、$$$x_{2i}$$$、$$$y_{2i}$$$、$$$x_{3i}$$$、$$$y_{3i}$$$，表示第 $$$i$$$ 个元组($$$-10^4 \\le x_{ij}, y_{ij} \\le 10^4$$$)。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "保证对于每个 $$$i$$$，$$$(x_{1i},y_{1i})$$$、$$$(x_{2i},y_{2i})$$$、$$$(x_{3i},y_{3i})$$$ 构成一个非退化三角形。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "output": [
+      {
+        "ai": "请在一行中输出 $$$x^2+y^2$$$ 的最大值。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "note": [
+      {
+        "ai": "在示例中，可以通过选择以下选项达到 $$$(x,y)=(0,6)$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "将 $$$1$$$ 加到 $$$x$$$ 上，并将 $$$4$$$ 加到 $$$y$$$ 上。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "将 $$$1$$$ 加到 $$$x$$$，并将 $$$2$$$ 加到 $$$y$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "将 $$$-2$$$ 加到 $$$x$$$ 上，并将 $$$0$$$ 加到 $$$y$$$ 上。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "可以证明，$$$x^2+y^2$$$ 的最大可能值为 $$$0^2 + 6^2 = 36$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "请注意，每个元组必须恰好选择三个选项中的一个，因此不能对第三个元组不作选择。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "![](https://espresso.codeforces.com/858633b4191bd34f417dce19e151d8c6f87e8802.png)",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "此处并非有意留白。请帮助 Narwhy 解决上一页的问题。显然，他并没有比 OpenAI o4-mini 聪明多少。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ]
+  },
+  "titleZh": {
+    "ai": "I. 三选一",
+    "aiModel": "GPT 5.6 Terra"
+  }
+}

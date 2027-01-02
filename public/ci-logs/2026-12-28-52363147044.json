@@ -1,0 +1,591 @@
+{
+  "runId": 52363147044,
+  "event": "schedule",
+  "startedAt": "2026-12-28T18:56:39Z",
+  "savedAt": "2026-12-28T19:20:49.209Z",
+  "url": "https://github.com/Sam5440/ys_problem_web/actions/runs/52363147044",
+  "jobName": "update",
+  "failure": false,
+  "summary": {
+    "fetched": [
+      {
+        "code": "GYM106925C",
+        "title": "C. Halfway There"
+      },
+      {
+        "code": "GYM106925F",
+        "title": "F. Clock Synchronization"
+      }
+    ],
+    "fetchFailed": [],
+    "aiByProblem": [
+      "GYM106925C",
+      "GYM106925F"
+    ],
+    "aiLines": [
+      "[3/4] ✗ GYM104922B — fetch/parse failed",
+      "[4/4] ✗ GYM106826H — fetch/parse failed",
+      "✓ title[0]: C. 已至半途… [tokens in=230 out=10 cached=0]",
+      "✓ legend[0]: 一条笔直的道路上最初有 $$$N$$$ 盏路灯，分别位于互不相同的整数千米标记处。… [tokens in=246 out=39 cached=0]",
+      "✓ legend[1]: 只要两盏现有路灯的正中间恰好是一个整数千米标记，且该处没有路灯，就在那里安装一盏新路灯。… [tokens in=257 out=44 cached=0]",
+      "✓ legend[2]: 新安装的路灯也可以在后续操作中使用。该过程会一直持续，直到无法再安装任何路灯为止。… [tokens in=250 out=34 cached=0]",
+      "✓ legend[3]: 最后会有多少盏路灯？… [tokens in=236 out=13 cached=0]",
+      "✓ input[0]: 第一行包含一个整数 $$$T$$$($$$1 \\le T \\le 10^4$$$)——测试用例的… [tokens in=247 out=26 cached=0]",
+      "✓ input[1]: 每个测试用例的第一行包含一个整数 $$$N$$$($$$1 \\le N \\le 2 \\cdot … [tokens in=252 out=32 cached=0]",
+      "✓ input[2]: 第二行包含 $$$N$$$ 个以空格分隔的互不相同的整数 $$$A_1, A_2, \\ldots… [tokens in=258 out=46 cached=0]",
+      "✓ input[3]: 保证所有测试用例的 $$$N$$$ 之和不超过 $$$2 \\cdot 10^5$$$。… [tokens in=247 out=24 cached=0]",
+      "✓ output[0]: 对于每个测试用例，在一行中输出一个整数——过程结束时路灯的总数。… [tokens in=251 out=27 cached=0]",
+      "✓ note[0]: 在样例测试用例中，首先在公里标记 $$$3$$$ 处安装一盏路灯，该位置恰好位于 $$$1$$$… [tokens in=255 out=49 cached=0]",
+      "✓ note[1]: 利用这盏新安装的路灯，还可以在 $$$2$$$ 和 $$$4$$$ 公里处各安装一盏路灯。… [tokens in=251 out=36 cached=0]",
+      "✓ note[2]: 无法再安装更多路灯，因此答案为 $$$5$$$。… [tokens in=241 out=18 cached=0]",
+      "✓ note[3]: 下图展示了这一过程。… [tokens in=232 out=11 cached=0]",
+      "✓ note[4]: ![](https://espresso.codeforces.com/419e43ebee8d… [tokens in=228 out=7 cached=0]",
+      "✓ note[5]: 实心圆表示原有的路灯，空心圆表示新安装的路灯。… [tokens in=242 out=24 cached=0]",
+      "✓ title[0]: F. 时钟同步… [tokens in=230 out=9 cached=0]",
+      "✓ legend[0]: 一个分布式系统由 $$$N$$$ 台服务器组成，编号从 $$$1$$$ 到 $$$N$$$。初始… [tokens in=291 out=84 cached=0]",
+      "✓ legend[1]: 有 $$$M$$$ 条同步约束依次到达。第 $$$j$$$ 条约束是一个三元组 $$$(u_j,… [tokens in=319 out=111 cached=0]",
+      "✓ legend[2]: 这些约束按顺序处理。如果某个约束与此前已接受的约束矛盾(即不存在整数赋值 $$$t'(1), \\… [tokens in=291 out=90 cached=0]",
+      "✓ legend[3]: 在每条约束 $$$j = 1, 2, \\dots, M$$$ 之后，如果第 $$$j$$$ 条约… [tokens in=291 out=80 cached=0]",
+      "✓ legend[4]: 注意，每个答案都基于初始读数 $$$t_1, \\dots, t_N$$$ 计算，并且必须满足截至… [tokens in=265 out=52 cached=0]",
+      "✓ input[0]: 第一行包含一个整数 $$$T$$$($$$1 \\le T \\le 10^4$$$)——测试用例的… [tokens in=255 out=37 cached=0]",
+      "✓ input[1]: 每个测试用例的第一行包含两个以空格分隔的整数 $$$N$$$ 和 $$$M$$$($$$1 \\l… [tokens in=262 out=49 cached=0]",
+      "✓ input[2]: 第二行包含 $$$N$$$ 个以空格分隔的整数 $$$t_1, t_2, \\dots, t_N$… [tokens in=253 out=40 cached=0]",
+      "✓ input[3]: 接下来的 $$$M$$$ 行，每行包含三个用空格分隔的整数 $$$u_j$$$、$$$v_j$$… [tokens in=276 out=62 cached=0]",
+      "✓ input[4]: 保证所有测试用例的 $$$N$$$ 之和不超过 $$$2 \\cdot 10^5$$$，且所有测试… [tokens in=266 out=44 cached=0]",
+      "✓ output[0]: 对于每个测试用例，输出 $$$M$$$ 行。对于第 $$$j$$$ 个约束，输出一行一个整数——… [tokens in=285 out=70 cached=0]"
+    ],
+    "aiDone": 36,
+    "addedFiles": [],
+    "pushed": false,
+    "tokenUsage": {
+      "model": "gpt-5.6-terra",
+      "modelLabel": "GPT 5.6 Terra",
+      "ok": 36,
+      "fail": 0,
+      "in": 9284,
+      "out": 1526,
+      "cached": 0,
+      "segments": [
+        {
+          "code": "GYM106925C",
+          "seg": "title[0]",
+          "in": 230,
+          "out": 10,
+          "cached": 0
+        },
+        {
+          "code": "GYM106925C",
+          "seg": "legend[0]",
+          "in": 246,
+          "out": 39,
+          "cached": 0
+        },
+        {
+          "code": "GYM106925C",
+          "seg": "legend[1]",
+          "in": 257,
+          "out": 44,
+          "cached": 0
+        },
+        {
+          "code": "GYM106925C",
+          "seg": "legend[2]",
+          "in": 250,
+          "out": 34,
+          "cached": 0
+        },
+        {
+          "code": "GYM106925C",
+          "seg": "legend[3]",
+          "in": 236,
+          "out": 13,
+          "cached": 0
+        },
+        {
+          "code": "GYM106925C",
+          "seg": "input[0]",
+          "in": 247,
+          "out": 26,
+          "cached": 0
+        },
+        {
+          "code": "GYM106925C",
+          "seg": "input[1]",
+          "in": 252,
+          "out": 32,
+          "cached": 0
+        },
+        {
+          "code": "GYM106925C",
+          "seg": "input[2]",
+          "in": 258,
+          "out": 46,
+          "cached": 0
+        },
+        {
+          "code": "GYM106925C",
+          "seg": "input[3]",
+          "in": 247,
+          "out": 24,
+          "cached": 0
+        },
+        {
+          "code": "GYM106925C",
+          "seg": "output[0]",
+          "in": 251,
+          "out": 27,
+          "cached": 0
+        },
+        {
+          "code": "GYM106925C",
+          "seg": "note[0]",
+          "in": 255,
+          "out": 49,
+          "cached": 0
+        },
+        {
+          "code": "GYM106925C",
+          "seg": "note[1]",
+          "in": 251,
+          "out": 36,
+          "cached": 0
+        },
+        {
+          "code": "GYM106925C",
+          "seg": "note[2]",
+          "in": 241,
+          "out": 18,
+          "cached": 0
+        },
+        {
+          "code": "GYM106925C",
+          "seg": "note[3]",
+          "in": 232,
+          "out": 11,
+          "cached": 0
+        },
+        {
+          "code": "GYM106925C",
+          "seg": "note[4]",
+          "in": 228,
+          "out": 7,
+          "cached": 0
+        },
+        {
+          "code": "GYM106925C",
+          "seg": "note[5]",
+          "in": 242,
+          "out": 24,
+          "cached": 0
+        },
+        {
+          "code": "GYM106925F",
+          "seg": "title[0]",
+          "in": 230,
+          "out": 9,
+          "cached": 0
+        },
+        {
+          "code": "GYM106925F",
+          "seg": "legend[0]",
+          "in": 291,
+          "out": 84,
+          "cached": 0
+        },
+        {
+          "code": "GYM106925F",
+          "seg": "legend[1]",
+          "in": 319,
+          "out": 111,
+          "cached": 0
+        },
+        {
+          "code": "GYM106925F",
+          "seg": "legend[2]",
+          "in": 291,
+          "out": 90,
+          "cached": 0
+        },
+        {
+          "code": "GYM106925F",
+          "seg": "legend[3]",
+          "in": 291,
+          "out": 80,
+          "cached": 0
+        },
+        {
+          "code": "GYM106925F",
+          "seg": "legend[4]",
+          "in": 265,
+          "out": 52,
+          "cached": 0
+        },
+        {
+          "code": "GYM106925F",
+          "seg": "input[0]",
+          "in": 255,
+          "out": 37,
+          "cached": 0
+        },
+        {
+          "code": "GYM106925F",
+          "seg": "input[1]",
+          "in": 262,
+          "out": 49,
+          "cached": 0
+        },
+        {
+          "code": "GYM106925F",
+          "seg": "input[2]",
+          "in": 253,
+          "out": 40,
+          "cached": 0
+        },
+        {
+          "code": "GYM106925F",
+          "seg": "input[3]",
+          "in": 276,
+          "out": 62,
+          "cached": 0
+        },
+        {
+          "code": "GYM106925F",
+          "seg": "input[4]",
+          "in": 266,
+          "out": 44,
+          "cached": 0
+        },
+        {
+          "code": "GYM106925F",
+          "seg": "output[0]",
+          "in": 285,
+          "out": 70,
+          "cached": 0
+        },
+        {
+          "code": "GYM106925F",
+          "seg": "note[0]",
+          "in": 237,
+          "out": 20,
+          "cached": 0
+        },
+        {
+          "code": "GYM106925F",
+          "seg": "note[1]",
+          "in": 247,
+          "out": 26,
+          "cached": 0
+        },
+        {
+          "code": "GYM106925F",
+          "seg": "note[2]",
+          "in": 275,
+          "out": 62,
+          "cached": 0
+        },
+        {
+          "code": "GYM106925F",
+          "seg": "note[3]",
+          "in": 273,
+          "out": 64,
+          "cached": 0
+        },
+        {
+          "code": "GYM106925F",
+          "seg": "note[4]",
+          "in": 256,
+          "out": 38,
+          "cached": 0
+        },
+        {
+          "code": "GYM106925F",
+          "seg": "note[5]",
+          "in": 237,
+          "out": 20,
+          "cached": 0
+        },
+        {
+          "code": "GYM106925F",
+          "seg": "note[6]",
+          "in": 264,
+          "out": 51,
+          "cached": 0
+        },
+        {
+          "code": "GYM106925F",
+          "seg": "note[7]",
+          "in": 288,
+          "out": 77,
+          "cached": 0
+        }
+      ],
+      "totalTokens": 10810,
+      "warmup": {
+        "ok": true,
+        "mode": "system-only",
+        "in": 222,
+        "out": 62,
+        "cached": 0
+      }
+    },
+    "tokenSegments": [
+      {
+        "code": "GYM106925C",
+        "seg": "title[0]",
+        "in": 230,
+        "out": 10,
+        "cached": 0
+      },
+      {
+        "code": "GYM106925C",
+        "seg": "legend[0]",
+        "in": 246,
+        "out": 39,
+        "cached": 0
+      },
+      {
+        "code": "GYM106925C",
+        "seg": "legend[1]",
+        "in": 257,
+        "out": 44,
+        "cached": 0
+      },
+      {
+        "code": "GYM106925C",
+        "seg": "legend[2]",
+        "in": 250,
+        "out": 34,
+        "cached": 0
+      },
+      {
+        "code": "GYM106925C",
+        "seg": "legend[3]",
+        "in": 236,
+        "out": 13,
+        "cached": 0
+      },
+      {
+        "code": "GYM106925C",
+        "seg": "input[0]",
+        "in": 247,
+        "out": 26,
+        "cached": 0
+      },
+      {
+        "code": "GYM106925C",
+        "seg": "input[1]",
+        "in": 252,
+        "out": 32,
+        "cached": 0
+      },
+      {
+        "code": "GYM106925C",
+        "seg": "input[2]",
+        "in": 258,
+        "out": 46,
+        "cached": 0
+      },
+      {
+        "code": "GYM106925C",
+        "seg": "input[3]",
+        "in": 247,
+        "out": 24,
+        "cached": 0
+      },
+      {
+        "code": "GYM106925C",
+        "seg": "output[0]",
+        "in": 251,
+        "out": 27,
+        "cached": 0
+      },
+      {
+        "code": "GYM106925C",
+        "seg": "note[0]",
+        "in": 255,
+        "out": 49,
+        "cached": 0
+      },
+      {
+        "code": "GYM106925C",
+        "seg": "note[1]",
+        "in": 251,
+        "out": 36,
+        "cached": 0
+      },
+      {
+        "code": "GYM106925C",
+        "seg": "note[2]",
+        "in": 241,
+        "out": 18,
+        "cached": 0
+      },
+      {
+        "code": "GYM106925C",
+        "seg": "note[3]",
+        "in": 232,
+        "out": 11,
+        "cached": 0
+      },
+      {
+        "code": "GYM106925C",
+        "seg": "note[4]",
+        "in": 228,
+        "out": 7,
+        "cached": 0
+      },
+      {
+        "code": "GYM106925C",
+        "seg": "note[5]",
+        "in": 242,
+        "out": 24,
+        "cached": 0
+      },
+      {
+        "code": "GYM106925F",
+        "seg": "title[0]",
+        "in": 230,
+        "out": 9,
+        "cached": 0
+      },
+      {
+        "code": "GYM106925F",
+        "seg": "legend[0]",
+        "in": 291,
+        "out": 84,
+        "cached": 0
+      },
+      {
+        "code": "GYM106925F",
+        "seg": "legend[1]",
+        "in": 319,
+        "out": 111,
+        "cached": 0
+      },
+      {
+        "code": "GYM106925F",
+        "seg": "legend[2]",
+        "in": 291,
+        "out": 90,
+        "cached": 0
+      },
+      {
+        "code": "GYM106925F",
+        "seg": "legend[3]",
+        "in": 291,
+        "out": 80,
+        "cached": 0
+      },
+      {
+        "code": "GYM106925F",
+        "seg": "legend[4]",
+        "in": 265,
+        "out": 52,
+        "cached": 0
+      },
+      {
+        "code": "GYM106925F",
+        "seg": "input[0]",
+        "in": 255,
+        "out": 37,
+        "cached": 0
+      },
+      {
+        "code": "GYM106925F",
+        "seg": "input[1]",
+        "in": 262,
+        "out": 49,
+        "cached": 0
+      },
+      {
+        "code": "GYM106925F",
+        "seg": "input[2]",
+        "in": 253,
+        "out": 40,
+        "cached": 0
+      },
+      {
+        "code": "GYM106925F",
+        "seg": "input[3]",
+        "in": 276,
+        "out": 62,
+        "cached": 0
+      },
+      {
+        "code": "GYM106925F",
+        "seg": "input[4]",
+        "in": 266,
+        "out": 44,
+        "cached": 0
+      },
+      {
+        "code": "GYM106925F",
+        "seg": "output[0]",
+        "in": 285,
+        "out": 70,
+        "cached": 0
+      },
+      {
+        "code": "GYM106925F",
+        "seg": "note[0]",
+        "in": 237,
+        "out": 20,
+        "cached": 0
+      },
+      {
+        "code": "GYM106925F",
+        "seg": "note[1]",
+        "in": 247,
+        "out": 26,
+        "cached": 0
+      },
+      {
+        "code": "GYM106925F",
+        "seg": "note[2]",
+        "in": 275,
+        "out": 62,
+        "cached": 0
+      },
+      {
+        "code": "GYM106925F",
+        "seg": "note[3]",
+        "in": 273,
+        "out": 64,
+        "cached": 0
+      },
+      {
+        "code": "GYM106925F",
+        "seg": "note[4]",
+        "in": 256,
+        "out": 38,
+        "cached": 0
+      },
+      {
+        "code": "GYM106925F",
+        "seg": "note[5]",
+        "in": 237,
+        "out": 20,
+        "cached": 0
+      },
+      {
+        "code": "GYM106925F",
+        "seg": "note[6]",
+        "in": 264,
+        "out": 51,
+        "cached": 0
+      },
+      {
+        "code": "GYM106925F",
+        "seg": "note[7]",
+        "in": 288,
+        "out": 77,
+        "cached": 0
+      }
+    ],
+    "leaderboard": {
+      "changed": false,
+      "players": 371,
+      "currentDate": "2026-12-26"
+    }
+  }
+}

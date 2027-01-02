@@ -1,0 +1,44 @@
+{
+  "code": "GYM102483C",
+  "letter": "C",
+  "title": "C. Circuit Board Design",
+  "contest": null,
+  "url": "https://codeforces.com/gym/102483/problem/C",
+  "difficulty": "*2000",
+  "timeLimit": "1 second",
+  "memoryLimit": "256 megabytes",
+  "sections": {
+    "legend": [
+      "![](https://espresso.codeforces.com/d49c2b980661a03959c244df45473c6b0bbc72c2.png)",
+      "You have been hired at the Nano Wiring Efficient Route Company (NWERC) to help with the design of their new circuit boards. The circuits themselves have already been designed, and your task is to come up with a way to print them onto the blank boards that the company has bought.",
+      "More specifically, each circuit design consists of a number of connection points with some connections between them such that the resulting graph is connected and does not have any cycles (i.e., the graph is a tree).",
+      "You are free to place the connection points anywhere on the circuit board and solder the connections between them so that no two connections intersect (except at the connection points). The boards you ordered are fairly large, so there is no danger of running out of space. You can solder so precisely that connections and connection points can be considered infinitesimal.",
+      "This would all be very easy, however your boss persists that each connection needs to be a straight line of length exactly $$$1\\text{ mm}$$$ (this is, so he says, to make sure the electrons do not have to travel around corners, which would be detrimental to the efficiency of the design).",
+      "You soon realise that battling with him will be unsuccessful. Your quickest way out of this is to etch a new design according to his specifications."
+    ],
+    "input": [
+      "The input consists of:",
+      "One line with one integer $$$n$$$ ($$$2 \\le n \\le 1\\,000$$$), the number of connection points. The points are numbered from $$$1$$$ to $$$n$$$.",
+      "$$$n-1$$$ lines, each with two integers $$$a$$$ and $$$b$$$ ($$$1 \\le a,b \\le n$$$), describing a connection between $$$a$$$ and $$$b$$$.",
+      "It is guaranteed that these edges describe a valid tree."
+    ],
+    "output": [
+      "Output $$$n$$$ lines, the $$$i$$$th of which contains two real numbers $$$x_i,y_i$$$, the coordinates of point $$$i$$$. To make the production feasible, the following restrictions apply:",
+      "The distance between each pair of points should be at least $$$10^{-4}$$$.",
+      "The length of each edge should be $$$1$$$, up to an absolute error of at most $$$10^{-6}$$$.",
+      "Edges that are not incident to the same vertex should be at least a distance $$$10^{-6}$$$ apart.",
+      "The coordinates may not exceed an absolute value of $$$3\\,000$$$.",
+      "If there are multiple valid solutions, you may output any one of them."
+    ]
+  },
+  "examples": [
+    {
+      "input": "5\n1 2\n1 3\n1 4\n1 5",
+      "output": "0.0000000 0.0000000\n1.0000000 0.0000000\n0.7071068 0.7071068\n0.0000000 1.0000000\n-0.7071068 0.7071068"
+    },
+    {
+      "input": "5\n2 1\n3 1\n2 4\n2 5",
+      "output": "0.0000000 0.0000000\n1.0000000 0.0000000\n-0.7071068 0.7071068\n2.0000000 0.0000000\n1.7071068 0.7071068"
+    }
+  ]
+}

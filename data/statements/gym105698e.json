@@ -1,0 +1,89 @@
+{
+  "code": "GYM105698E",
+  "letter": "E",
+  "title": "E. Extra Character",
+  "contest": null,
+  "url": "https://codeforces.com/gym/105698/problem/E",
+  "difficulty": "*2000",
+  "timeLimit": "3 seconds",
+  "memoryLimit": "1024 megabytes",
+  "sections": {
+    "legend": [
+      "Given a string $$$s$$$ of length $$$n$$$, the Z-function of $$$s$$$ is a sequence of $$$n$$$ integers such that the $$$i$$$-th element is equal to the largest nonnegative integer $$$x$$$ no greater than $$$n$$$ such that $$$s_j=s_{i+j-1}$$$ for all $$$1 \\le j \\le x$$$. For example, the $$$i$$$-th element is $$$0$$$ if $$$s_i \\neq s_1$$$, and the first element is always $$$n$$$.",
+      "Your friend recently sent you a string $$$s$$$ of length $$$n$$$. He needs to compute the Z-function of this string but does not have enough time to compute it himself. You quickly compute it for him and send it back to your friend.",
+      "However, it seems like your friend made a mistake; he made a typo, and it turned out that the string he sent you had an extra character in the front. Unfortunately, neither you nor your friend kept a copy of the original string. Still, you want to know the Z-function of the intended string.",
+      "Please find the Z-function of the intended string $$$t=s_{2\\ldots n}$$$. For each position, output $$$-1$$$ instead if the value on the specific position cannot be uniquely determined."
+    ],
+    "input": [
+      "The first line contains a single integer $$$n$$$, the length of the original string. ($$$2 \\leq n \\leq 10^6$$$)",
+      "The second line contains $$$n$$$ integers $$$p_1, p_2, \\cdots, p_n$$$, the Z-function of the original string. ($$$0 \\leq p_i \\leq n$$$)",
+      "It is guaranteed that a string corresponding to the given Z-function exists."
+    ],
+    "output": [
+      "Output $$$n - 1$$$ integers $$$q_1, q_2, \\cdots, q_{n-1}$$$, the Z-function of the intended string $$$s_{2\\ldots n}$$$.",
+      "If the value cannot be uniquely determined for some position, output $$$-1$$$ for the position."
+    ]
+  },
+  "examples": [
+    {
+      "input": "5\n5 4 3 2 1",
+      "output": "4 3 2 1"
+    },
+    {
+      "input": "7\n7 2 1 0 2 1 0",
+      "output": "6 1 0 -1 1 0"
+    },
+    {
+      "input": "7\n7 0 1 0 3 0 1",
+      "output": "6 0 0 0 2 0"
+    }
+  ],
+  "sectionsZh": {
+    "legend": [
+      {
+        "ai": "给定一个长度为 $$$n$$$ 的字符串 $$$s$$$，$$$s$$$ 的 Z 函数是一个由 $$$n$$$ 个整数组成的序列，其中第 $$$i$$$ 个元素等于不超过 $$$n$$$ 的最大非负整数 $$$x$$$，使得对于所有 $$$1 \\le j \\le x$$$，都有 $$$s_j=s_{i+j-1}$$$。例如，若 $$$s_i \\neq s_1$$$，则第 $$$i$$$ 个元素为 $$$0$$$，而第一个元素始终为 $$$n$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "你的朋友最近发给你一个长度为 $$$n$$$ 的字符串 $$$s$$$。他需要计算这个字符串的 Z 函数，但没有足够的时间自己计算。你迅速帮他算出了结果，并发回给了他。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "然而，你的朋友似乎犯了个错误：他打错了字，导致发给你的字符串开头多了一个字符。不幸的是，你和你的朋友都没有保留原字符串的副本。尽管如此，你仍然想知道原本打算发送的字符串的 Z 函数。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "请求出目标字符串 $$$t=s_{2\\ldots n}$$$ 的 Z 函数。对于每个位置，如果该位置的值无法唯一确定，则输出 $$$-1$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "input": [
+      {
+        "ai": "第一行包含一个整数 $$$n$$$，表示原字符串的长度。($$$2 \\leq n \\leq 10^6$$$)",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "第二行包含 $$$n$$$ 个整数 $$$p_1, p_2, \\cdots, p_n$$$，表示原字符串的 Z 函数。($$$0 \\leq p_i \\leq n$$$)",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "保证存在一个字符串，其 Z 函数与给定的 Z 函数相同。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "output": [
+      {
+        "ai": "输出 $$$n - 1$$$ 个整数 $$$q_1, q_2, \\cdots, q_{n-1}$$$，表示目标字符串 $$$s_{2\\ldots n}$$$ 的 Z 函数。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "如果某个位置的值无法唯一确定，则在该位置输出 $$$-1$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ]
+  },
+  "titleZh": {
+    "ai": "E. 多余的字符",
+    "aiModel": "GPT 5.6 Terra"
+  }
+}

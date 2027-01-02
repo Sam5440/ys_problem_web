@@ -1,0 +1,108 @@
+{
+  "code": "GYM106849B",
+  "letter": "B",
+  "title": "B. Between Two Cameras",
+  "contest": null,
+  "url": "https://codeforces.com/gym/106849/problem/B",
+  "difficulty": "*1700",
+  "timeLimit": "4 s",
+  "memoryLimit": "1024 megabytes",
+  "sections": {
+    "legend": [
+      "In a rectangular room there are $$$N$$$ sleeping cats. Each cat has a position on the floor and a weight. They do not move.",
+      "Two cameras are located at adjacent corners of the room. Each camera starts pointing toward the other camera and turns $$$90^\\circ$$$ toward the interior of the room. As it turns, it records each cat when it points directly at that cat. Each camera then creates a panoramic image showing the cats in the order it recorded them.",
+      "A control system compares the two panoramas. A pair of distinct cats $$$\\{A,B\\}$$$ is flagged if $$$A$$$ appears before $$$B$$$ in one panorama and after $$$B$$$ in the other. Each flagged pair needs manual review, at a cost equal to the product of the weights of those two cats.",
+      "Given the positions and weights of the cats, you must find the sum of the costs of all flagged pairs."
+    ],
+    "input": [
+      "The first line contains two integers $$$N$$$ ($$$2 \\le N \\le 2 \\times 10^{5}$$$) and $$$D$$$ ($$$2 \\le D \\le 10^{9}$$$), indicating respectively the number of cats and the distance between the two cameras.",
+      "The floor is represented in the plane, with the cameras located at $$$(0,0)$$$ and $$$(D,0)$$$. The interior of the room is on the side where the second coordinate is positive.",
+      "Each of the next $$$N$$$ lines describes a cat with three integers $$$X$$$ ($$$1 \\le X \\le D-1$$$), $$$Y$$$ ($$$1 \\le Y \\le 10^{9}$$$) and $$$W$$$ ($$$1 \\le W \\le 10^{4}$$$), where $$$(X,Y)$$$ is the position of the cat and $$$W$$$ is its weight.",
+      "It is guaranteed that neither camera ever points directly at two cats at once."
+    ],
+    "output": [
+      "Output a single line with an integer indicating the sum of the costs of all flagged pairs."
+    ],
+    "note": [
+      "Explanation for example 3",
+      "For the configuration shown in the figure below, the flagged pairs are $$$\\{5,4\\}$$$, $$$\\{5,2\\}$$$, $$$\\{3,1\\}$$$, $$$\\{3,2\\}$$$ and $$$\\{1,2\\}$$$, whose costs sum to $$$4 \\cdot 3 + 4 \\cdot 2 + 1 \\cdot 5 + 1 \\cdot 2 + 5 \\cdot 2 = 37$$$.",
+      "![](https://espresso.codeforces.com/eade679e0304488d4c9da0e86b8fe57770a69f76.png)"
+    ]
+  },
+  "examples": [
+    {
+      "input": "3 10\n5 2 3\n5 3 4\n5 1 2",
+      "output": "0"
+    },
+    {
+      "input": "3 10\n5 3 2\n8 3 3\n2 3 1",
+      "output": "11"
+    },
+    {
+      "input": "5 12\n6 5 5\n2 6 2\n10 7 1\n4 2 3\n8 3 4",
+      "output": "37"
+    }
+  ],
+  "sectionsZh": {
+    "legend": [
+      {
+        "ai": "一个矩形房间里有 $$$N$$$ 只睡着的猫。每只猫在地板上都有一个位置和一个重量。它们不会移动。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "两台摄像机分别位于房间相邻的两个角落。每台摄像机一开始都朝向另一台摄像机，然后向房间内部转动 $$$90^\\circ$$$。转动过程中，每当摄像机正对某只猫时，就会记录下它。随后，每台摄像机都会生成一张全景图，按照记录顺序展示这些猫。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "控制系统会比较两幅全景图。如果一对不同的猫 $$$\\{A,B\\}$$$ 在一幅全景图中 $$$A$$$ 出现在 $$$B$$$ 之前，而在另一幅全景图中出现在 $$$B$$$ 之后，这对猫就会被标记。每对被标记的猫都需要人工审核，费用等于这两只猫的权重之积。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "给定猫的位置和重量，你需要求出所有被标记的猫对的代价之和。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "input": [
+      {
+        "ai": "第一行包含两个整数 $$$N$$$($$$2 \\le N \\le 2 \\times 10^{5}$$$)和 $$$D$$$($$$2 \\le D \\le 10^{9}$$$)，分别表示猫的数量和两个摄像头之间的距离。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "地面用平面表示，两台摄像机位于 $$$(0,0)$$$ 和 $$$(D,0)$$$。房间内部位于第二个坐标为正的一侧。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "接下来的 $$$N$$$ 行中的每一行描述一只猫，包含三个整数 $$$X$$$($$$1 \\le X \\le D-1$$$)、$$$Y$$$($$$1 \\le Y \\le 10^{9}$$$)和 $$$W$$$($$$1 \\le W \\le 10^{4}$$$)，其中 $$$(X,Y)$$$ 是猫的位置，$$$W$$$ 是其重量。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "保证两台摄像机都不会同时正对两只猫。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "output": [
+      {
+        "ai": "输出一行一个整数，表示所有被标记数对的代价之和。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "note": [
+      {
+        "ai": "样例 3 解释",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "对于下图所示的配置，被标记的数对为 $$$\\{5,4\\}$$$、$$$\\{5,2\\}$$$、$$$\\{3,1\\}$$$、$$$\\{3,2\\}$$$ 和 $$$\\{1,2\\}$$$，它们的成本总和为 $$$4 \\cdot 3 + 4 \\cdot 2 + 1 \\cdot 5 + 1 \\cdot 2 + 5 \\cdot 2 = 37$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "![](https://espresso.codeforces.com/eade679e0304488d4c9da0e86b8fe57770a69f76.png)",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ]
+  },
+  "titleZh": {
+    "ai": "B. 两台摄像机之间",
+    "aiModel": "GPT 5.6 Terra"
+  }
+}

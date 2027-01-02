@@ -1,0 +1,120 @@
+{
+  "code": "GYM106881L",
+  "letter": "L",
+  "title": "L. Repeating Decimals",
+  "contest": null,
+  "url": "https://codeforces.com/gym/106881/problem/L",
+  "difficulty": "*2100",
+  "timeLimit": "9 seconds",
+  "memoryLimit": "1024 megabytes",
+  "sections": {
+    "legend": [
+      "A repeating decimal is a number in which a sequence of digits after the decimal point repeats infinitely. We use the following notation for repeating decimals with integer part $$$0$$$ and a repeating sequence starting immediately after the decimal point. The underline marks the repeating sequence.",
+      "$$$0.\\underline{x_1 x_2 \\ldots x_k} = 0.x_1 x_2 \\ldots x_k x_1 x_2 \\ldots x_k \\ldots$$$",
+      "For example,",
+      "$$$0.\\underline{123} = 0.123123123 \\ldots$$$,",
+      "$$$0.\\underline{090909} = 0.\\underline{09} = 0.090909 \\ldots$$$,",
+      "$$$0.\\underline{0} = 0.000000 \\ldots = 0$$$, and",
+      "$$$0.\\underline{9} = 0.999999 \\ldots = 1$$$.",
+      "As shown in the second example above, the repeating sequence is not necessarily the shortest possible one. Also, numbers such as $$$0$$$ and $$$1$$$, which do not need repeating decimal notation, can be represented in this notation.",
+      "You are given two repeating decimals $$$a = 0.\\underline{a_1 a_2 \\ldots a_n}$$$ and $$$b = 0.\\underline{b_1 b_2 \\ldots b_m}$$$. It is guaranteed that $$$a + b$$$ cannot be represented with a finite number of digits after the decimal point. Under this condition, each digit of $$$a + b$$$ is uniquely determined, unlike that of $$$1$$$, which can be written as either $$$1.000\\ldots$$$ or $$$0.999\\ldots$$$.",
+      "You are also given $$$q$$$ positive integers $$$d_1, d_2, \\ldots, d_q$$$. Your task is to find the $$$d_k$$$-th digit after the decimal point of $$$a + b$$$, for each $$$k = 1, 2, \\ldots, q$$$."
+    ],
+    "input": [
+      "The input consists of a single test case of the following format.",
+      "$$$n$$$ $$$m$$$$$$a_{1}$$$ $$$a_{2}$$$ $$$\\ldots$$$ $$$a_{n}$$$$$$b_{1}$$$ $$$b_{2}$$$ $$$\\ldots$$$ $$$b_{m}$$$$$$q$$$$$$d_1$$$$$$d_2$$$$$$\\vdots$$$$$$d_q$$$",
+      "The first line contains two integers $$$n$$$ ($$$1 \\le n \\le 2 \\times 10^5$$$) and $$$m$$$ ($$$1 \\le m \\le 2 \\times 10^5$$$), representing the lengths of the repeating sequences of $$$a$$$ and $$$b$$$, respectively. The second line contains $$$n$$$ integers $$$a_1, a_2, \\ldots, a_n$$$, where $$$a_i$$$ ($$$0 \\le a_i \\le 9$$$) represents the $$$i$$$-th digit of the repeating sequence of $$$a$$$, for each $$$i = 1, 2, \\ldots, n$$$. The third line contains $$$m$$$ integers $$$b_1, b_2, \\ldots, b_m$$$, where $$$b_j$$$ ($$$0 \\le b_j \\le 9$$$) represents the $$$j$$$-th digit of the repeating sequence of $$$b$$$, for each $$$j = 1, 2, \\ldots, m$$$. The fourth line contains an integer $$$q$$$ ($$$1 \\le q \\le 4 \\times 10^5$$$), representing the number of digits you need to find. For each $$$k=1,2,\\ldots,q$$$, the $$$k$$$-th of the next $$$q$$$ lines contains an integer $$$d_k$$$ ($$$1 \\le d_k \\le 10^{12}$$$), representing the position of the digit after the decimal point that you need to find.",
+      "As described above, it is guaranteed that $$$a + b$$$ cannot be represented with a finite number of digits after the decimal point."
+    ],
+    "output": [
+      "Output $$$q$$$ lines. The $$$k$$$-th line should contain the $$$d_k$$$-th digit after the decimal point of $$$a + b$$$."
+    ],
+    "note": [
+      "Since $$$a= 0.\\underline{123} = 0.123123 \\ldots$$$ and $$$b = 0.\\underline{79}=0.797979 \\ldots$$$, we have $$$a + b = 0.921102921102 \\ldots$$$. The digits at positions $$$1$$$, $$$2$$$, $$$10$$$, and $$$6$$$ after the decimal point are $$$9$$$, $$$2$$$, $$$1$$$, and $$$2$$$, respectively."
+    ]
+  },
+  "examples": [
+    {
+      "input": "3 2\n1 2 3\n7 9\n4\n1\n2\n10\n6",
+      "output": "9\n2\n1\n2"
+    }
+  ],
+  "sectionsZh": {
+    "legend": [
+      {
+        "ai": "循环小数是指小数点后的一串数字无限重复的数。对于整数部分为 $$$0$$$ 且循环节紧接在小数点后开始的循环小数，我们使用以下记法。下划线标记循环节。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "$$$0.\\underline{x_1 x_2 \\ldots x_k} = 0.x_1 x_2 \\ldots x_k x_1 x_2 \\ldots x_k \\ldots$$$",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "例如，",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "$$$0.\\underline{123} = 0.123123123 \\ldots$$$,",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "$$$0.\\underline{090909} = 0.\\underline{09} = 0.090909 \\ldots$$$,",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "$$$0.\\underline{0} = 0.000000 \\ldots = 0$$$，并且",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "$$$0.\\underline{9} = 0.999999 \\ldots = 1$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "如上面的第二个示例所示，循环节不一定是可能的最短循环节。此外，像 $$$0$$$ 和 $$$1$$$ 这样不需要循环小数表示的数，也可以用这种表示法表示。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "给定两个循环小数 $$$a = 0.\\underline{a_1 a_2 \\ldots a_n}$$$ 和 $$$b = 0.\\underline{b_1 b_2 \\ldots b_m}$$$。保证 $$$a + b$$$ 无法用有限位小数表示。在此条件下，$$$a + b$$$ 的每一位数字都是唯一确定的，不同于 $$$1$$$，它可以表示为 $$$1.000\\ldots$$$ 或 $$$0.999\\ldots$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "此外，还给定 $$$q$$$ 个正整数 $$$d_1, d_2, \\ldots, d_q$$$。对于每个 $$$k = 1, 2, \\ldots, q$$$，你的任务是求 $$$a + b$$$ 小数点后第 $$$d_k$$$ 位数字。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "input": [
+      {
+        "ai": "输入包含一个测试用例，格式如下。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "$$$n$$$ $$$m$$$$$$a_{1}$$$ $$$a_{2}$$$ $$$\\ldots$$$ $$$a_{n}$$$$$$b_{1}$$$ $$$b_{2}$$$ $$$\\ldots$$$ $$$b_{m}$$$$$$q$$$$$$d_1$$$$$$d_2$$$$$$\\vdots$$$$$$d_q$$$",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "第一行包含两个整数 $$$n$$$ ($$$1 \\le n \\le 2 \\times 10^5$$$) 和 $$$m$$$ ($$$1 \\le m \\le 2 \\times 10^5$$$)，分别表示 $$$a$$$ 和 $$$b$$$ 的循环序列长度。第二行包含 $$$n$$$ 个整数 $$$a_1, a_2, \\ldots, a_n$$$，其中，对于每个 $$$i = 1, 2, \\ldots, n$$$，$$$a_i$$$ ($$$0 \\le a_i \\le 9$$$) 表示 $$$a$$$ 的循环序列中的第 $$$i$$$ 位数字。第三行包含 $$$m$$$ 个整数 $$$b_1, b_2, \\ldots, b_m$$$，其中，对于每个 $$$j = 1, 2, \\ldots, m$$$，$$$b_j$$$ ($$$0 \\le b_j \\le 9$$$) 表示 $$$b$$$ 的循环序列中的第 $$$j$$$ 位数字。第四行包含一个整数 $$$q$$$ ($$$1 \\le q \\le 4 \\times 10^5$$$)，表示需要查询的数字个数。对于每个 $$$k=1,2,\\ldots,q$$$，接下来的 $$$q$$$ 行中的第 $$$k$$$ 行包含一个整数 $$$d_k$$$ ($$$1 \\le d_k \\le 10^{12}$$$)，表示需要查询的小数点后数字的位置。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "如上所述，保证 $$$a + b$$$ 无法用小数点后有限位数表示。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "output": [
+      {
+        "ai": "输出 $$$q$$$ 行。第 $$$k$$$ 行应包含 $$$a + b$$$ 小数点后的第 $$$d_k$$$ 位数字。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "note": [
+      {
+        "ai": "由于 $$$a= 0.\\underline{123} = 0.123123 \\ldots$$$ 和 $$$b = 0.\\underline{79}=0.797979 \\ldots$$$，我们有 $$$a + b = 0.921102921102 \\ldots$$$。小数点后第 $$$1$$$、$$$2$$$、$$$10$$$ 和 $$$6$$$ 位分别为 $$$9$$$、$$$2$$$、$$$1$$$ 和 $$$2$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ]
+  },
+  "titleZh": {
+    "ai": "L. 循环小数",
+    "aiModel": "GPT 5.6 Terra"
+  }
+}

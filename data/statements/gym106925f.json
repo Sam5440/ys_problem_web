@@ -1,0 +1,135 @@
+{
+  "code": "GYM106925F",
+  "letter": "F",
+  "title": "F. Clock Synchronization",
+  "contest": null,
+  "url": "https://codeforces.com/gym/106925/problem/F",
+  "difficulty": "*2000",
+  "timeLimit": "2 seconds",
+  "memoryLimit": "1024 megabytes",
+  "sections": {
+    "legend": [
+      "A distributed system consists of $$$N$$$ servers numbered from $$$1$$$ to $$$N$$$. Initially, server $$$i$$$ has a local clock reading of $$$t_i$$$ milliseconds. A server's clock can be overwritten with any integer value (positive, negative, or zero, not restricted to $$$[-10^9, 10^9]$$$).",
+      "You are given $$$M$$$ synchronization constraints arriving one by one. The $$$j$$$-th constraint is a triplet $$$(u_j, v_j, d_j)$$$, requiring server $$$v_j$$$'s clock to read exactly $$$d_j$$$ milliseconds ahead of server $$$u_j$$$'s clock: $$t'(v_j) - t'(u_j) = d_j,$$ where $$$t'(x)$$$ denotes the clock value of server $$$x$$$ after any overwrites (note that $$$d_j$$$ may be negative, zero, or positive).",
+      "The constraints are processed in order. A constraint is ignored if it contradicts the constraints accepted before it (i.e., no integer assignment $$$t'(1), \\dots, t'(N)$$$ can satisfy it together with all of them); otherwise, it is accepted. This depends only on the constraints themselves, not on the initial clock readings or on any overwrites.",
+      "After each constraint $$$j = 1, 2, \\dots, M$$$, if the $$$j$$$-th constraint is ignored, report $$$-1$$$; otherwise, find the minimum number of servers whose initial clocks $$$t_i$$$ must be overwritten (i.e., $$$t'(i) \\neq t_i$$$) so that all accepted constraints among the first $$$j$$$ constraints are simultaneously satisfied.",
+      "Note that each answer is computed from the initial readings $$$t_1, \\dots, t_N$$$ and must satisfy all constraints accepted so far; the overwrites chosen for one answer do not have to be kept for the next."
+    ],
+    "input": [
+      "The first line contains a single integer $$$T$$$ ($$$1 \\le T \\le 10^4$$$) — the number of test cases. The description of each test case follows.",
+      "The first line of each test case contains two space-separated integers $$$N$$$ and $$$M$$$ ($$$1 \\le N, M \\le 2 \\cdot 10^5$$$) — the number of servers and the number of synchronization constraints.",
+      "The second line contains $$$N$$$ space-separated integers $$$t_1, t_2, \\dots, t_N$$$ ($$$-10^9 \\le t_i \\le 10^9$$$) — the initial clock readings of the servers.",
+      "Each of the next $$$M$$$ lines contains three space-separated integers $$$u_j$$$, $$$v_j$$$, and $$$d_j$$$ ($$$1 \\le u_j, v_j \\le N$$$, $$$-10^9 \\le d_j \\le 10^9$$$) — describing the $$$j$$$-th constraint in the exact order of arrival.",
+      "It is guaranteed that the sum of $$$N$$$ over all test cases does not exceed $$$2 \\cdot 10^5$$$, and the sum of $$$M$$$ over all test cases does not exceed $$$2 \\cdot 10^5$$$."
+    ],
+    "output": [
+      "For each test case, output $$$M$$$ lines. For the $$$j$$$-th constraint, output a single integer in a line — $$$-1$$$ if the constraint is ignored; otherwise, the minimum number of overwrites needed after the first $$$j$$$ constraints have been processed."
+    ],
+    "note": [
+      "Test Case 1: Initial clocks are $$$5, 7, 10$$$.",
+      "1 2 2: $$$7 - 5 = 2$$$, so no changes are needed. Answer: $$$0$$$.",
+      "3 2 -2: Server $$$2$$$'s clock must be $$$2$$$ behind server $$$3$$$'s. Changing server $$$3$$$'s clock to $$$9$$$ satisfies both constraints. Answer: $$$1$$$.",
+      "1 3 5: This contradicts previously accepted constraints (which force server $$$3$$$'s clock to be $$$4$$$ ahead of server $$$1$$$'s), so it is ignored. Answer: $$$-1$$$.",
+      "3 1 -4: Consistent with previously accepted constraints, so it is accepted and $$$(5, 7, 9)$$$ still works. Answer: $$$1$$$.",
+      "Test Case 2: Initial clocks are $$$1, 5, 5$$$.",
+      "1 2 3: We can change server $$$1$$$'s clock to $$$2$$$ or server $$$2$$$'s to $$$4$$$. Answer: $$$1$$$.",
+      "2 3 0: Servers $$$2$$$ and $$$3$$$ must have the same clock. Even if we changed server $$$2$$$'s clock earlier, we can change server $$$1$$$'s clock to $$$2$$$ instead to get $$$(2, 5, 5)$$$. Answer: $$$1$$$."
+    ]
+  },
+  "examples": [
+    {
+      "input": "2\n3 4\n5 7 10\n1 2 2\n3 2 -2\n1 3 5\n3 1 -4\n3 2\n1 5 5\n1 2 3\n2 3 0",
+      "output": "0\n1\n-1\n1\n1\n1"
+    }
+  ],
+  "sectionsZh": {
+    "legend": [
+      {
+        "ai": "一个分布式系统由 $$$N$$$ 台服务器组成，编号从 $$$1$$$ 到 $$$N$$$。初始时，服务器 $$$i$$$ 的本地时钟读数为 $$$t_i$$$ 毫秒。服务器的时钟可以被重设为任意整数值(正数、负数或零，不限于 $$$[-10^9, 10^9]$$$)。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "有 $$$M$$$ 条同步约束依次到达。第 $$$j$$$ 条约束是一个三元组 $$$(u_j, v_j, d_j)$$$，要求服务器 $$$v_j$$$ 的时钟读数恰好比服务器 $$$u_j$$$ 的时钟读数快 $$$d_j$$$ 毫秒：$$t'(v_j) - t'(u_j) = d_j,$$，其中 $$$t'(x)$$$ 表示经过所有覆盖操作后服务器 $$$x$$$ 的时钟值(注意，$$$d_j$$$ 可以为负数、零或正数)。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "这些约束按顺序处理。如果某个约束与此前已接受的约束矛盾(即不存在整数赋值 $$$t'(1), \\dots, t'(N)$$$ 能同时满足该约束和此前已接受的所有约束)，则忽略该约束；否则，接受该约束。这一过程仅取决于约束本身，与时钟的初始读数或任何覆盖操作无关。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "在每条约束 $$$j = 1, 2, \\dots, M$$$ 之后，如果第 $$$j$$$ 条约束被忽略，则输出 $$$-1$$$；否则，求至少需要覆盖多少台服务器的初始时钟 $$$t_i$$$(即 $$$t'(i) \\neq t_i$$$)，才能使前 $$$j$$$ 条约束中所有被接受的约束同时得到满足。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "注意，每个答案都基于初始读数 $$$t_1, \\dots, t_N$$$ 计算，并且必须满足截至当前所有已接受的约束；为某个答案选择的覆盖操作不必保留到下一个答案中。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "input": [
+      {
+        "ai": "第一行包含一个整数 $$$T$$$($$$1 \\le T \\le 10^4$$$)——测试用例的数量。接下来是每个测试用例的描述。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "每个测试用例的第一行包含两个以空格分隔的整数 $$$N$$$ 和 $$$M$$$($$$1 \\le N, M \\le 2 \\cdot 10^5$$$)——分别表示服务器的数量和同步约束的数量。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "第二行包含 $$$N$$$ 个以空格分隔的整数 $$$t_1, t_2, \\dots, t_N$$$($$$-10^9 \\le t_i \\le 10^9$$$)——各服务器的初始时钟读数。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "接下来的 $$$M$$$ 行，每行包含三个用空格分隔的整数 $$$u_j$$$、$$$v_j$$$ 和 $$$d_j$$$($$$1 \\le u_j, v_j \\le N$$$，$$$-10^9 \\le d_j \\le 10^9$$$)，按到达顺序描述第 $$$j$$$ 个约束。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "保证所有测试用例的 $$$N$$$ 之和不超过 $$$2 \\cdot 10^5$$$，且所有测试用例的 $$$M$$$ 之和不超过 $$$2 \\cdot 10^5$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "output": [
+      {
+        "ai": "对于每个测试用例，输出 $$$M$$$ 行。对于第 $$$j$$$ 个约束，输出一行一个整数——如果该约束被忽略，则输出 $$$-1$$$；否则，输出处理完前 $$$j$$$ 个约束后所需的最少覆盖次数。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ],
+    "note": [
+      {
+        "ai": "测试用例 1：初始时钟为 $$$5, 7, 10$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "1 2 2：$$$7 - 5 = 2$$$，因此无需进行任何修改。答案：$$$0$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "3 2 -2：服务器 $$$2$$$ 的时钟必须比服务器 $$$3$$$ 的时钟慢 $$$2$$$。将服务器 $$$3$$$ 的时钟调整为 $$$9$$$ 即可满足两个约束。答案：$$$1$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "1 3 5：这与先前已接受的约束相矛盾(这些约束要求服务器 $$$3$$$ 的时钟比服务器 $$$1$$$ 的时钟快 $$$4$$$)，因此忽略该约束。答案：$$$-1$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "3 1 -4：与此前已接受的约束一致，因此被接受，且 $$$(5, 7, 9)$$$ 仍然成立。答案：$$$1$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "测试用例 2：初始时钟为 $$$1, 5, 5$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "1 2 3：我们可以将服务器 $$$1$$$ 的时钟改为 $$$2$$$，或将服务器 $$$2$$$ 的时钟改为 $$$4$$$。答案：$$$1$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      },
+      {
+        "ai": "2 3 0：服务器 $$$2$$$ 和 $$$3$$$ 的时钟必须相同。即使我们之前更改过服务器 $$$2$$$ 的时钟，也可以改为将服务器 $$$1$$$ 的时钟更改为 $$$2$$$，从而得到 $$$(2, 5, 5)$$$。答案：$$$1$$$。",
+        "aiModel": "GPT 5.6 Terra"
+      }
+    ]
+  },
+  "titleZh": {
+    "ai": "F. 时钟同步",
+    "aiModel": "GPT 5.6 Terra"
+  }
+}

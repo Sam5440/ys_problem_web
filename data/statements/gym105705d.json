@@ -1,0 +1,40 @@
+{
+  "code": "GYM105705D",
+  "letter": "D",
+  "title": "D. Simple Tree",
+  "contest": null,
+  "url": "https://codeforces.com/gym/105705/problem/D",
+  "difficulty": "*1500",
+  "timeLimit": "1 second",
+  "memoryLimit": "256 megabytes",
+  "sections": {
+    "legend": [
+      "Sanjay has an undirected tree with $$$n$$$ nodes, where each node is labeled from $$$1$$$ to $$$n$$$. Each node $$$u$$$ also has an associated integer value $$$val_u$$$. For each node $$$u$$$, determine the shortest distance to a node $$$v$$$ $$$(v \\neq u)$$$ such that:$$$ \\implies $$$ ($$$val_u$$$ $$$\\&$$$ $$$val_v$$$) $$$ \\neq $$$ $$$max(val_u , val_v)$$$.",
+      "___________________________________________________________",
+      "$$$\\&$$$ represents the bitwise AND operation between two values.",
+      "$$$\\max(a, b)$$$ represents the maximum of $$$a$$$ and $$$b$$$.",
+      "distance between two nodes is the number of edges in the shortest path between them in the tree."
+    ],
+    "input": [
+      "The first line contains an integer $$$t$$$ $$$(1 \\leq t \\leq 10^5)$$$ — the number of test cases.",
+      "For each test case:   The first line contains an integer $$$n$$$ $$$(1 \\leq n \\leq 10^5)$$$ — the number of nodes in the tree.",
+      "The second line contains $$$n$$$ integers $$$val_1, val_2, \\dots, val_n$$$ $$$(1 \\leq val_i \\leq 10^9)$$$ — the integer values assigned to each node.",
+      "The next $$$n-1$$$ lines each contain two integers $$$u$$$ and $$$v$$$ $$$(1 \\leq u, v \\leq n)$$$, representing an undirected edge in the tree.",
+      "The sum of $$$n$$$ across all test cases does not exceed $$$10^5$$$"
+    ],
+    "output": [
+      "For each node $$$1$$$ to $$$n$$$ ,print the shortest distance to the node that satisfies the given condition. If no such node exists, print $$$-1$$$ for that node."
+    ],
+    "note": [
+      "For Test Case $$$1$$$: For every node it's adjacent node satisfies the required condition.",
+      "For Test Case $$$2$$$: For each node there is no other node which satisfies the given condition."
+    ]
+  },
+  "examples": [
+    {
+      "input": "2\n6\n3 7 2 5 8 1\n1 2\n2 3\n3 4\n4 5\n5 6\n5\n2 2 2 2 2\n5 3\n4 3\n2 5\n1 2",
+      "output": "1 1 1 1 1 1 \n-1 -1 -1 -1 -1"
+    }
+  ],
+  "sectionsZh": {}
+}

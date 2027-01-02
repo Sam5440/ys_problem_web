@@ -1,0 +1,44 @@
+{
+  "code": "GYM106923A",
+  "letter": "A",
+  "title": "A. Adjacent Merging",
+  "contest": null,
+  "url": "https://codeforces.com/gym/106923/problem/A",
+  "difficulty": "*1700",
+  "timeLimit": "2 seconds",
+  "memoryLimit": "1024 megabytes",
+  "sections": {
+    "legend": [
+      "There are $$$n$$$ piles of stones in a row. The $$$i$$$-th pile from the left contains $$$a_i$$$ stones.",
+      "While there are at least two piles, you perform the following operation: choose two adjacent piles with $$$x$$$ and $$$y$$$ stones, and merge them into one pile with $$$x + y$$$ stones. The new pile takes the place of the two old piles, so the order of the other piles does not change. This operation gives you $$$|x - y|$$$ points.",
+      "After $$$n - 1$$$ operations, only one pile is left. Find the maximum total number of points you can get."
+    ],
+    "input": [
+      "The first line of input will contain a single integer $$$t$$$, denoting the number of test cases.",
+      "Each test case consists of two lines of input.   The first line of each test case contains a single integer $$$n$$$ — the number of piles.",
+      "The second line contains $$$n$$$ integers $$$a_1, a_2, \\ldots, a_n$$$ — the number of stones in the piles.",
+      "Constraints",
+      "$$$1 \\le t \\le 2500$$$",
+      "$$$2 \\le n \\le 5000$$$",
+      "$$$1 \\le a_i \\le 10^9$$$",
+      "The sum of $$$n$$$ over all test cases does not exceed $$$5000$$$"
+    ],
+    "output": [
+      "For each test case, output a single integer — the maximum total number of points."
+    ],
+    "note": [
+      "Test case $$$2$$$: You can act as follows:",
+      "merge the two piles with $$$100$$$ stones and get $$$0$$$ points. The piles become $$$[1, 200, 1]$$$;",
+      "merge the piles with $$$1$$$ and $$$200$$$ stones and get $$$199$$$ points. The piles become $$$[201, 1]$$$;",
+      "merge the last two piles and get $$$200$$$ points.",
+      "The total is $$$0 + 199 + 200 = 399$$$ points."
+    ]
+  },
+  "examples": [
+    {
+      "input": "6\n2\n3 5\n4\n1 100 100 1\n3\n1 2 3\n4\n6 6 1 7\n3\n2 2 1\n4\n1 1 1 2",
+      "output": "2\n399\n5\n17\n3\n6"
+    }
+  ],
+  "sectionsZh": {}
+}
